@@ -1,0 +1,2805 @@
+Patient 132 - true DCM, predicted DCM (representative run 5); wrong in 0% of the 10 seeds
+Class sums: DCM=+250 (p=1.00), HCM=-250 (p=0.00), MINF=-250 (p=0.00), NOR=-250 (p=0.00), RV=-250 (p=0.00)
+Feature values: W__RV_LV_ED=0.6685, W__MYO_LV_ED=0.5401, W__RV_LV_ES=0.66, W__MYO_LV_ES=0.6346, W__EF_LV=0.1319, W__EF_RV=0.1429, W__weight=80, W__height=163, K__ES_MWT_mean_std=1.54, K__ES_MWT_std_std=0.3742, K__ED_MWT_mean_std=1.253, K__ED_MWT_std_std=0.2129, I__ED_LVM_max_thickness=11.68, I__ED_LVM_min_thickness=1.933, I__ED_LVM_std_thickness=1.635, I__ED_LVM_mean_thickness=7.1, I__ED_LVM_septum_std_thickness=1.637, I__ED_LVM_septum_mean_thickness=7.957, I__ED_RVC_mean_circularity=0.5069, I__ED_RVC_max_circumference=284, I__ED_RVC_mean_circumference=206.1, I__ED_LVC_mean_circularity=0.8795, I__ED_LVC_max_circumference=243.3, I__ED_LVC_mean_circumference=185.4, I__ED_RVC_size_apical=0, I__ED_RVC_volume_per_bsa=95.46, I__ED_LVM_volume_per_bsa=77.13, I__ED_LVC_volume_per_bsa=142.8, I__ES_LVM_max_thickness=13.47, I__ES_LVM_min_thickness=3.867, I__ES_LVM_std_thickness=1.793, I__ES_LVM_mean_thickness=7.74, I__ES_LVM_septum_std_thickness=1.427, I__ES_LVM_septum_mean_thickness=8.05, I__ES_RVC_mean_circularity=0.464, I__ES_RVC_max_circumference=288.3, I__ES_RVC_mean_circumference=195.9, I__ES_LVC_mean_circularity=0.8614, I__ES_LVC_max_circumference=228.1, I__ES_LVC_mean_circumference=170.2, I__ES_RVC_size_apical=0, I__ES_RVC_volume_per_bsa=81.82, I__ES_LVC_volume_per_bsa=124, I__dyn_RVC_vol_median=167.5, I__dyn_RVC_vol_kurtosis=-1.33, I__dyn_RVC_vol_skewness=0.1976, I__dyn_RVC_vol_std=10.09, I__dyn_LVM_dyn_EF=0.0301, I__dyn_LVM_vol_kurtosis=-1.157, I__dyn_LVM_vol_skewness=0.01886, I__dyn_LVM_vol_std=2.186, I__dyn_LVC_vol_median=239, I__dyn_LVC_vol_kurtosis=-1.598, I__dyn_LVC_vol_skewness=0.285, I__dyn_LVC_vol_std=12.23, I__dyn_dt_vmin_LVC_RVC=-1, I__dyn_dt_vmax_LVC_RVC=-29
+
+===== DCM - positive clauses firing: 65, total weight +462 =====
+
+clause #46  polarity=+ (votes FOR DCM)  weight=15  literals=20  conditions=17
+  train: coverage=0.09 prec=1.00 rec=0.45 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ED_RVC_max_circumference > 277
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ES_LVC_max_circumference > 143
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 134
+     AND I__ES_LVC_volume_per_bsa > 18.1
+     AND I__ES_LVM_max_thickness ≤ 16.8
+     AND I__ES_LVM_mean_thickness ≤ 17
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 4.5
+     AND I__ES_RVC_max_circumference > 231
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND K__ES_MWT_mean_std ≤ 2.88
+     AND W__MYO_LV_ES ≤ 2.71
+  THEN +15 vote(s) for DCM
+
+clause #30  polarity=+ (votes FOR DCM)  weight=15  literals=30  conditions=23
+  train: coverage=0.08 prec=1.00 rec=0.40 | test: coverage=0.10 prec=1.00 rec=0.50
+  IF I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_LVM_std_thickness ≤ 3.19
+     AND I__ED_RVC_mean_circumference > 193
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_max_circumference > 143
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 96.4
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVC_vol_median > 119
+     AND I__dyn_LVC_vol_std ≤ 24.5
+     AND I__dyn_RVC_vol_median > 121
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__MYO_LV_ED ≤ 0.747
+     AND W__RV_LV_ES ≤ 1.15
+  THEN +15 vote(s) for DCM
+
+clause #145  polarity=+ (votes FOR DCM)  weight=13  literals=12  conditions=11
+  train: coverage=0.09 prec=1.00 rec=0.45 | test: coverage=0.10 prec=1.00 rec=0.50
+  IF I__ED_LVC_mean_circumference > 181
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_LVM_septum_std_thickness > 1.39
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__dyn_RVC_vol_skewness > -0.3
+     AND K__ED_MWT_mean_std > 1.25
+     AND K__ES_MWT_mean_std ≤ 2.01
+     AND K__ES_MWT_std_std ≤ 1.16
+     AND W__MYO_LV_ED ≤ 1.26
+     AND W__MYO_LV_ES ≤ 1.49
+  THEN +13 vote(s) for DCM
+
+clause #58  polarity=+ (votes FOR DCM)  weight=13  literals=34  conditions=24
+  train: coverage=0.10 prec=1.00 rec=0.50 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_mean_circularity > 0.849
+     AND I__ED_LVC_mean_circumference > 156
+     AND I__ED_LVC_volume_per_bsa > 105
+     AND I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_mean_thickness ≤ 10.2
+     AND I__ED_LVM_min_thickness ≤ 3.67
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ES_LVC_max_circumference > 167
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness ≤ 2.47
+     AND I__ES_RVC_max_circumference > 211
+     AND I__dyn_LVM_vol_std ≤ 7.79
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_RVC_vol_skewness > -0.177
+     AND K__ED_MWT_std_std ≤ 0.796
+     AND W__EF_LV ≤ 0.257
+     AND W__EF_RV ≤ 0.666
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES ≤ 1.91
+  THEN +13 vote(s) for DCM
+
+clause #108  polarity=+ (votes FOR DCM)  weight=13  literals=33  conditions=26
+  train: coverage=0.09 prec=1.00 rec=0.45 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ED_RVC_max_circumference > 240
+     AND I__ED_RVC_mean_circumference > 179
+     AND I__ES_LVC_max_circumference > 197
+     AND I__ES_LVC_mean_circularity ≤ 0.874
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_LVM_septum_mean_thickness ≤ 10.6
+     AND I__ES_RVC_max_circumference > 211
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND I__dyn_LVC_vol_std ≤ 26.6
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_RVC_vol_median > 75.7
+     AND I__dyn_RVC_vol_std ≤ 23.9
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND W__EF_LV ≤ 0.594
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES ≤ 1.91
+     AND W__RV_LV_ED ≤ 1.01
+  THEN +13 vote(s) for DCM
+
+clause #150  polarity=+ (votes FOR DCM)  weight=13  literals=22  conditions=17
+  train: coverage=0.09 prec=0.89 rec=0.40 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVC_mean_circumference > 153
+     AND 10.5 < I__ED_LVM_max_thickness ≤ 13.5
+     AND I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__ES_LVC_max_circumference > 135
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_LVM_max_thickness ≤ 26
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__ES_LVM_std_thickness ≤ 2.47
+     AND I__ES_RVC_mean_circumference > 138
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVM_dyn_EF > 0.000104
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND K__ED_MWT_mean_std ≤ 2.16
+     AND W__RV_LV_ED ≤ 0.879
+  THEN +13 vote(s) for DCM
+
+clause #164  polarity=+ (votes FOR DCM)  weight=12  literals=19  conditions=18
+  train: coverage=0.10 prec=0.90 rec=0.45 | test: coverage=0.06 prec=0.67 rec=0.20
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+     AND I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ED_RVC_mean_circumference > 170
+     AND I__ED_RVC_size_apical ≤ 137
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_mean_circumference > 134
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__ES_LVM_septum_mean_thickness ≤ 10.6
+     AND I__ES_RVC_volume_per_bsa > 18.6
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND K__ED_MWT_mean_std > 1.09
+     AND K__ED_MWT_std_std ≤ 0.796
+     AND W__EF_LV ≤ 0.55
+     AND W__MYO_LV_ED ≤ 0.809
+     AND W__RV_LV_ED ≤ 1.32
+  THEN +12 vote(s) for DCM
+
+clause #141  polarity=+ (votes FOR DCM)  weight=12  literals=28  conditions=22
+  train: coverage=0.06 prec=1.00 rec=0.30 | test: coverage=0.06 prec=0.67 rec=0.20
+  IF I__ED_LVC_max_circumference > 187
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ED_RVC_max_circumference > 269
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_max_circumference > 197
+     AND I__ES_LVC_mean_circumference > 75.6
+     AND I__ES_LVC_volume_per_bsa > 30.2
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__ES_RVC_mean_circularity ≤ 0.637
+     AND I__ES_RVC_mean_circumference > 168
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_LVM_vol_kurtosis > -1.38
+     AND W__EF_LV ≤ 0.359
+     AND W__MYO_LV_ED ≤ 0.809
+     AND W__RV_LV_ED ≤ 1.32
+     AND W__RV_LV_ES ≤ 2.56
+     AND W__weight > 73
+  THEN +12 vote(s) for DCM
+
+clause #11  polarity=+ (votes FOR DCM)  weight=12  literals=18  conditions=15
+  train: coverage=0.07 prec=1.00 rec=0.35 | test: coverage=0.08 prec=1.00 rec=0.40
+  IF I__ED_LVC_max_circumference > 183
+     AND I__ED_LVC_mean_circularity > 0.849
+     AND I__ED_LVC_mean_circumference > 153
+     AND I__ED_RVC_mean_circumference ≤ 215
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__dyn_LVC_vol_median > 119
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND 0 < I__dyn_LVM_dyn_EF ≤ 0.0805
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.634
+     AND I__dyn_LVM_vol_skewness ≤ 0.423
+     AND K__ED_MWT_std_std ≤ 0.796
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND W__EF_LV ≤ 0.55
+     AND W__RV_LV_ED ≤ 1.32
+  THEN +12 vote(s) for DCM
+
+clause #54  polarity=+ (votes FOR DCM)  weight=11  literals=23  conditions=20
+  train: coverage=0.03 prec=1.00 rec=0.15 | test: coverage=0.02 prec=1.00 rec=0.10
+  IF I__ED_LVC_max_circumference > 187
+     AND I__ED_LVC_mean_circumference > 146
+     AND I__ED_LVC_volume_per_bsa > 105
+     AND I__ED_LVM_mean_thickness > 6.94
+     AND I__ED_LVM_septum_mean_thickness > 6.38
+     AND I__ED_LVM_septum_std_thickness > 1.39
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_LVM_volume_per_bsa > 64.1
+     AND I__ED_RVC_mean_circularity ≤ 0.546
+     AND I__ES_LVC_mean_circumference > 89.9
+     AND I__ES_LVC_volume_per_bsa > 30.2
+     AND I__ES_LVM_septum_mean_thickness > 7.71
+     AND I__ES_LVM_septum_std_thickness ≤ 2.2
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference > 190
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.28
+     AND I__dyn_LVC_vol_median > 179
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.634
+     AND I__dyn_LVM_vol_skewness ≤ 0.172
+     AND W__MYO_LV_ED > 0.529
+  THEN +11 vote(s) for DCM
+
+clause #139  polarity=+ (votes FOR DCM)  weight=11  literals=11  conditions=10
+  train: coverage=0.05 prec=1.00 rec=0.25 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_mean_circumference > 140
+     AND I__ED_LVC_volume_per_bsa > 73.1
+     AND I__ED_LVM_mean_thickness > 6.94
+     AND I__ED_RVC_volume_per_bsa > 66.2
+     AND I__ES_LVC_mean_circularity ≤ 0.867
+     AND I__ES_LVC_mean_circumference > 134
+     AND I__ES_RVC_mean_circumference > 151
+     AND I__dyn_LVM_vol_kurtosis ≤ -1.02
+     AND W__EF_LV ≤ 0.484
+     AND W__RV_LV_ES ≤ 1.72
+  THEN +11 vote(s) for DCM
+
+clause #105  polarity=+ (votes FOR DCM)  weight=11  literals=25  conditions=22
+  train: coverage=0.04 prec=1.00 rec=0.20 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVC_max_circumference > 157
+     AND I__ED_LVC_mean_circularity > 0.856
+     AND I__ED_LVC_mean_circumference > 164
+     AND I__ED_LVC_volume_per_bsa > 59.7
+     AND I__ED_LVM_max_thickness > 10.5
+     AND 7.47 < I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_std_thickness > 1.46
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ES_LVC_max_circumference > 123
+     AND I__ES_LVC_mean_circumference > 96.4
+     AND I__ES_LVC_volume_per_bsa > 56.3
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_RVC_mean_circumference > 151
+     AND I__ES_RVC_volume_per_bsa > 38.8
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND K__ES_MWT_std_std ≤ 0.76
+     AND W__RV_LV_ED ≤ 1.32
+     AND W__RV_LV_ES > 0.357
+  THEN +11 vote(s) for DCM
+
+clause #140  polarity=+ (votes FOR DCM)  weight=11  literals=20  conditions=15
+  train: coverage=0.11 prec=1.00 rec=0.55 | test: coverage=0.08 prec=1.00 rec=0.40
+  IF I__ED_LVC_volume_per_bsa > 81.6
+     AND I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_max_thickness ≤ 26
+     AND I__ES_RVC_max_circumference > 211
+     AND I__ES_RVC_mean_circumference > 126
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_LVM_vol_skewness ≤ 0.172
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_mean_std ≤ 2.01
+     AND W__MYO_LV_ED ≤ 0.654
+     AND W__MYO_LV_ES ≤ 1.01
+     AND W__RV_LV_ED ≤ 1.01
+  THEN +11 vote(s) for DCM
+
+clause #174  polarity=+ (votes FOR DCM)  weight=11  literals=16  conditions=14
+  train: coverage=0.16 prec=0.75 rec=0.60 | test: coverage=0.10 prec=0.40 rec=0.20
+  IF I__ED_LVC_mean_circumference > 140
+     AND I__ED_LVC_volume_per_bsa > 65.7
+     AND I__ED_LVM_max_thickness > 11.3
+     AND I__ED_LVM_mean_thickness > 5.93
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_RVC_mean_circumference > 179
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVM_std_thickness ≤ 4.5
+     AND I__ES_RVC_mean_circumference > 162
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND K__ES_MWT_std_std > 0.311
+     AND W__EF_LV ≤ 0.679
+     AND W__EF_RV ≤ 0.615
+     AND W__RV_LV_ES ≤ 1.72
+  THEN +11 vote(s) for DCM
+
+clause #75  polarity=+ (votes FOR DCM)  weight=11  literals=5  conditions=4
+  train: coverage=0.17 prec=0.59 rec=0.50 | test: coverage=0.14 prec=0.43 rec=0.30
+  IF I__ED_LVM_septum_std_thickness ≤ 1.74
+     AND I__ES_LVC_max_circumference > 130
+     AND I__ES_RVC_max_circumference > 211
+     AND K__ED_MWT_mean_std > 1.2
+  THEN +11 vote(s) for DCM
+
+clause #137  polarity=+ (votes FOR DCM)  weight=11  literals=9  conditions=9
+  train: coverage=0.09 prec=0.78 rec=0.35 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ES_LVC_max_circumference > 135
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND I__dyn_LVM_dyn_EF ≤ 0.0805
+     AND I__dyn_LVM_vol_kurtosis > -1.26
+     AND I__dyn_RVC_vol_std ≤ 20.7
+     AND W__RV_LV_ED ≤ 1.01
+  THEN +11 vote(s) for DCM
+
+clause #117  polarity=+ (votes FOR DCM)  weight=10  literals=10  conditions=8
+  train: coverage=0.14 prec=1.00 rec=0.70 | test: coverage=0.10 prec=1.00 rec=0.50
+  IF I__ED_LVC_mean_circumference > 156
+     AND I__ED_LVM_septum_std_thickness ≤ 1.84
+     AND I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_RVC_max_circumference > 211
+     AND K__ES_MWT_mean_std ≤ 2.01
+     AND W__RV_LV_ED ≤ 1.01
+  THEN +10 vote(s) for DCM
+
+clause #59  polarity=+ (votes FOR DCM)  weight=10  literals=10  conditions=9
+  train: coverage=0.10 prec=0.80 rec=0.40 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_mean_circularity > 0.849
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__dyn_RVC_vol_median > 138
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND W__EF_LV ≤ 0.484
+     AND W__EF_RV ≤ 0.464
+     AND W__RV_LV_ED > 0.536
+     AND W__RV_LV_ES > 0.536
+  THEN +10 vote(s) for DCM
+
+clause #171  polarity=+ (votes FOR DCM)  weight=10  literals=6  conditions=6
+  train: coverage=0.29 prec=0.38 rec=0.55 | test: coverage=0.46 prec=0.35 rec=0.80
+  IF I__ES_LVM_septum_mean_thickness ≤ 12.6
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND K__ES_MWT_std_std > 0.311
+     AND W__MYO_LV_ED ≤ 0.809
+     AND W__MYO_LV_ES ≤ 2.71
+  THEN +10 vote(s) for DCM
+
+clause #143  polarity=+ (votes FOR DCM)  weight=9  literals=4  conditions=4
+  train: coverage=0.24 prec=0.71 rec=0.85 | test: coverage=0.38 prec=0.42 rec=0.80
+  IF I__ED_LVC_max_circumference > 183
+     AND I__ED_LVC_volume_per_bsa > 81.6
+     AND I__ES_LVC_max_circumference > 130
+     AND W__EF_RV ≤ 0.514
+  THEN +9 vote(s) for DCM
+
+clause #133  polarity=+ (votes FOR DCM)  weight=9  literals=8  conditions=7
+  train: coverage=0.21 prec=0.86 rec=0.90 | test: coverage=0.22 prec=0.73 rec=0.80
+  IF I__ED_LVC_mean_circumference > 153
+     AND I__ED_LVC_volume_per_bsa > 81.6
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ES_LVC_volume_per_bsa > 56.3
+     AND I__ES_RVC_max_circumference > 211
+     AND W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ED ≤ 0.967
+  THEN +9 vote(s) for DCM
+
+clause #63  polarity=+ (votes FOR DCM)  weight=9  literals=9  conditions=7
+  train: coverage=0.07 prec=1.00 rec=0.35 | test: coverage=0.02 prec=1.00 rec=0.10
+  IF I__ED_LVC_mean_circumference > 181
+     AND I__ED_RVC_volume_per_bsa ≤ 102
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.89
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND K__ED_MWT_mean_std ≤ 1.49
+     AND K__ES_MWT_mean_std ≤ 2.01
+     AND K__ES_MWT_std_std ≤ 0.872
+  THEN +9 vote(s) for DCM
+
+clause #57  polarity=+ (votes FOR DCM)  weight=8  literals=37  conditions=22
+  train: coverage=0.07 prec=1.00 rec=0.35 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_max_circumference > 223
+     AND I__ED_LVC_mean_circularity > 0.849
+     AND I__ED_LVC_mean_circumference > 164
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+     AND I__ED_LVM_std_thickness > 1.35
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ES_LVC_mean_circularity > 0.86
+     AND I__ES_LVC_mean_circumference > 96.4
+     AND I__ES_LVM_max_thickness ≤ 21.7
+     AND I__ES_LVM_min_thickness > 1.68
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_septum_std_thickness ≤ 2.06
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__dyn_LVC_vol_median > 88.5
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND K__ES_MWT_mean_std ≤ 2.01
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ES ≤ 1.01
+     AND W__RV_LV_ES ≤ 1.15
+  THEN +8 vote(s) for DCM
+
+clause #35  polarity=+ (votes FOR DCM)  weight=8  literals=13  conditions=10
+  train: coverage=0.11 prec=1.00 rec=0.55 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_RVC_mean_circumference > 179
+     AND I__ES_LVC_mean_circumference > 157
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__ES_RVC_max_circumference > 239
+     AND I__dyn_LVM_vol_skewness ≤ 0.423
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND W__EF_RV ≤ 0.37
+  THEN +8 vote(s) for DCM
+
+clause #96  polarity=+ (votes FOR DCM)  weight=8  literals=3  conditions=3
+  train: coverage=0.22 prec=0.41 rec=0.45 | test: coverage=0.32 prec=0.25 rec=0.40
+  IF I__ED_RVC_mean_circumference > 187
+     AND I__ES_RVC_size_apical ≤ 0
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.2
+  THEN +8 vote(s) for DCM
+
+clause #21  polarity=+ (votes FOR DCM)  weight=8  literals=2  conditions=2
+  train: coverage=0.48 prec=0.27 rec=0.65 | test: coverage=0.54 prec=0.30 rec=0.80
+  IF I__ED_LVM_min_thickness > 1.93
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+  THEN +8 vote(s) for DCM
+
+clause #0  polarity=+ (votes FOR DCM)  weight=7  literals=4  conditions=4
+  train: coverage=0.23 prec=0.61 rec=0.70 | test: coverage=0.30 prec=0.53 rec=0.80
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__dyn_LVM_vol_kurtosis > -1.38
+  THEN +7 vote(s) for DCM
+
+clause #88  polarity=+ (votes FOR DCM)  weight=7  literals=6  conditions=5
+  train: coverage=0.11 prec=1.00 rec=0.55 | test: coverage=0.10 prec=0.80 rec=0.40
+  IF I__ED_LVC_max_circumference > 201
+     AND I__ED_LVC_volume_per_bsa > 105
+     AND I__ES_LVM_max_thickness ≤ 16.8
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND W__EF_LV ≤ 0.257
+  THEN +7 vote(s) for DCM
+
+clause #44  polarity=+ (votes FOR DCM)  weight=7  literals=44  conditions=33
+  train: coverage=0.01 prec=1.00 rec=0.05 | test: coverage=0.02 prec=1.00 rec=0.10
+  IF I__ED_LVC_max_circumference > 201
+     AND I__ED_LVC_mean_circumference > 164
+     AND 6.63 < I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+     AND I__ED_RVC_size_apical ≤ 494
+     AND I__ES_LVC_max_circumference > 167
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 134
+     AND I__ES_LVC_volume_per_bsa > 30.2
+     AND I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_LVM_mean_thickness ≤ 9.19
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_septum_std_thickness ≤ 2.2
+     AND I__ES_RVC_max_circumference > 239
+     AND I__ES_RVC_volume_per_bsa > 25.2
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND I__dyn_LVC_vol_std ≤ 20
+     AND I__dyn_LVM_dyn_EF ≤ 0.044
+     AND I__dyn_LVM_vol_std ≤ 5.81
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND I__dyn_RVC_vol_skewness > -0.556
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 0
+     AND K__ED_MWT_std_std ≤ 0.288
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND W__EF_LV ≤ 0.484
+     AND W__EF_RV ≤ 0.514
+     AND W__MYO_LV_ED ≤ 0.589
+     AND W__RV_LV_ED > 0.536
+     AND W__RV_LV_ES ≤ 1.15
+     AND W__height ≤ 182
+     AND W__weight > 54
+  THEN +7 vote(s) for DCM
+
+clause #48  polarity=+ (votes FOR DCM)  weight=7  literals=2  conditions=2
+  train: coverage=0.14 prec=0.64 rec=0.45 | test: coverage=0.06 prec=0.67 rec=0.20
+  IF I__ES_RVC_volume_per_bsa > 33.4
+     AND I__dyn_RVC_vol_std ≤ 15.2
+  THEN +7 vote(s) for DCM
+
+clause #37  polarity=+ (votes FOR DCM)  weight=7  literals=7  conditions=6
+  train: coverage=0.09 prec=1.00 rec=0.45 | test: coverage=0.08 prec=0.75 rec=0.30
+  IF I__ED_LVM_volume_per_bsa > 70.9
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_LVM_septum_std_thickness ≤ 1.79
+     AND I__dyn_LVC_vol_median > 107
+     AND W__EF_LV ≤ 0.594
+  THEN +7 vote(s) for DCM
+
+clause #22  polarity=+ (votes FOR DCM)  weight=7  literals=8  conditions=8
+  train: coverage=0.04 prec=1.00 rec=0.20 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVC_volume_per_bsa > 105
+     AND I__ES_LVC_mean_circularity ≤ 0.874
+     AND I__ES_LVC_mean_circumference > 157
+     AND I__ES_RVC_volume_per_bsa > 68.3
+     AND I__dyn_LVM_dyn_EF > 0
+     AND I__dyn_LVM_vol_skewness ≤ 0.087
+     AND W__EF_LV ≤ 0.628
+     AND W__RV_LV_ED > 0.536
+  THEN +7 vote(s) for DCM
+
+clause #39  polarity=+ (votes FOR DCM)  weight=7  literals=6  conditions=6
+  train: coverage=0.10 prec=0.90 rec=0.45 | test: coverage=0.08 prec=1.00 rec=0.40
+  IF I__ED_LVM_mean_thickness > 6.63
+     AND I__ED_RVC_mean_circumference ≤ 221
+     AND I__ES_LVM_std_thickness ≤ 2.47
+     AND W__EF_LV ≤ 0.628
+     AND W__MYO_LV_ES ≤ 1.19
+     AND W__RV_LV_ED ≤ 1.71
+  THEN +7 vote(s) for DCM
+
+clause #118  polarity=+ (votes FOR DCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.45 prec=0.40 rec=0.90 | test: coverage=0.46 prec=0.35 rec=0.80
+  IF I__ES_LVM_std_thickness ≤ 2.47
+  THEN +7 vote(s) for DCM
+
+clause #65  polarity=+ (votes FOR DCM)  weight=7  literals=13  conditions=11
+  train: coverage=0.05 prec=1.00 rec=0.25 | test: coverage=0.02 prec=1.00 rec=0.10
+  IF I__ED_LVC_mean_circumference > 181
+     AND I__ED_LVM_volume_per_bsa > 52
+     AND I__ES_LVC_max_circumference > 135
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_RVC_max_circumference > 222
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.5
+     AND I__dyn_LVM_dyn_EF > 0.000104
+     AND I__dyn_LVM_vol_std ≤ 7.15
+     AND W__EF_LV ≤ 0.628
+     AND W__MYO_LV_ES ≤ 1.01
+     AND W__RV_LV_ES ≤ 2.56
+  THEN +7 vote(s) for DCM
+
+clause #62  polarity=+ (votes FOR DCM)  weight=7  literals=2  conditions=2
+  train: coverage=0.22 prec=0.82 rec=0.90 | test: coverage=0.18 prec=0.78 rec=0.70
+  IF I__ES_LVC_max_circumference > 197
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+  THEN +7 vote(s) for DCM
+
+clause #121  polarity=+ (votes FOR DCM)  weight=7  literals=6  conditions=6
+  train: coverage=0.14 prec=0.93 rec=0.65 | test: coverage=0.12 prec=0.83 rec=0.50
+  IF I__ES_LVM_septum_std_thickness ≤ 2.06
+     AND I__ES_RVC_mean_circularity ≤ 0.549
+     AND W__EF_LV ≤ 0.484
+     AND W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED ≤ 0.879
+     AND W__RV_LV_ES ≤ 1.38
+  THEN +7 vote(s) for DCM
+
+clause #160  polarity=+ (votes FOR DCM)  weight=6  literals=6  conditions=6
+  train: coverage=0.16 prec=0.56 rec=0.45 | test: coverage=0.14 prec=0.43 rec=0.30
+  IF I__ED_LVM_mean_thickness > 6.63
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND I__dyn_RVC_vol_median > 121
+     AND I__dyn_RVC_vol_skewness > -0.3
+     AND K__ES_MWT_std_std ≤ 0.76
+  THEN +6 vote(s) for DCM
+
+clause #166  polarity=+ (votes FOR DCM)  weight=6  literals=24  conditions=19
+  train: coverage=0.06 prec=1.00 rec=0.30 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVC_mean_circumference > 140
+     AND I__ES_LVC_max_circumference > 135
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_LVM_min_thickness > 1.68
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_LVM_std_thickness ≤ 2.22
+     AND I__ES_RVC_max_circumference > 190
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__ES_RVC_volume_per_bsa > 18.6
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_RVC_vol_median > 56.8
+     AND I__dyn_RVC_vol_std ≤ 28.9
+     AND K__ES_MWT_std_std ≤ 0.634
+     AND W__EF_LV ≤ 0.359
+     AND W__EF_RV ≤ 0.464
+     AND W__MYO_LV_ES ≤ 1.01
+     AND W__RV_LV_ES ≤ 2.56
+  THEN +6 vote(s) for DCM
+
+clause #170  polarity=+ (votes FOR DCM)  weight=6  literals=4  conditions=4
+  train: coverage=0.21 prec=0.71 rec=0.75 | test: coverage=0.28 prec=0.36 rec=0.50
+  IF I__ED_LVC_mean_circumference > 156
+     AND I__ED_LVM_max_thickness > 11.3
+     AND I__ES_LVC_mean_circumference > 102
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+  THEN +6 vote(s) for DCM
+
+clause #146  polarity=+ (votes FOR DCM)  weight=6  literals=6  conditions=5
+  train: coverage=0.08 prec=1.00 rec=0.40 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ES_LVC_mean_circumference > 157
+     AND I__ES_LVM_septum_std_thickness ≤ 2.06
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND K__ES_MWT_mean_std ≤ 1.67
+     AND W__RV_LV_ES ≤ 0.908
+  THEN +6 vote(s) for DCM
+
+clause #81  polarity=+ (votes FOR DCM)  weight=6  literals=1  conditions=1
+  train: coverage=0.51 prec=0.20 rec=0.50 | test: coverage=0.50 prec=0.24 rec=0.60
+  IF I__ED_RVC_size_apical ≤ 0
+  THEN +6 vote(s) for DCM
+
+clause #120  polarity=+ (votes FOR DCM)  weight=6  literals=4  conditions=4
+  train: coverage=0.16 prec=0.94 rec=0.75 | test: coverage=0.12 prec=0.83 rec=0.50
+  IF I__ED_LVM_std_thickness > 1.35
+     AND I__ES_LVC_max_circumference > 197
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND W__EF_RV ≤ 0.514
+  THEN +6 vote(s) for DCM
+
+clause #25  polarity=+ (votes FOR DCM)  weight=5  literals=4  conditions=4
+  train: coverage=0.14 prec=0.86 rec=0.60 | test: coverage=0.12 prec=1.00 rec=0.60
+  IF I__ED_LVM_max_thickness ≤ 12.9
+     AND I__ES_LVM_std_thickness ≤ 2.47
+     AND W__EF_LV ≤ 0.484
+     AND W__MYO_LV_ED ≤ 0.654
+  THEN +5 vote(s) for DCM
+
+clause #26  polarity=+ (votes FOR DCM)  weight=5  literals=12  conditions=12
+  train: coverage=0.02 prec=1.00 rec=0.10 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVC_max_circumference > 187
+     AND I__ED_RVC_size_apical ≤ 202
+     AND I__ES_LVC_max_circumference > 123
+     AND I__ES_RVC_max_circumference > 270
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND K__ED_MWT_std_std ≤ 0.288
+     AND W__EF_RV ≤ 0.514
+     AND W__RV_LV_ES > 0.357
+  THEN +5 vote(s) for DCM
+
+clause #101  polarity=+ (votes FOR DCM)  weight=5  literals=6  conditions=6
+  train: coverage=0.12 prec=0.92 rec=0.55 | test: coverage=0.12 prec=0.67 rec=0.40
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_RVC_mean_circumference > 193
+     AND I__ES_RVC_volume_per_bsa > 18.6
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND K__ED_MWT_mean_std > 1.09
+     AND W__EF_LV ≤ 0.257
+  THEN +5 vote(s) for DCM
+
+clause #47  polarity=+ (votes FOR DCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.16 prec=0.94 rec=0.75 | test: coverage=0.14 prec=0.71 rec=0.50
+  IF I__ES_RVC_max_circumference > 222
+     AND I__dyn_LVC_vol_median > 179
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.634
+  THEN +5 vote(s) for DCM
+
+clause #69  polarity=+ (votes FOR DCM)  weight=4  literals=8  conditions=8
+  train: coverage=0.08 prec=1.00 rec=0.40 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_LVC_mean_circularity > 0.856
+     AND I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_RVC_max_circumference > 239
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_LVM_vol_std ≤ 5.81
+     AND I__dyn_RVC_vol_median > 121
+     AND W__EF_LV ≤ 0.257
+     AND W__RV_LV_ES > 0.536
+  THEN +4 vote(s) for DCM
+
+clause #162  polarity=+ (votes FOR DCM)  weight=4  literals=8  conditions=8
+  train: coverage=0.06 prec=1.00 rec=0.30 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ED_RVC_max_circumference ≤ 320
+     AND I__ES_LVC_mean_circumference > 157
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND W__EF_LV ≤ 0.257
+     AND W__MYO_LV_ED ≤ 0.654
+  THEN +4 vote(s) for DCM
+
+clause #165  polarity=+ (votes FOR DCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.15 prec=0.60 rec=0.45 | test: coverage=0.14 prec=0.71 rec=0.50
+  IF I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ES_RVC_mean_circumference > 184
+     AND I__dyn_LVM_dyn_EF > 0.00577
+  THEN +3 vote(s) for DCM
+
+clause #129  polarity=+ (votes FOR DCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.07 prec=1.00 rec=0.35 | test: coverage=0.14 prec=0.57 rec=0.40
+  IF I__ED_LVC_mean_circumference > 181
+     AND I__ED_LVM_max_thickness > 11.3
+     AND I__dyn_LVC_vol_skewness > -0.0585
+     AND I__dyn_LVM_dyn_EF > 0
+  THEN +3 vote(s) for DCM
+
+clause #89  polarity=+ (votes FOR DCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.33 prec=0.39 rec=0.65 | test: coverage=0.40 prec=0.35 rec=0.70
+  IF I__ES_RVC_mean_circumference > 175
+  THEN +3 vote(s) for DCM
+
+clause #91  polarity=+ (votes FOR DCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.56 prec=0.29 rec=0.80 | test: coverage=0.40 prec=0.30 rec=0.60
+  IF I__dyn_LVM_vol_kurtosis ≤ -0.89
+  THEN +3 vote(s) for DCM
+
+clause #68  polarity=+ (votes FOR DCM)  weight=3  literals=8  conditions=7
+  train: coverage=0.05 prec=1.00 rec=0.25 | test: coverage=0.02 prec=1.00 rec=0.10
+  IF I__ED_LVM_volume_per_bsa > 59.8
+     AND I__ES_LVC_max_circumference > 167
+     AND I__ES_LVM_max_thickness ≤ 15.7
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference > 211
+     AND W__RV_LV_ED ≤ 0.879
+     AND W__height ≤ 166
+  THEN +3 vote(s) for DCM
+
+clause #16  polarity=+ (votes FOR DCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.08 prec=1.00 rec=0.40 | test: coverage=0.12 prec=1.00 rec=0.60
+  IF I__ED_LVM_min_thickness ≤ 3.06
+     AND I__dyn_LVM_vol_std ≤ 7.15
+     AND W__MYO_LV_ED ≤ 0.709
+     AND W__MYO_LV_ES ≤ 0.773
+  THEN +3 vote(s) for DCM
+
+clause #70  polarity=+ (votes FOR DCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.77 prec=0.26 rec=1.00 | test: coverage=0.84 prec=0.24 rec=1.00
+  IF I__ES_RVC_max_circumference > 211
+  THEN +3 vote(s) for DCM
+
+clause #82  polarity=+ (votes FOR DCM)  weight=3  literals=10  conditions=10
+  train: coverage=0.08 prec=1.00 rec=0.40 | test: coverage=0.04 prec=1.00 rec=0.20
+  IF I__ED_LVC_max_circumference > 223
+     AND I__ES_LVC_max_circumference > 143
+     AND I__dyn_LVC_vol_median > 119
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND I__dyn_LVM_dyn_EF > 0
+     AND I__dyn_LVM_vol_skewness ≤ 0.172
+     AND I__dyn_RVC_vol_median > 121
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND W__EF_LV ≤ 0.594
+     AND W__EF_RV ≤ 0.416
+  THEN +3 vote(s) for DCM
+
+clause #149  polarity=+ (votes FOR DCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.22 prec=0.23 rec=0.25 | test: coverage=0.34 prec=0.18 rec=0.30
+  IF I__ED_LVC_mean_circularity > 0.871
+     AND I__ES_LVM_min_thickness > 1.93
+  THEN +2 vote(s) for DCM
+
+clause #64  polarity=+ (votes FOR DCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.23 prec=0.57 rec=0.65 | test: coverage=0.16 prec=0.50 rec=0.40
+  IF W__EF_RV ≤ 0.37
+  THEN +2 vote(s) for DCM
+
+clause #8  polarity=+ (votes FOR DCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.45 prec=0.40 rec=0.90 | test: coverage=0.46 prec=0.35 rec=0.80
+  IF I__ES_LVM_std_thickness ≤ 2.47
+  THEN +2 vote(s) for DCM
+
+clause #1  polarity=+ (votes FOR DCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.09 prec=0.89 rec=0.40 | test: coverage=0.02 prec=1.00 rec=0.10
+  IF I__ES_LVM_std_thickness ≤ 2.22
+     AND I__dyn_RVC_vol_std ≤ 11.2
+  THEN +2 vote(s) for DCM
+
+clause #147  polarity=+ (votes FOR DCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.27 prec=0.26 rec=0.35 | test: coverage=0.32 prec=0.25 rec=0.40
+  IF W__EF_RV ≤ 0.464
+     AND W__height ≤ 173
+  THEN +2 vote(s) for DCM
+
+clause #73  polarity=+ (votes FOR DCM)  weight=1  literals=4  conditions=4
+  train: coverage=0.06 prec=1.00 rec=0.30 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF I__ES_LVM_max_thickness ≤ 15
+     AND I__dyn_LVC_vol_std ≤ 15
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND W__MYO_LV_ES ≤ 0.773
+  THEN +1 vote(s) for DCM
+
+clause #122  polarity=+ (votes FOR DCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.56 prec=0.21 rec=0.60 | test: coverage=0.54 prec=0.22 rec=0.60
+  IF I__dyn_RVC_vol_kurtosis ≤ -1.11
+  THEN +1 vote(s) for DCM
+
+clause #154  polarity=+ (votes FOR DCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.66 prec=0.18 rec=0.60 | test: coverage=0.64 prec=0.16 rec=0.50
+  IF I__ED_LVM_std_thickness > 1.61
+  THEN +1 vote(s) for DCM
+
+===== DCM - negative clauses firing: 14, total weight -53 =====
+
+clause #226  polarity=- (votes AGAINST DCM)  weight=10  literals=1  conditions=1
+  train: coverage=0.66 prec=0.73 rec=0.60 | test: coverage=0.80 prec=0.75 rec=0.75
+  IF I__ES_RVC_volume_per_bsa > 29.9
+  THEN -10 vote(s) for DCM
+
+clause #254  polarity=- (votes AGAINST DCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.56 prec=0.86 rec=0.60 | test: coverage=0.50 prec=0.88 rec=0.55
+  IF I__ES_LVC_mean_circularity ≤ 0.864
+  THEN -7 vote(s) for DCM
+
+clause #267  polarity=- (votes AGAINST DCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.89 prec=0.78 rec=0.86 | test: coverage=0.86 prec=0.77 rec=0.82
+  IF I__ED_LVM_septum_std_thickness ≤ 3.41
+  THEN -7 vote(s) for DCM
+
+clause #189  polarity=- (votes AGAINST DCM)  weight=6  literals=1  conditions=1
+  train: coverage=0.67 prec=0.75 rec=0.62 | test: coverage=0.62 prec=0.77 rec=0.60
+  IF I__dyn_LVM_vol_kurtosis ≤ -0.634
+  THEN -6 vote(s) for DCM
+
+clause #294  polarity=- (votes AGAINST DCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.77 prec=0.84 rec=0.81 | test: coverage=0.68 prec=0.79 rec=0.68
+  IF I__dyn_LVM_vol_skewness > -0.313
+  THEN -5 vote(s) for DCM
+
+clause #342  polarity=- (votes AGAINST DCM)  weight=4  literals=1  conditions=1
+  train: coverage=0.78 prec=0.77 rec=0.75 | test: coverage=0.78 prec=0.74 rec=0.72
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+  THEN -4 vote(s) for DCM
+
+clause #304  polarity=- (votes AGAINST DCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.56 prec=0.82 rec=0.57 | test: coverage=0.62 prec=0.74 rec=0.57
+  IF I__ED_LVM_mean_thickness ≤ 7.59
+  THEN -3 vote(s) for DCM
+
+clause #235  polarity=- (votes AGAINST DCM)  weight=3  literals=2  conditions=2
+  train: coverage=0.39 prec=0.62 rec=0.30 | test: coverage=0.46 prec=0.65 rec=0.38
+  IF I__ES_LVM_std_thickness ≤ 2.47
+     AND I__dyn_LVM_vol_std ≤ 8.63
+  THEN -3 vote(s) for DCM
+
+clause #224  polarity=- (votes AGAINST DCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.49 prec=0.80 rec=0.49 | test: coverage=0.52 prec=0.77 rec=0.50
+  IF I__ED_LVM_min_thickness ≤ 2.21
+  THEN -2 vote(s) for DCM
+
+clause #303  polarity=- (votes AGAINST DCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.56 prec=0.75 rec=0.53 | test: coverage=0.54 prec=0.78 rec=0.53
+  IF K__ES_MWT_std_std ≤ 0.634
+  THEN -2 vote(s) for DCM
+
+clause #209  polarity=- (votes AGAINST DCM)  weight=1  literals=2  conditions=1
+  train: coverage=0.67 prec=0.87 rec=0.72 | test: coverage=0.62 prec=0.84 rec=0.65
+  IF I__ES_LVC_mean_circularity ≤ 0.867
+  THEN -1 vote(s) for DCM
+
+clause #195  polarity=- (votes AGAINST DCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.56 prec=0.82 rec=0.57 | test: coverage=0.60 prec=0.73 rec=0.55
+  IF I__ED_LVM_min_thickness ≤ 2.5
+  THEN -1 vote(s) for DCM
+
+clause #264  polarity=- (votes AGAINST DCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.44 prec=0.77 rec=0.42 | test: coverage=0.48 prec=0.75 rec=0.45
+  IF I__ED_RVC_volume_per_bsa > 80.4
+  THEN -1 vote(s) for DCM
+
+clause #244  polarity=- (votes AGAINST DCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.42 prec=0.83 rec=0.44 | test: coverage=0.54 prec=0.74 rec=0.50
+  IF W__weight > 77
+  THEN -1 vote(s) for DCM
+
+===== HCM - positive clauses firing: 1, total weight +3 =====
+
+clause #167  polarity=+ (votes FOR HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.44 prec=0.34 rec=0.75 | test: coverage=0.44 prec=0.23 rec=0.50
+  IF I__dyn_LVM_dyn_EF > 0.0206
+  THEN +3 vote(s) for HCM
+
+===== HCM - negative clauses firing: 87, total weight -461 =====
+
+clause #307  polarity=- (votes AGAINST HCM)  weight=10  literals=1  conditions=1
+  train: coverage=0.78 prec=0.94 rec=0.91 | test: coverage=0.68 prec=1.00 rec=0.85
+  IF K__ED_MWT_std_std ≤ 0.506
+  THEN -10 vote(s) for HCM
+
+clause #205  polarity=- (votes AGAINST HCM)  weight=9  literals=3  conditions=3
+  train: coverage=0.42 prec=1.00 rec=0.53 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF I__ED_LVM_volume_per_bsa ≤ 101
+     AND K__ED_MWT_std_std ≤ 0.322
+     AND W__MYO_LV_ES ≤ 4.44
+  THEN -9 vote(s) for HCM
+
+clause #217  polarity=- (votes AGAINST HCM)  weight=9  literals=3  conditions=3
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.62 prec=0.97 rec=0.75
+  IF I__ES_LVM_max_thickness ≤ 21.7
+     AND I__dyn_LVM_vol_std ≤ 11.8
+     AND W__EF_LV ≤ 0.628
+  THEN -9 vote(s) for HCM
+
+clause #243  polarity=- (votes AGAINST HCM)  weight=9  literals=4  conditions=4
+  train: coverage=0.42 prec=0.93 rec=0.49 | test: coverage=0.44 prec=0.86 rec=0.47
+  IF I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__dyn_RVC_vol_median > 56.8
+     AND I__dyn_RVC_vol_skewness ≤ 0.239
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 0
+  THEN -9 vote(s) for HCM
+
+clause #251  polarity=- (votes AGAINST HCM)  weight=9  literals=3  conditions=3
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ED_LVM_septum_std_thickness ≤ 1.84
+     AND I__dyn_dt_vmin_LVC_RVC ≤ -1
+     AND W__EF_RV ≤ 0.615
+  THEN -9 vote(s) for HCM
+
+clause #230  polarity=- (votes AGAINST HCM)  weight=9  literals=3  conditions=3
+  train: coverage=0.29 prec=1.00 rec=0.36 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ES_LVM_min_thickness > 1.68
+     AND K__ES_MWT_mean_std ≤ 1.83
+     AND W__MYO_LV_ED ≤ 0.809
+  THEN -9 vote(s) for HCM
+
+clause #194  polarity=- (votes AGAINST HCM)  weight=9  literals=4  conditions=4
+  train: coverage=0.52 prec=1.00 rec=0.65 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_RVC_volume_per_bsa ≤ 124
+     AND I__ES_LVM_septum_mean_thickness ≤ 14.1
+  THEN -9 vote(s) for HCM
+
+clause #294  polarity=- (votes AGAINST HCM)  weight=9  literals=1  conditions=1
+  train: coverage=0.55 prec=0.91 rec=0.62 | test: coverage=0.62 prec=0.87 rec=0.68
+  IF I__dyn_LVC_vol_median > 107
+  THEN -9 vote(s) for HCM
+
+clause #210  polarity=- (votes AGAINST HCM)  weight=8  literals=1  conditions=1
+  train: coverage=0.67 prec=0.99 rec=0.82 | test: coverage=0.60 prec=1.00 rec=0.75
+  IF I__ED_LVM_septum_std_thickness ≤ 2.18
+  THEN -8 vote(s) for HCM
+
+clause #239  polarity=- (votes AGAINST HCM)  weight=8  literals=1  conditions=1
+  train: coverage=0.55 prec=0.98 rec=0.68 | test: coverage=0.62 prec=0.94 rec=0.72
+  IF I__ES_RVC_max_circumference > 231
+  THEN -8 vote(s) for HCM
+
+clause #216  polarity=- (votes AGAINST HCM)  weight=8  literals=2  conditions=2
+  train: coverage=0.62 prec=1.00 rec=0.78 | test: coverage=0.64 prec=1.00 rec=0.80
+  IF I__ED_LVC_mean_circularity > 0.849
+     AND W__MYO_LV_ED ≤ 0.809
+  THEN -8 vote(s) for HCM
+
+clause #195  polarity=- (votes AGAINST HCM)  weight=8  literals=1  conditions=1
+  train: coverage=0.56 prec=1.00 rec=0.70 | test: coverage=0.60 prec=1.00 rec=0.75
+  IF W__MYO_LV_ES ≤ 1.91
+  THEN -8 vote(s) for HCM
+
+clause #182  polarity=- (votes AGAINST HCM)  weight=8  literals=1  conditions=1
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.52 prec=1.00 rec=0.65
+  IF I__ED_LVM_mean_thickness ≤ 7.31
+  THEN -8 vote(s) for HCM
+
+clause #189  polarity=- (votes AGAINST HCM)  weight=8  literals=1  conditions=1
+  train: coverage=0.56 prec=1.00 rec=0.70 | test: coverage=0.62 prec=1.00 rec=0.78
+  IF W__MYO_LV_ED ≤ 0.747
+  THEN -8 vote(s) for HCM
+
+clause #211  polarity=- (votes AGAINST HCM)  weight=8  literals=5  conditions=5
+  train: coverage=0.62 prec=1.00 rec=0.78 | test: coverage=0.60 prec=1.00 rec=0.75
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_std_thickness ≤ 3.19
+     AND I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__ES_LVM_max_thickness ≤ 26
+     AND K__ED_MWT_std_std ≤ 0.44
+  THEN -8 vote(s) for HCM
+
+clause #276  polarity=- (votes AGAINST HCM)  weight=8  literals=4  conditions=3
+  train: coverage=0.47 prec=1.00 rec=0.59 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ES_LVC_max_circumference > 130
+     AND W__MYO_LV_ES ≤ 1.91
+  THEN -8 vote(s) for HCM
+
+clause #262  polarity=- (votes AGAINST HCM)  weight=7  literals=10  conditions=10
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_mean_thickness > 6.63
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND I__ES_RVC_volume_per_bsa > 25.2
+     AND I__dyn_RVC_vol_median > 111
+     AND K__ED_MWT_mean_std ≤ 1.64
+     AND W__EF_LV ≤ 0.628
+  THEN -7 vote(s) for HCM
+
+clause #178  polarity=- (votes AGAINST HCM)  weight=7  literals=2  conditions=2
+  train: coverage=0.75 prec=0.97 rec=0.91 | test: coverage=0.72 prec=0.97 rec=0.88
+  IF I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+  THEN -7 vote(s) for HCM
+
+clause #186  polarity=- (votes AGAINST HCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.88 prec=0.81 rec=0.89 | test: coverage=0.84 prec=0.81 rec=0.85
+  IF I__dyn_LVC_vol_skewness > -0.511
+  THEN -7 vote(s) for HCM
+
+clause #180  polarity=- (votes AGAINST HCM)  weight=7  literals=3  conditions=3
+  train: coverage=0.56 prec=0.93 rec=0.65 | test: coverage=0.56 prec=0.96 rec=0.68
+  IF I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__dyn_RVC_vol_kurtosis > -1.35
+     AND W__MYO_LV_ED ≤ 1.26
+  THEN -7 vote(s) for HCM
+
+clause #202  polarity=- (votes AGAINST HCM)  weight=7  literals=2  conditions=2
+  train: coverage=0.66 prec=1.00 rec=0.82 | test: coverage=0.54 prec=0.96 rec=0.65
+  IF K__ED_MWT_mean_std ≤ 1.64
+     AND W__EF_LV ≤ 0.679
+  THEN -7 vote(s) for HCM
+
+clause #291  polarity=- (votes AGAINST HCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF W__EF_LV ≤ 0.484
+  THEN -7 vote(s) for HCM
+
+clause #265  polarity=- (votes AGAINST HCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF I__ES_LVM_septum_mean_thickness ≤ 10.6
+  THEN -7 vote(s) for HCM
+
+clause #342  polarity=- (votes AGAINST HCM)  weight=7  literals=19  conditions=14
+  train: coverage=0.09 prec=1.00 rec=0.11 | test: coverage=0.04 prec=1.00 rec=0.05
+  IF I__ED_LVC_mean_circumference ≤ 194
+     AND I__ED_LVM_min_thickness ≤ 3.67
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+     AND I__dyn_LVC_vol_skewness > -0.224
+     AND I__dyn_LVC_vol_std ≤ 20
+     AND I__dyn_LVM_vol_skewness ≤ 0.667
+     AND I__dyn_RVC_vol_skewness > -0.177
+     AND I__dyn_RVC_vol_std ≤ 20.7
+     AND W__EF_LV ≤ 0.594
+     AND W__MYO_LV_ES ≤ 2.71
+  THEN -7 vote(s) for HCM
+
+clause #327  polarity=- (votes AGAINST HCM)  weight=7  literals=4  conditions=4
+  train: coverage=0.24 prec=0.96 rec=0.29 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ED_RVC_size_apical ≤ 137
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 0
+  THEN -7 vote(s) for HCM
+
+clause #272  polarity=- (votes AGAINST HCM)  weight=7  literals=3  conditions=3
+  train: coverage=0.42 prec=1.00 rec=0.53 | test: coverage=0.46 prec=0.96 rec=0.55
+  IF I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND K__ES_MWT_mean_std ≤ 2.17
+  THEN -7 vote(s) for HCM
+
+clause #336  polarity=- (votes AGAINST HCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.78 prec=0.95 rec=0.93 | test: coverage=0.62 prec=0.97 rec=0.75
+  IF W__EF_LV ≤ 0.628
+  THEN -7 vote(s) for HCM
+
+clause #317  polarity=- (votes AGAINST HCM)  weight=7  literals=4  conditions=4
+  train: coverage=0.44 prec=1.00 rec=0.55 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__dyn_LVC_vol_std ≤ 24.5
+     AND W__EF_LV ≤ 0.628
+     AND W__MYO_LV_ES ≤ 2.71
+  THEN -7 vote(s) for HCM
+
+clause #316  polarity=- (votes AGAINST HCM)  weight=7  literals=1  conditions=1
+  train: coverage=0.56 prec=1.00 rec=0.70 | test: coverage=0.54 prec=1.00 rec=0.68
+  IF I__ED_LVM_std_thickness ≤ 1.89
+  THEN -7 vote(s) for HCM
+
+clause #255  polarity=- (votes AGAINST HCM)  weight=7  literals=6  conditions=6
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.24 prec=0.92 rec=0.28
+  IF I__ES_LVM_std_thickness ≤ 4.5
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.21
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 0
+     AND K__ED_MWT_mean_std ≤ 1.64
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND W__EF_RV ≤ 0.615
+  THEN -7 vote(s) for HCM
+
+clause #232  polarity=- (votes AGAINST HCM)  weight=7  literals=5  conditions=5
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ED_RVC_size_apical ≤ 851
+     AND I__ES_LVC_max_circumference > 110
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__RV_LV_ES ≤ 1.15
+  THEN -7 vote(s) for HCM
+
+clause #332  polarity=- (votes AGAINST HCM)  weight=6  literals=10  conditions=10
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ED_LVC_max_circumference > 183
+     AND I__ED_LVM_max_thickness ≤ 12.6
+     AND I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_min_thickness ≤ 3.67
+     AND I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+     AND I__ED_LVM_std_thickness ≤ 2.39
+     AND I__dyn_LVM_vol_kurtosis > -1.26
+     AND W__MYO_LV_ED ≤ 1.26
+     AND W__MYO_LV_ES ≤ 2.24
+  THEN -6 vote(s) for HCM
+
+clause #220  polarity=- (votes AGAINST HCM)  weight=6  literals=4  conditions=4
+  train: coverage=0.44 prec=0.98 rec=0.54 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_LVM_mean_thickness ≤ 10.2
+     AND I__ES_RVC_mean_circumference > 151
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND W__EF_RV ≤ 0.514
+  THEN -6 vote(s) for HCM
+
+clause #277  polarity=- (votes AGAINST HCM)  weight=6  literals=2  conditions=2
+  train: coverage=0.55 prec=1.00 rec=0.69 | test: coverage=0.62 prec=1.00 rec=0.78
+  IF I__ED_RVC_volume_per_bsa > 61.6
+     AND W__MYO_LV_ED ≤ 0.809
+  THEN -6 vote(s) for HCM
+
+clause #271  polarity=- (votes AGAINST HCM)  weight=6  literals=3  conditions=3
+  train: coverage=0.48 prec=0.98 rec=0.59 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND K__ES_MWT_std_std ≤ 0.76
+  THEN -6 vote(s) for HCM
+
+clause #226  polarity=- (votes AGAINST HCM)  weight=6  literals=5  conditions=5
+  train: coverage=0.12 prec=1.00 rec=0.15 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ES_LVC_volume_per_bsa > 30.2
+     AND I__dyn_LVM_vol_std ≤ 5.81
+     AND W__RV_LV_ES ≤ 0.908
+     AND W__height ≤ 175
+  THEN -6 vote(s) for HCM
+
+clause #343  polarity=- (votes AGAINST HCM)  weight=6  literals=5  conditions=4
+  train: coverage=0.38 prec=1.00 rec=0.47 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__dyn_LVM_dyn_EF > 0.00577
+     AND W__MYO_LV_ED ≤ 0.809
+  THEN -6 vote(s) for HCM
+
+clause #346  polarity=- (votes AGAINST HCM)  weight=6  literals=3  conditions=3
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ES_LVC_volume_per_bsa > 56.3
+     AND I__dyn_LVM_dyn_EF ≤ 0.044
+  THEN -6 vote(s) for HCM
+
+clause #340  polarity=- (votes AGAINST HCM)  weight=6  literals=1  conditions=1
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.66 prec=1.00 rec=0.82
+  IF W__MYO_LV_ED ≤ 0.809
+  THEN -6 vote(s) for HCM
+
+clause #274  polarity=- (votes AGAINST HCM)  weight=6  literals=6  conditions=6
+  train: coverage=0.35 prec=1.00 rec=0.44 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_LVC_mean_circularity > 0.863
+     AND I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__dyn_RVC_vol_median > 89.7
+  THEN -6 vote(s) for HCM
+
+clause #233  polarity=- (votes AGAINST HCM)  weight=6  literals=2  conditions=2
+  train: coverage=0.40 prec=1.00 rec=0.50 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF I__ED_LVC_max_circumference > 194
+     AND W__MYO_LV_ED ≤ 0.809
+  THEN -6 vote(s) for HCM
+
+clause #280  polarity=- (votes AGAINST HCM)  weight=6  literals=2  conditions=2
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.70 prec=0.94 rec=0.82
+  IF I__dyn_LVM_vol_std ≤ 8.63
+     AND K__ED_MWT_mean_std ≤ 1.86
+  THEN -6 vote(s) for HCM
+
+clause #325  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.88 prec=0.82 rec=0.90 | test: coverage=0.94 prec=0.81 rec=0.95
+  IF I__ES_RVC_max_circumference > 190
+  THEN -5 vote(s) for HCM
+
+clause #310  polarity=- (votes AGAINST HCM)  weight=5  literals=5  conditions=5
+  train: coverage=0.31 prec=1.00 rec=0.39 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ES_LVC_mean_circumference > 102
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND W__MYO_LV_ED ≤ 0.747
+     AND W__RV_LV_ES ≤ 1.15
+  THEN -5 vote(s) for HCM
+
+clause #322  polarity=- (votes AGAINST HCM)  weight=5  literals=2  conditions=2
+  train: coverage=0.48 prec=0.98 rec=0.59 | test: coverage=0.50 prec=0.92 rec=0.57
+  IF I__ED_LVC_max_circumference > 183
+     AND I__ES_RVC_mean_circumference > 151
+  THEN -5 vote(s) for HCM
+
+clause #281  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.56 prec=1.00 rec=0.70 | test: coverage=0.56 prec=1.00 rec=0.70
+  IF K__ED_MWT_mean_std ≤ 1.49
+  THEN -5 vote(s) for HCM
+
+clause #193  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.55 prec=0.75 rec=0.51 | test: coverage=0.68 prec=0.71 rec=0.60
+  IF W__weight > 73
+  THEN -5 vote(s) for HCM
+
+clause #201  polarity=- (votes AGAINST HCM)  weight=5  literals=5  conditions=5
+  train: coverage=0.39 prec=1.00 rec=0.49 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ES_LVM_max_thickness ≤ 16.8
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND K__ED_MWT_mean_std ≤ 1.64
+     AND K__ES_MWT_std_std ≤ 0.872
+  THEN -5 vote(s) for HCM
+
+clause #296  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.66 prec=0.94 rec=0.78
+  IF K__ED_MWT_mean_std ≤ 1.64
+  THEN -5 vote(s) for HCM
+
+clause #312  polarity=- (votes AGAINST HCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.38 prec=1.00 rec=0.47 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF I__ES_LVM_std_thickness ≤ 2.72
+     AND I__ES_RVC_mean_circumference > 138
+     AND I__dyn_RVC_vol_median > 111
+  THEN -5 vote(s) for HCM
+
+clause #329  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=4
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF I__ED_LVC_mean_circumference > 140
+     AND I__ES_LVC_mean_circumference > 112
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 9.85
+  THEN -5 vote(s) for HCM
+
+clause #284  polarity=- (votes AGAINST HCM)  weight=5  literals=6  conditions=5
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__ES_RVC_mean_circularity ≤ 0.549
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__weight ≤ 96
+  THEN -5 vote(s) for HCM
+
+clause #227  polarity=- (votes AGAINST HCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ED_LVC_max_circumference > 201
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND W__MYO_LV_ED ≤ 0.747
+  THEN -5 vote(s) for HCM
+
+clause #264  polarity=- (votes AGAINST HCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__dyn_LVM_vol_std ≤ 4.72
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.06
+     AND I__dyn_RVC_vol_skewness ≤ 0.6
+  THEN -5 vote(s) for HCM
+
+clause #212  polarity=- (votes AGAINST HCM)  weight=4  literals=1  conditions=1
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.58 prec=1.00 rec=0.72
+  IF W__MYO_LV_ED ≤ 0.709
+  THEN -4 vote(s) for HCM
+
+clause #248  polarity=- (votes AGAINST HCM)  weight=4  literals=1  conditions=1
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.66 prec=0.94 rec=0.78
+  IF K__ED_MWT_mean_std ≤ 1.64
+  THEN -4 vote(s) for HCM
+
+clause #231  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.40 prec=1.00 rec=0.50 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ES_RVC_mean_circumference > 126
+     AND K__ED_MWT_mean_std ≤ 1.35
+  THEN -4 vote(s) for HCM
+
+clause #221  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.37 prec=0.97 rec=0.45 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ES_LVC_mean_circumference > 75.6
+     AND I__dyn_RVC_vol_kurtosis > -1.35
+     AND W__EF_LV ≤ 0.55
+  THEN -4 vote(s) for HCM
+
+clause #297  polarity=- (votes AGAINST HCM)  weight=4  literals=2  conditions=2
+  train: coverage=0.41 prec=1.00 rec=0.51 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ED_RVC_max_circumference > 269
+  THEN -4 vote(s) for HCM
+
+clause #300  polarity=- (votes AGAINST HCM)  weight=4  literals=2  conditions=1
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF I__ED_LVM_max_thickness ≤ 12.6
+  THEN -4 vote(s) for HCM
+
+clause #245  polarity=- (votes AGAINST HCM)  weight=4  literals=2  conditions=1
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.66 prec=1.00 rec=0.82
+  IF W__MYO_LV_ES ≤ 2.24
+  THEN -4 vote(s) for HCM
+
+clause #293  polarity=- (votes AGAINST HCM)  weight=4  literals=2  conditions=2
+  train: coverage=0.49 prec=1.00 rec=0.61 | test: coverage=0.52 prec=1.00 rec=0.65
+  IF I__ED_LVM_min_thickness ≤ 3.06
+     AND W__MYO_LV_ES ≤ 2.24
+  THEN -4 vote(s) for HCM
+
+clause #333  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ES_LVC_max_circumference > 167
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 0
+     AND W__RV_LV_ES ≤ 1.38
+  THEN -4 vote(s) for HCM
+
+clause #338  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.66 prec=0.89 rec=0.74 | test: coverage=0.64 prec=0.88 rec=0.70
+  IF I__dyn_LVC_vol_median > 95.5
+  THEN -3 vote(s) for HCM
+
+clause #315  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF W__MYO_LV_ED ≤ 0.589
+  THEN -3 vote(s) for HCM
+
+clause #323  polarity=- (votes AGAINST HCM)  weight=3  literals=2  conditions=2
+  train: coverage=0.58 prec=1.00 rec=0.72 | test: coverage=0.56 prec=1.00 rec=0.70
+  IF I__dyn_LVC_vol_median > 95.5
+     AND W__MYO_LV_ES ≤ 2.71
+  THEN -3 vote(s) for HCM
+
+clause #204  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.77 prec=0.99 rec=0.95 | test: coverage=0.70 prec=1.00 rec=0.88
+  IF W__MYO_LV_ES ≤ 2.71
+  THEN -3 vote(s) for HCM
+
+clause #190  polarity=- (votes AGAINST HCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF I__ES_LVC_max_circumference > 110
+     AND I__dyn_LVM_vol_std ≤ 7.15
+     AND K__ES_MWT_mean_std ≤ 1.83
+  THEN -3 vote(s) for HCM
+
+clause #215  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.43 prec=0.95 rec=0.51 | test: coverage=0.50 prec=0.96 rec=0.60
+  IF I__ED_LVC_max_circumference > 194
+  THEN -3 vote(s) for HCM
+
+clause #228  polarity=- (votes AGAINST HCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.60 prec=1.00 rec=0.75 | test: coverage=0.54 prec=1.00 rec=0.68
+  IF I__ED_LVM_max_thickness ≤ 13.5
+     AND I__ED_LVM_std_thickness ≤ 2.39
+     AND K__ES_MWT_std_std ≤ 0.872
+  THEN -3 vote(s) for HCM
+
+clause #244  polarity=- (votes AGAINST HCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ED_LVC_max_circumference > 187
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.21
+     AND W__EF_LV ≤ 0.628
+  THEN -3 vote(s) for HCM
+
+clause #249  polarity=- (votes AGAINST HCM)  weight=3  literals=2  conditions=2
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ED_LVM_std_thickness ≤ 2.12
+     AND K__ES_MWT_std_std ≤ 0.393
+  THEN -3 vote(s) for HCM
+
+clause #292  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.89 prec=0.83 rec=0.93 | test: coverage=0.96 prec=0.81 rec=0.97
+  IF I__ED_LVM_volume_per_bsa ≤ 101
+  THEN -3 vote(s) for HCM
+
+clause #299  polarity=- (votes AGAINST HCM)  weight=3  literals=2  conditions=2
+  train: coverage=0.32 prec=1.00 rec=0.40 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF W__MYO_LV_ED ≤ 0.709
+     AND W__MYO_LV_ES ≤ 1.19
+  THEN -3 vote(s) for HCM
+
+clause #334  polarity=- (votes AGAINST HCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.18 prec=1.00 rec=0.23 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ED_LVC_mean_circularity > 0.871
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+     AND I__ES_LVM_septum_std_thickness ≤ 2.2
+     AND K__ED_MWT_mean_std ≤ 1.86
+  THEN -3 vote(s) for HCM
+
+clause #305  polarity=- (votes AGAINST HCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.22 prec=1.00 rec=0.28 | test: coverage=0.22 prec=0.91 rec=0.25
+  IF I__ED_LVM_std_thickness > 1.35
+     AND I__ED_RVC_max_circumference > 282
+     AND K__ES_MWT_mean_std ≤ 2.01
+  THEN -3 vote(s) for HCM
+
+clause #289  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.12 prec=1.00 rec=0.15 | test: coverage=0.06 prec=1.00 rec=0.07
+  IF I__dyn_LVC_vol_std ≤ 13.1
+  THEN -2 vote(s) for HCM
+
+clause #177  polarity=- (votes AGAINST HCM)  weight=2  literals=4  conditions=4
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF I__ED_LVM_septum_std_thickness ≤ 1.84
+     AND I__ES_LVM_septum_std_thickness ≤ 1.79
+     AND K__ED_MWT_mean_std ≤ 1.35
+     AND K__ED_MWT_std_std ≤ 0.44
+  THEN -2 vote(s) for HCM
+
+clause #219  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.67 prec=1.00 rec=0.84 | test: coverage=0.66 prec=0.94 rec=0.78
+  IF K__ED_MWT_mean_std ≤ 1.64
+  THEN -2 vote(s) for HCM
+
+clause #347  polarity=- (votes AGAINST HCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ES_LVC_mean_circumference > 157
+  THEN -2 vote(s) for HCM
+
+clause #286  polarity=- (votes AGAINST HCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.32 prec=1.00 rec=0.40 | test: coverage=0.42 prec=1.00 rec=0.53
+  IF I__ES_RVC_mean_circumference > 138
+     AND W__MYO_LV_ED ≤ 0.654
+  THEN -2 vote(s) for HCM
+
+clause #242  polarity=- (votes AGAINST HCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.61 prec=0.98 rec=0.75 | test: coverage=0.60 prec=1.00 rec=0.75
+  IF I__ED_LVM_mean_thickness ≤ 7.92
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+  THEN -2 vote(s) for HCM
+
+clause #247  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF I__ES_LVC_volume_per_bsa > 81.3
+  THEN -2 vote(s) for HCM
+
+clause #197  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.43 prec=0.95 rec=0.51 | test: coverage=0.50 prec=0.96 rec=0.60
+  IF I__ED_LVC_max_circumference > 194
+  THEN -1 vote(s) for HCM
+
+clause #304  polarity=- (votes AGAINST HCM)  weight=1  literals=3  conditions=3
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.12 prec=1.00 rec=0.15
+  IF I__ED_LVM_max_thickness ≤ 12.9
+     AND W__EF_LV ≤ 0.484
+     AND W__MYO_LV_ES ≤ 1.01
+  THEN -1 vote(s) for HCM
+
+clause #328  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.66 prec=0.94 rec=0.78 | test: coverage=0.68 prec=0.88 rec=0.75
+  IF I__ES_RVC_mean_circumference > 151
+  THEN -1 vote(s) for HCM
+
+clause #348  polarity=- (votes AGAINST HCM)  weight=1  literals=5  conditions=5
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND K__ED_MWT_std_std ≤ 0.322
+     AND K__ES_MWT_std_std ≤ 0.553
+  THEN -1 vote(s) for HCM
+
+===== MINF - positive clauses firing: 8, total weight +43 =====
+
+clause #79  polarity=+ (votes FOR MINF)  weight=11  literals=2  conditions=2
+  train: coverage=0.38 prec=0.13 rec=0.25 | test: coverage=0.34 prec=0.06 rec=0.10
+  IF I__ED_LVM_septum_mean_thickness ≤ 8.17
+     AND I__dyn_RVC_vol_skewness ≤ 0.239
+  THEN +11 vote(s) for MINF
+
+clause #124  polarity=+ (votes FOR MINF)  weight=10  literals=5  conditions=5
+  train: coverage=0.23 prec=0.57 rec=0.65 | test: coverage=0.22 prec=0.36 rec=0.40
+  IF I__ED_LVM_max_thickness > 10.5
+     AND I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__ES_RVC_mean_circularity ≤ 0.478
+     AND I__dyn_RVC_vol_std ≤ 28.9
+     AND W__RV_LV_ED ≤ 1.15
+  THEN +10 vote(s) for MINF
+
+clause #107  polarity=+ (votes FOR MINF)  weight=6  literals=1  conditions=1
+  train: coverage=0.23 prec=0.35 rec=0.40 | test: coverage=0.14 prec=0.43 rec=0.30
+  IF I__dyn_LVC_vol_std ≤ 15
+  THEN +6 vote(s) for MINF
+
+clause #42  polarity=+ (votes FOR MINF)  weight=5  literals=1  conditions=1
+  train: coverage=0.56 prec=0.18 rec=0.50 | test: coverage=0.60 prec=0.10 rec=0.30
+  IF I__ED_LVM_septum_mean_thickness ≤ 8.17
+  THEN +5 vote(s) for MINF
+
+clause #85  polarity=+ (votes FOR MINF)  weight=4  literals=3  conditions=3
+  train: coverage=0.15 prec=0.87 rec=0.65 | test: coverage=0.22 prec=0.45 rec=0.50
+  IF I__ED_LVM_min_thickness ≤ 3.06
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND W__RV_LV_ES ≤ 0.724
+  THEN +4 vote(s) for MINF
+
+clause #119  polarity=+ (votes FOR MINF)  weight=4  literals=2  conditions=2
+  train: coverage=0.28 prec=0.29 rec=0.40 | test: coverage=0.14 prec=0.29 rec=0.20
+  IF I__ES_LVM_min_thickness ≤ 4.71
+     AND I__dyn_RVC_vol_std ≤ 18.2
+  THEN +4 vote(s) for MINF
+
+clause #147  polarity=+ (votes FOR MINF)  weight=2  literals=2  conditions=2
+  train: coverage=0.69 prec=0.23 rec=0.80 | test: coverage=0.76 prec=0.24 rec=0.90
+  IF I__ED_LVC_mean_circumference ≤ 194
+     AND I__ES_LVC_mean_circularity > 0.848
+  THEN +2 vote(s) for MINF
+
+clause #123  polarity=+ (votes FOR MINF)  weight=1  literals=1  conditions=1
+  train: coverage=0.66 prec=0.14 rec=0.45 | test: coverage=0.62 prec=0.16 rec=0.50
+  IF I__ED_RVC_max_circumference > 269
+  THEN +1 vote(s) for MINF
+
+===== MINF - negative clauses firing: 50, total weight -345 =====
+
+clause #219  polarity=- (votes AGAINST MINF)  weight=15  literals=6  conditions=6
+  train: coverage=0.14 prec=0.86 rec=0.15 | test: coverage=0.14 prec=0.43 rec=0.07
+  IF I__ED_LVM_mean_thickness > 6.94
+     AND I__ED_LVM_volume_per_bsa > 64.1
+     AND I__ES_LVM_std_thickness > 1.78
+     AND I__ES_RVC_volume_per_bsa > 25.2
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND K__ES_MWT_std_std ≤ 0.76
+  THEN -15 vote(s) for MINF
+
+clause #345  polarity=- (votes AGAINST MINF)  weight=14  literals=1  conditions=1
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.32 prec=0.94 rec=0.38
+  IF I__ES_LVM_std_thickness ≤ 2.22
+  THEN -14 vote(s) for MINF
+
+clause #315  polarity=- (votes AGAINST MINF)  weight=12  literals=2  conditions=2
+  train: coverage=0.37 prec=0.92 rec=0.42 | test: coverage=0.44 prec=0.91 rec=0.50
+  IF K__ED_MWT_std_std ≤ 0.322
+     AND K__ES_MWT_mean_std ≤ 2.17
+  THEN -12 vote(s) for MINF
+
+clause #328  polarity=- (votes AGAINST MINF)  weight=12  literals=16  conditions=13
+  train: coverage=0.09 prec=1.00 rec=0.11 | test: coverage=0.06 prec=1.00 rec=0.07
+  IF I__ED_LVC_max_circumference > 223
+     AND I__ED_LVC_mean_circularity > 0.849
+     AND 11.3 < I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_RVC_volume_per_bsa ≤ 124
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_mean_circularity ≤ 0.528
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND W__MYO_LV_ED ≤ 0.709
+     AND W__RV_LV_ED ≤ 0.797
+  THEN -12 vote(s) for MINF
+
+clause #233  polarity=- (votes AGAINST MINF)  weight=11  literals=4  conditions=3
+  train: coverage=0.23 prec=0.87 rec=0.25 | test: coverage=0.18 prec=0.67 rec=0.15
+  IF I__dyn_LVC_vol_kurtosis ≤ -1.42
+     AND K__ES_MWT_std_std > 0.311
+     AND W__RV_LV_ES ≤ 1.72
+  THEN -11 vote(s) for MINF
+
+clause #257  polarity=- (votes AGAINST MINF)  weight=11  literals=2  conditions=2
+  train: coverage=0.64 prec=0.89 rec=0.71 | test: coverage=0.58 prec=0.97 rec=0.70
+  IF I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+  THEN -11 vote(s) for MINF
+
+clause #265  polarity=- (votes AGAINST MINF)  weight=11  literals=8  conditions=8
+  train: coverage=0.22 prec=0.91 rec=0.25 | test: coverage=0.26 prec=0.92 rec=0.30
+  IF I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_mean_circularity > 0.848
+     AND I__ES_LVM_max_thickness ≤ 16.8
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND W__MYO_LV_ED ≤ 0.747
+  THEN -11 vote(s) for MINF
+
+clause #230  polarity=- (votes AGAINST MINF)  weight=11  literals=3  conditions=3
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.36 prec=0.94 rec=0.42
+  IF I__ED_RVC_mean_circumference > 179
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ES_LVM_std_thickness ≤ 2.72
+  THEN -11 vote(s) for MINF
+
+clause #179  polarity=- (votes AGAINST MINF)  weight=11  literals=7  conditions=7
+  train: coverage=0.18 prec=1.00 rec=0.23 | test: coverage=0.16 prec=0.75 rec=0.15
+  IF I__ED_LVC_volume_per_bsa > 59.7
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_RVC_max_circumference > 211
+     AND I__dyn_LVC_vol_median > 107
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND W__RV_LV_ED ≤ 0.879
+     AND W__RV_LV_ES ≤ 1.72
+  THEN -11 vote(s) for MINF
+
+clause #203  polarity=- (votes AGAINST MINF)  weight=10  literals=1  conditions=1
+  train: coverage=0.33 prec=0.97 rec=0.40 | test: coverage=0.42 prec=0.90 rec=0.47
+  IF I__ED_RVC_volume_per_bsa > 86.7
+  THEN -10 vote(s) for MINF
+
+clause #325  polarity=- (votes AGAINST MINF)  weight=10  literals=1  conditions=1
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.38 prec=0.95 rec=0.45
+  IF I__ES_LVM_min_thickness > 3.57
+  THEN -10 vote(s) for MINF
+
+clause #244  polarity=- (votes AGAINST MINF)  weight=10  literals=3  conditions=3
+  train: coverage=0.54 prec=0.85 rec=0.57 | test: coverage=0.60 prec=0.83 rec=0.62
+  IF I__ED_LVM_mean_thickness ≤ 7.92
+     AND I__ED_RVC_mean_circumference > 170
+     AND I__dyn_RVC_vol_median > 75.7
+  THEN -10 vote(s) for MINF
+
+clause #290  polarity=- (votes AGAINST MINF)  weight=10  literals=5  conditions=5
+  train: coverage=0.24 prec=0.96 rec=0.29 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_RVC_mean_circumference > 193
+     AND I__ES_RVC_max_circumference > 231
+     AND I__dyn_RVC_vol_median > 121
+     AND W__weight ≤ 80
+  THEN -10 vote(s) for MINF
+
+clause #201  polarity=- (votes AGAINST MINF)  weight=10  literals=8  conditions=8
+  train: coverage=0.10 prec=1.00 rec=0.12 | test: coverage=0.10 prec=0.80 rec=0.10
+  IF I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_LVM_septum_std_thickness ≤ 2.2
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference > 254
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_RVC_vol_skewness > -0.3
+     AND W__EF_RV ≤ 0.514
+     AND W__MYO_LV_ED ≤ 0.709
+  THEN -10 vote(s) for MINF
+
+clause #342  polarity=- (votes AGAINST MINF)  weight=10  literals=5  conditions=5
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.34 prec=0.94 rec=0.40
+  IF I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 2.47
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ES ≤ 2.24
+  THEN -10 vote(s) for MINF
+
+clause #207  polarity=- (votes AGAINST MINF)  weight=9  literals=3  conditions=3
+  train: coverage=0.53 prec=0.96 rec=0.64 | test: coverage=0.50 prec=0.92 rec=0.57
+  IF I__ED_RVC_max_circumference > 240
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND K__ES_MWT_mean_std ≤ 2.17
+  THEN -9 vote(s) for MINF
+
+clause #344  polarity=- (votes AGAINST MINF)  weight=9  literals=6  conditions=5
+  train: coverage=0.27 prec=0.89 rec=0.30 | test: coverage=0.38 prec=0.95 rec=0.45
+  IF I__ED_LVC_mean_circularity > 0.86
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+     AND I__ED_LVM_std_thickness ≤ 1.89
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND K__ES_MWT_std_std ≤ 0.76
+  THEN -9 vote(s) for MINF
+
+clause #220  polarity=- (votes AGAINST MINF)  weight=8  literals=2  conditions=2
+  train: coverage=0.39 prec=0.95 rec=0.46 | test: coverage=0.34 prec=0.88 rec=0.38
+  IF I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.11
+  THEN -8 vote(s) for MINF
+
+clause #229  polarity=- (votes AGAINST MINF)  weight=8  literals=1  conditions=1
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.30 prec=0.93 rec=0.35
+  IF I__ES_LVM_septum_std_thickness ≤ 1.79
+  THEN -8 vote(s) for MINF
+
+clause #216  polarity=- (votes AGAINST MINF)  weight=8  literals=2  conditions=2
+  train: coverage=0.30 prec=0.97 rec=0.36 | test: coverage=0.38 prec=0.95 rec=0.45
+  IF I__ES_LVM_septum_std_thickness ≤ 2.06
+     AND W__MYO_LV_ED ≤ 0.747
+  THEN -8 vote(s) for MINF
+
+clause #309  polarity=- (votes AGAINST MINF)  weight=8  literals=3  conditions=3
+  train: coverage=0.46 prec=0.96 rec=0.55 | test: coverage=0.42 prec=0.86 rec=0.45
+  IF I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_RVC_max_circumference > 211
+     AND I__dyn_LVC_vol_median > 95.5
+  THEN -8 vote(s) for MINF
+
+clause #255  polarity=- (votes AGAINST MINF)  weight=8  literals=4  conditions=3
+  train: coverage=0.26 prec=1.00 rec=0.33 | test: coverage=0.28 prec=0.93 rec=0.33
+  IF I__ED_LVC_mean_circularity > 0.86
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_LVM_std_thickness ≤ 2.22
+  THEN -8 vote(s) for MINF
+
+clause #267  polarity=- (votes AGAINST MINF)  weight=8  literals=5  conditions=4
+  train: coverage=0.43 prec=0.74 rec=0.40 | test: coverage=0.46 prec=0.65 rec=0.38
+  IF I__ED_RVC_max_circumference > 256
+     AND I__ES_LVC_max_circumference > 135
+     AND I__dyn_LVC_vol_median > 88.5
+     AND W__EF_LV ≤ 0.679
+  THEN -8 vote(s) for MINF
+
+clause #237  polarity=- (votes AGAINST MINF)  weight=7  literals=1  conditions=1
+  train: coverage=0.34 prec=0.91 rec=0.39 | test: coverage=0.32 prec=0.94 rec=0.38
+  IF I__ES_LVM_max_thickness ≤ 15.7
+  THEN -7 vote(s) for MINF
+
+clause #278  polarity=- (votes AGAINST MINF)  weight=6  literals=1  conditions=1
+  train: coverage=0.77 prec=0.78 rec=0.75 | test: coverage=0.82 prec=0.85 rec=0.88
+  IF I__dyn_RVC_vol_kurtosis > -1.42
+  THEN -6 vote(s) for MINF
+
+clause #234  polarity=- (votes AGAINST MINF)  weight=6  literals=2  conditions=2
+  train: coverage=0.25 prec=1.00 rec=0.31 | test: coverage=0.28 prec=0.93 rec=0.33
+  IF K__ES_MWT_mean_std ≤ 2.17
+     AND W__height ≤ 166
+  THEN -6 vote(s) for MINF
+
+clause #292  polarity=- (votes AGAINST MINF)  weight=6  literals=4  conditions=3
+  train: coverage=0.11 prec=1.00 rec=0.14 | test: coverage=0.14 prec=0.86 rec=0.15
+  IF I__ED_LVC_mean_circularity > 0.863
+     AND I__ES_LVM_std_thickness ≤ 2.22
+     AND W__MYO_LV_ES ≤ 1.19
+  THEN -6 vote(s) for MINF
+
+clause #297  polarity=- (votes AGAINST MINF)  weight=6  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.18 prec=0.89 rec=0.20
+  IF I__ES_RVC_max_circumference > 270
+  THEN -6 vote(s) for MINF
+
+clause #302  polarity=- (votes AGAINST MINF)  weight=6  literals=2  conditions=2
+  train: coverage=0.22 prec=0.91 rec=0.25 | test: coverage=0.20 prec=0.80 rec=0.20
+  IF I__ED_LVC_max_circumference > 223
+     AND I__ES_LVM_max_thickness ≤ 18.9
+  THEN -6 vote(s) for MINF
+
+clause #280  polarity=- (votes AGAINST MINF)  weight=6  literals=2  conditions=2
+  train: coverage=0.21 prec=0.90 rec=0.24 | test: coverage=0.28 prec=0.79 rec=0.28
+  IF I__ED_LVC_volume_per_bsa > 73.1
+     AND W__EF_RV ≤ 0.416
+  THEN -6 vote(s) for MINF
+
+clause #243  polarity=- (votes AGAINST MINF)  weight=6  literals=3  conditions=2
+  train: coverage=0.26 prec=1.00 rec=0.33 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ES_LVM_septum_std_thickness ≤ 2.06
+     AND K__ES_MWT_mean_std ≤ 1.67
+  THEN -6 vote(s) for MINF
+
+clause #313  polarity=- (votes AGAINST MINF)  weight=5  literals=1  conditions=1
+  train: coverage=0.22 prec=1.00 rec=0.28 | test: coverage=0.28 prec=0.86 rec=0.30
+  IF I__ES_RVC_mean_circumference > 184
+  THEN -5 vote(s) for MINF
+
+clause #211  polarity=- (votes AGAINST MINF)  weight=5  literals=2  conditions=2
+  train: coverage=0.12 prec=1.00 rec=0.15 | test: coverage=0.02 prec=1.00 rec=0.03
+  IF I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__dyn_RVC_vol_std ≤ 11.2
+  THEN -5 vote(s) for MINF
+
+clause #235  polarity=- (votes AGAINST MINF)  weight=5  literals=1  conditions=1
+  train: coverage=0.12 prec=1.00 rec=0.15 | test: coverage=0.04 prec=1.00 rec=0.05
+  IF W__EF_RV ≤ 0.242
+  THEN -5 vote(s) for MINF
+
+clause #239  polarity=- (votes AGAINST MINF)  weight=5  literals=1  conditions=1
+  train: coverage=0.56 prec=0.95 rec=0.66 | test: coverage=0.48 prec=0.96 rec=0.57
+  IF I__ES_LVM_septum_std_thickness ≤ 2.2
+  THEN -5 vote(s) for MINF
+
+clause #311  polarity=- (votes AGAINST MINF)  weight=5  literals=2  conditions=2
+  train: coverage=0.19 prec=0.89 rec=0.21 | test: coverage=0.06 prec=0.67 rec=0.05
+  IF I__dyn_LVM_vol_skewness ≤ 0.423
+     AND I__dyn_RVC_vol_std ≤ 15.2
+  THEN -5 vote(s) for MINF
+
+clause #269  polarity=- (votes AGAINST MINF)  weight=4  literals=4  conditions=4
+  train: coverage=0.18 prec=1.00 rec=0.23 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__ES_LVM_septum_std_thickness ≤ 1.79
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND W__height ≤ 175
+  THEN -4 vote(s) for MINF
+
+clause #289  polarity=- (votes AGAINST MINF)  weight=4  literals=1  conditions=1
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.40 prec=0.95 rec=0.47
+  IF I__ES_LVM_septum_std_thickness ≤ 2.06
+  THEN -4 vote(s) for MINF
+
+clause #276  polarity=- (votes AGAINST MINF)  weight=4  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.18 prec=0.89 rec=0.20
+  IF I__ES_RVC_max_circumference > 270
+  THEN -4 vote(s) for MINF
+
+clause #190  polarity=- (votes AGAINST MINF)  weight=4  literals=1  conditions=1
+  train: coverage=0.56 prec=0.95 rec=0.66 | test: coverage=0.48 prec=0.96 rec=0.57
+  IF I__ES_LVM_septum_std_thickness ≤ 2.2
+  THEN -4 vote(s) for MINF
+
+clause #175  polarity=- (votes AGAINST MINF)  weight=3  literals=2  conditions=2
+  train: coverage=0.30 prec=0.97 rec=0.36 | test: coverage=0.34 prec=0.82 rec=0.35
+  IF I__ES_RVC_mean_circumference > 175
+     AND K__ES_MWT_std_std ≤ 0.872
+  THEN -3 vote(s) for MINF
+
+clause #198  polarity=- (votes AGAINST MINF)  weight=3  literals=2  conditions=2
+  train: coverage=0.59 prec=0.93 rec=0.69 | test: coverage=0.48 prec=0.96 rec=0.57
+  IF I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+  THEN -3 vote(s) for MINF
+
+clause #283  polarity=- (votes AGAINST MINF)  weight=3  literals=1  conditions=1
+  train: coverage=0.78 prec=0.81 rec=0.79 | test: coverage=0.68 prec=0.85 rec=0.72
+  IF K__ED_MWT_std_std ≤ 0.506
+  THEN -3 vote(s) for MINF
+
+clause #252  polarity=- (votes AGAINST MINF)  weight=3  literals=1  conditions=1
+  train: coverage=0.78 prec=0.88 rec=0.86 | test: coverage=0.82 prec=0.83 rec=0.85
+  IF K__ES_MWT_mean_std ≤ 2.52
+  THEN -3 vote(s) for MINF
+
+clause #212  polarity=- (votes AGAINST MINF)  weight=3  literals=3  conditions=3
+  train: coverage=0.09 prec=1.00 rec=0.11 | test: coverage=0.12 prec=0.67 rec=0.10
+  IF I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_LVM_min_thickness > 1.93
+     AND W__MYO_LV_ES ≤ 4.44
+  THEN -3 vote(s) for MINF
+
+clause #194  polarity=- (votes AGAINST MINF)  weight=2  literals=1  conditions=1
+  train: coverage=0.34 prec=0.94 rec=0.40 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF K__ES_MWT_std_std ≤ 0.484
+  THEN -2 vote(s) for MINF
+
+clause #209  polarity=- (votes AGAINST MINF)  weight=1  literals=1  conditions=1
+  train: coverage=0.11 prec=1.00 rec=0.14 | test: coverage=0.14 prec=0.86 rec=0.15
+  IF I__ES_LVC_max_circumference > 216
+  THEN -1 vote(s) for MINF
+
+clause #254  polarity=- (votes AGAINST MINF)  weight=1  literals=1  conditions=1
+  train: coverage=0.44 prec=0.91 rec=0.50 | test: coverage=0.56 prec=0.86 rec=0.60
+  IF I__ES_RVC_volume_per_bsa > 38.8
+  THEN -1 vote(s) for MINF
+
+clause #339  polarity=- (votes AGAINST MINF)  weight=1  literals=1  conditions=1
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.40 prec=0.95 rec=0.47
+  IF I__ES_LVM_septum_std_thickness ≤ 2.06
+  THEN -1 vote(s) for MINF
+
+clause #346  polarity=- (votes AGAINST MINF)  weight=1  literals=1  conditions=1
+  train: coverage=0.76 prec=0.78 rec=0.74 | test: coverage=0.80 prec=0.82 rec=0.82
+  IF I__dyn_dt_vmin_LVC_RVC > -2
+  THEN -1 vote(s) for MINF
+
+===== NOR - positive clauses firing: 3, total weight +12 =====
+
+clause #137  polarity=+ (votes FOR NOR)  weight=6  literals=4  conditions=4
+  train: coverage=0.13 prec=0.38 rec=0.25 | test: coverage=0.08 prec=0.00 rec=0.00
+  IF I__ED_LVM_std_thickness ≤ 1.72
+     AND I__ES_LVC_mean_circumference > 96.4
+     AND I__dyn_LVM_vol_skewness > -0.175
+     AND K__ED_MWT_std_std ≤ 0.288
+  THEN +6 vote(s) for NOR
+
+clause #146  polarity=+ (votes FOR NOR)  weight=5  literals=3  conditions=3
+  train: coverage=0.47 prec=0.30 rec=0.70 | test: coverage=0.50 prec=0.24 rec=0.60
+  IF I__ES_LVM_max_thickness ≤ 18.9
+     AND I__dyn_RVC_vol_median > 89.7
+     AND K__ES_MWT_std_std ≤ 0.872
+  THEN +5 vote(s) for NOR
+
+clause #91  polarity=+ (votes FOR NOR)  weight=1  literals=1  conditions=1
+  train: coverage=0.23 prec=0.26 rec=0.30 | test: coverage=0.24 prec=0.25 rec=0.30
+  IF K__ES_MWT_std_std ≤ 0.393
+  THEN +1 vote(s) for NOR
+
+===== NOR - negative clauses firing: 68, total weight -443 =====
+
+clause #276  polarity=- (votes AGAINST NOR)  weight=14  literals=1  conditions=1
+  train: coverage=0.44 prec=1.00 rec=0.55 | test: coverage=0.46 prec=0.96 rec=0.55
+  IF I__ES_LVC_mean_circumference > 112
+  THEN -14 vote(s) for NOR
+
+clause #199  polarity=- (votes AGAINST NOR)  weight=13  literals=3  conditions=3
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.36 prec=0.94 rec=0.42
+  IF I__dyn_RVC_vol_skewness > 0.121
+     AND W__RV_LV_ED ≤ 1.01
+     AND W__height > 160
+  THEN -13 vote(s) for NOR
+
+clause #341  polarity=- (votes AGAINST NOR)  weight=13  literals=1  conditions=1
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.52 prec=0.96 rec=0.62
+  IF W__MYO_LV_ES ≤ 1.49
+  THEN -13 vote(s) for NOR
+
+clause #180  polarity=- (votes AGAINST NOR)  weight=12  literals=8  conditions=7
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.12 prec=1.00 rec=0.15
+  IF I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__dyn_LVC_vol_std ≤ 20
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND I__dyn_RVC_vol_median > 111
+     AND W__height ≤ 182
+  THEN -12 vote(s) for NOR
+
+clause #304  polarity=- (votes AGAINST NOR)  weight=12  literals=5  conditions=5
+  train: coverage=0.61 prec=0.82 rec=0.62 | test: coverage=0.42 prec=0.90 rec=0.47
+  IF I__ED_LVM_min_thickness ≤ 3.67
+     AND I__dyn_LVC_vol_median > 57.4
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND W__EF_LV ≤ 0.628
+     AND W__weight ≤ 96
+  THEN -12 vote(s) for NOR
+
+clause #194  polarity=- (votes AGAINST NOR)  weight=12  literals=4  conditions=3
+  train: coverage=0.30 prec=1.00 rec=0.38 | test: coverage=0.26 prec=0.92 rec=0.30
+  IF I__ES_RVC_size_apical ≤ 72.3
+     AND I__dyn_LVM_dyn_EF > 0.00577
+     AND W__RV_LV_ED ≤ 0.879
+  THEN -12 vote(s) for NOR
+
+clause #221  polarity=- (votes AGAINST NOR)  weight=11  literals=3  conditions=3
+  train: coverage=0.72 prec=0.88 rec=0.79 | test: coverage=0.78 prec=0.85 rec=0.82
+  IF I__ES_LVM_septum_std_thickness > 1.41
+     AND I__dyn_RVC_vol_skewness > -0.556
+     AND W__height ≤ 182
+  THEN -11 vote(s) for NOR
+
+clause #227  polarity=- (votes AGAINST NOR)  weight=11  literals=4  conditions=4
+  train: coverage=0.47 prec=0.74 rec=0.44 | test: coverage=0.50 prec=0.68 rec=0.42
+  IF I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness ≤ 4.5
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 4
+     AND K__ES_MWT_std_std ≤ 0.634
+  THEN -11 vote(s) for NOR
+
+clause #283  polarity=- (votes AGAINST NOR)  weight=11  literals=1  conditions=1
+  train: coverage=0.67 prec=0.88 rec=0.74 | test: coverage=0.46 prec=0.83 rec=0.47
+  IF I__dyn_LVC_vol_std ≤ 26.6
+  THEN -11 vote(s) for NOR
+
+clause #222  polarity=- (votes AGAINST NOR)  weight=11  literals=1  conditions=1
+  train: coverage=0.56 prec=0.95 rec=0.66 | test: coverage=0.68 prec=0.88 rec=0.75
+  IF I__dyn_LVM_vol_skewness ≤ 0.172
+  THEN -11 vote(s) for NOR
+
+clause #338  polarity=- (votes AGAINST NOR)  weight=10  literals=2  conditions=2
+  train: coverage=0.30 prec=1.00 rec=0.38 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ED_RVC_mean_circularity ≤ 0.599
+     AND I__ES_LVC_max_circumference > 167
+  THEN -10 vote(s) for NOR
+
+clause #288  polarity=- (votes AGAINST NOR)  weight=10  literals=4  conditions=4
+  train: coverage=0.42 prec=1.00 rec=0.53 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ES_LVC_max_circumference > 135
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND W__EF_LV ≤ 0.55
+  THEN -10 vote(s) for NOR
+
+clause #257  polarity=- (votes AGAINST NOR)  weight=10  literals=3  conditions=2
+  train: coverage=0.31 prec=0.97 rec=0.38 | test: coverage=0.34 prec=0.88 rec=0.38
+  IF I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_septum_mean_thickness ≤ 9.85
+  THEN -10 vote(s) for NOR
+
+clause #313  polarity=- (votes AGAINST NOR)  weight=10  literals=5  conditions=5
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__ES_RVC_max_circumference > 254
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_LVM_vol_skewness ≤ 0.172
+     AND W__EF_LV ≤ 0.628
+     AND W__weight > 61
+  THEN -10 vote(s) for NOR
+
+clause #266  polarity=- (votes AGAINST NOR)  weight=9  literals=1  conditions=1
+  train: coverage=0.44 prec=1.00 rec=0.55 | test: coverage=0.46 prec=0.96 rec=0.55
+  IF I__ES_LVC_mean_circumference > 112
+  THEN -9 vote(s) for NOR
+
+clause #256  polarity=- (votes AGAINST NOR)  weight=9  literals=3  conditions=3
+  train: coverage=0.52 prec=0.85 rec=0.55 | test: coverage=0.44 prec=0.68 rec=0.38
+  IF I__ED_RVC_size_apical ≤ 202
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 2
+  THEN -9 vote(s) for NOR
+
+clause #299  polarity=- (votes AGAINST NOR)  weight=9  literals=2  conditions=2
+  train: coverage=0.42 prec=1.00 rec=0.53 | test: coverage=0.42 prec=1.00 rec=0.53
+  IF I__ES_LVC_volume_per_bsa > 37.8
+     AND I__dyn_LVC_vol_skewness > -0.511
+  THEN -9 vote(s) for NOR
+
+clause #229  polarity=- (votes AGAINST NOR)  weight=9  literals=10  conditions=9
+  train: coverage=0.16 prec=1.00 rec=0.20 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ED_LVC_max_circumference > 201
+     AND I__ED_LVC_mean_circumference > 156
+     AND I__ED_LVM_volume_per_bsa > 52
+     AND I__ES_LVC_max_circumference > 143
+     AND I__ES_LVC_mean_circumference > 102
+     AND I__ES_RVC_mean_circularity ≤ 0.528
+     AND I__dyn_LVC_vol_median > 88.5
+     AND I__dyn_RVC_vol_skewness > -0.177
+     AND W__EF_LV ≤ 0.55
+  THEN -9 vote(s) for NOR
+
+clause #197  polarity=- (votes AGAINST NOR)  weight=9  literals=3  conditions=3
+  train: coverage=0.27 prec=0.96 rec=0.33 | test: coverage=0.40 prec=0.90 rec=0.45
+  IF I__ED_RVC_volume_per_bsa > 61.6
+     AND I__dyn_RVC_vol_skewness > -0.556
+     AND W__MYO_LV_ED ≤ 0.654
+  THEN -9 vote(s) for NOR
+
+clause #216  polarity=- (votes AGAINST NOR)  weight=9  literals=9  conditions=7
+  train: coverage=0.12 prec=1.00 rec=0.15 | test: coverage=0.14 prec=0.86 rec=0.15
+  IF I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 9.85
+     AND I__ES_RVC_volume_per_bsa > 38.8
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.28
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND I__dyn_LVM_vol_std ≤ 8.63
+  THEN -9 vote(s) for NOR
+
+clause #213  polarity=- (votes AGAINST NOR)  weight=8  literals=4  conditions=3
+  train: coverage=0.48 prec=0.96 rec=0.57 | test: coverage=0.36 prec=0.89 rec=0.40
+  IF I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+     AND I__dyn_LVC_vol_std ≤ 26.6
+  THEN -8 vote(s) for NOR
+
+clause #235  polarity=- (votes AGAINST NOR)  weight=8  literals=3  conditions=3
+  train: coverage=0.49 prec=0.86 rec=0.53 | test: coverage=0.44 prec=0.64 rec=0.35
+  IF I__dyn_LVM_vol_std ≤ 11.8
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_RVC_vol_std ≤ 23.9
+  THEN -8 vote(s) for NOR
+
+clause #196  polarity=- (votes AGAINST NOR)  weight=8  literals=3  conditions=3
+  train: coverage=0.48 prec=0.88 rec=0.53 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF I__ES_LVC_volume_per_bsa > 25.4
+     AND W__EF_LV ≤ 0.594
+     AND W__weight > 61
+  THEN -8 vote(s) for NOR
+
+clause #259  polarity=- (votes AGAINST NOR)  weight=8  literals=1  conditions=1
+  train: coverage=0.34 prec=0.94 rec=0.40 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__dyn_LVC_vol_std ≤ 17.5
+  THEN -8 vote(s) for NOR
+
+clause #300  polarity=- (votes AGAINST NOR)  weight=8  literals=1  conditions=1
+  train: coverage=0.33 prec=0.97 rec=0.40 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF I__ES_RVC_mean_circumference > 175
+  THEN -8 vote(s) for NOR
+
+clause #264  polarity=- (votes AGAINST NOR)  weight=7  literals=2  conditions=2
+  train: coverage=0.40 prec=0.93 rec=0.46 | test: coverage=0.52 prec=0.73 rec=0.47
+  IF I__ED_LVM_min_thickness ≤ 3.14
+     AND W__MYO_LV_ED ≤ 0.709
+  THEN -7 vote(s) for NOR
+
+clause #178  polarity=- (votes AGAINST NOR)  weight=7  literals=2  conditions=2
+  train: coverage=0.32 prec=0.94 rec=0.38 | test: coverage=0.38 prec=0.84 rec=0.40
+  IF I__ES_LVM_mean_thickness ≤ 10
+     AND W__height ≤ 179
+  THEN -7 vote(s) for NOR
+
+clause #226  polarity=- (votes AGAINST NOR)  weight=7  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__ES_RVC_max_circumference > 270
+  THEN -7 vote(s) for NOR
+
+clause #336  polarity=- (votes AGAINST NOR)  weight=7  literals=3  conditions=3
+  train: coverage=0.26 prec=0.96 rec=0.31 | test: coverage=0.20 prec=0.90 rec=0.23
+  IF I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__ES_RVC_volume_per_bsa > 47.4
+     AND I__dyn_RVC_vol_std ≤ 33
+  THEN -7 vote(s) for NOR
+
+clause #298  polarity=- (votes AGAINST NOR)  weight=7  literals=1  conditions=1
+  train: coverage=0.56 prec=0.98 rec=0.69 | test: coverage=0.58 prec=0.86 rec=0.62
+  IF W__RV_LV_ED ≤ 1.01
+  THEN -7 vote(s) for NOR
+
+clause #349  polarity=- (votes AGAINST NOR)  weight=7  literals=2  conditions=2
+  train: coverage=0.26 prec=1.00 rec=0.33 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ES_RVC_mean_circumference > 175
+     AND I__ES_RVC_volume_per_bsa > 47.4
+  THEN -7 vote(s) for NOR
+
+clause #217  polarity=- (votes AGAINST NOR)  weight=7  literals=3  conditions=3
+  train: coverage=0.30 prec=0.97 rec=0.36 | test: coverage=0.28 prec=0.86 rec=0.30
+  IF I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__ES_LVM_septum_mean_thickness ≤ 9.85
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.829
+  THEN -7 vote(s) for NOR
+
+clause #314  polarity=- (votes AGAINST NOR)  weight=6  literals=6  conditions=6
+  train: coverage=0.33 prec=0.76 rec=0.31 | test: coverage=0.24 prec=0.75 rec=0.23
+  IF I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_RVC_mean_circularity > 0.465
+     AND I__ED_RVC_size_apical ≤ 494
+     AND I__ES_LVM_min_thickness > 1.56
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND W__weight ≤ 96
+  THEN -6 vote(s) for NOR
+
+clause #294  polarity=- (votes AGAINST NOR)  weight=6  literals=4  conditions=4
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.26 prec=0.92 rec=0.30
+  IF I__dyn_LVM_dyn_EF > 0.00577
+     AND K__ED_MWT_mean_std > 1.09
+     AND W__RV_LV_ED ≤ 1.01
+     AND W__height ≤ 179
+  THEN -6 vote(s) for NOR
+
+clause #331  polarity=- (votes AGAINST NOR)  weight=6  literals=1  conditions=1
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ES_LVC_max_circumference > 167
+  THEN -6 vote(s) for NOR
+
+clause #334  polarity=- (votes AGAINST NOR)  weight=6  literals=1  conditions=1
+  train: coverage=0.33 prec=0.97 rec=0.40 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF I__ES_RVC_max_circumference > 254
+  THEN -6 vote(s) for NOR
+
+clause #207  polarity=- (votes AGAINST NOR)  weight=5  literals=3  conditions=3
+  train: coverage=0.44 prec=0.95 rec=0.53 | test: coverage=0.48 prec=0.96 rec=0.57
+  IF I__ES_LVC_max_circumference > 135
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__dyn_LVC_vol_median > 95.5
+  THEN -5 vote(s) for NOR
+
+clause #181  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.23 prec=0.91 rec=0.26 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__dyn_RVC_vol_median > 163
+  THEN -5 vote(s) for NOR
+
+clause #348  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.44 prec=0.84 rec=0.46 | test: coverage=0.52 prec=0.92 rec=0.60
+  IF I__ES_RVC_mean_circumference > 168
+  THEN -5 vote(s) for NOR
+
+clause #339  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.29 prec=0.97 rec=0.35 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__dyn_LVM_dyn_EF ≤ 0.0805
+     AND W__EF_RV ≤ 0.416
+  THEN -5 vote(s) for NOR
+
+clause #238  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.52 prec=0.96 rec=0.62
+  IF W__MYO_LV_ES ≤ 1.49
+  THEN -5 vote(s) for NOR
+
+clause #220  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.30 prec=0.97 rec=0.36 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ES_RVC_mean_circumference > 175
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+  THEN -5 vote(s) for NOR
+
+clause #292  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ES_RVC_volume_per_bsa > 68.3
+  THEN -5 vote(s) for NOR
+
+clause #297  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.25 prec=1.00 rec=0.31 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ES_RVC_mean_circumference > 175
+     AND W__MYO_LV_ED ≤ 0.747
+  THEN -5 vote(s) for NOR
+
+clause #189  polarity=- (votes AGAINST NOR)  weight=4  literals=4  conditions=4
+  train: coverage=0.22 prec=1.00 rec=0.28 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF I__ED_LVC_mean_circumference > 164
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND K__ED_MWT_std_std ≤ 0.506
+  THEN -4 vote(s) for NOR
+
+clause #210  polarity=- (votes AGAINST NOR)  weight=4  literals=3  conditions=3
+  train: coverage=0.21 prec=0.95 rec=0.25 | test: coverage=0.20 prec=0.90 rec=0.23
+  IF I__dyn_RVC_vol_kurtosis ≤ -1.06
+     AND I__dyn_RVC_vol_median > 138
+     AND W__EF_RV ≤ 0.666
+  THEN -4 vote(s) for NOR
+
+clause #193  polarity=- (votes AGAINST NOR)  weight=4  literals=1  conditions=1
+  train: coverage=0.49 prec=0.86 rec=0.53 | test: coverage=0.54 prec=0.70 rec=0.47
+  IF W__height ≤ 170
+  THEN -4 vote(s) for NOR
+
+clause #195  polarity=- (votes AGAINST NOR)  weight=4  literals=7  conditions=7
+  train: coverage=0.34 prec=0.91 rec=0.39 | test: coverage=0.18 prec=0.78 rec=0.17
+  IF I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__dyn_LVM_dyn_EF ≤ 0.044
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND W__weight ≤ 80
+  THEN -4 vote(s) for NOR
+
+clause #287  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=2
+  train: coverage=0.42 prec=0.98 rec=0.51 | test: coverage=0.42 prec=0.95 rec=0.50
+  IF I__dyn_RVC_vol_std ≤ 33
+     AND W__MYO_LV_ES ≤ 1.49
+  THEN -4 vote(s) for NOR
+
+clause #275  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=1
+  train: coverage=0.34 prec=0.94 rec=0.40 | test: coverage=0.44 prec=0.82 rec=0.45
+  IF W__MYO_LV_ED ≤ 0.654
+  THEN -4 vote(s) for NOR
+
+clause #271  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=2
+  train: coverage=0.55 prec=0.89 rec=0.61 | test: coverage=0.66 prec=0.91 rec=0.75
+  IF I__ED_RVC_max_circumference > 240
+     AND K__ED_MWT_mean_std > 1.25
+  THEN -4 vote(s) for NOR
+
+clause #251  polarity=- (votes AGAINST NOR)  weight=4  literals=1  conditions=1
+  train: coverage=0.44 prec=0.91 rec=0.50 | test: coverage=0.60 prec=0.83 rec=0.62
+  IF I__dyn_RVC_vol_skewness > 0.121
+  THEN -4 vote(s) for NOR
+
+clause #311  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=2
+  train: coverage=0.29 prec=1.00 rec=0.36 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ES_RVC_mean_circumference > 175
+     AND I__dyn_LVC_vol_skewness > -0.369
+  THEN -4 vote(s) for NOR
+
+clause #333  polarity=- (votes AGAINST NOR)  weight=4  literals=1  conditions=1
+  train: coverage=0.44 prec=1.00 rec=0.55 | test: coverage=0.46 prec=0.96 rec=0.55
+  IF I__ES_LVC_mean_circumference > 112
+  THEN -4 vote(s) for NOR
+
+clause #325  polarity=- (votes AGAINST NOR)  weight=4  literals=3  conditions=3
+  train: coverage=0.35 prec=0.89 rec=0.39 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF I__ED_RVC_mean_circumference > 204
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__dyn_RVC_vol_skewness > -0.556
+  THEN -4 vote(s) for NOR
+
+clause #289  polarity=- (votes AGAINST NOR)  weight=4  literals=3  conditions=3
+  train: coverage=0.47 prec=0.89 rec=0.53 | test: coverage=0.50 prec=0.84 rec=0.53
+  IF I__ED_LVM_min_thickness ≤ 3.06
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND K__ED_MWT_std_std > 0.198
+  THEN -4 vote(s) for NOR
+
+clause #310  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=2
+  train: coverage=0.26 prec=0.96 rec=0.31 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF I__ES_LVC_mean_circumference > 102
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.21
+  THEN -4 vote(s) for NOR
+
+clause #224  polarity=- (votes AGAINST NOR)  weight=3  literals=1  conditions=1
+  train: coverage=0.55 prec=0.93 rec=0.64 | test: coverage=0.60 prec=0.90 rec=0.68
+  IF I__ES_LVC_max_circumference > 135
+  THEN -3 vote(s) for NOR
+
+clause #344  polarity=- (votes AGAINST NOR)  weight=3  literals=1  conditions=1
+  train: coverage=0.56 prec=0.98 rec=0.69 | test: coverage=0.58 prec=0.86 rec=0.62
+  IF W__RV_LV_ED ≤ 1.01
+  THEN -3 vote(s) for NOR
+
+clause #308  polarity=- (votes AGAINST NOR)  weight=3  literals=1  conditions=1
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.36 prec=1.00 rec=0.45
+  IF I__ES_LVC_volume_per_bsa > 56.3
+  THEN -3 vote(s) for NOR
+
+clause #263  polarity=- (votes AGAINST NOR)  weight=2  literals=3  conditions=3
+  train: coverage=0.30 prec=1.00 rec=0.38 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ED_LVC_max_circumference > 187
+     AND I__ES_LVC_mean_circumference > 112
+     AND I__ES_LVM_septum_mean_thickness ≤ 10.6
+  THEN -2 vote(s) for NOR
+
+clause #254  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.23 prec=0.74 rec=0.21 | test: coverage=0.24 prec=0.75 rec=0.23
+  IF K__ES_MWT_std_std ≤ 0.393
+  THEN -2 vote(s) for NOR
+
+clause #231  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.56 prec=0.89 rec=0.62 | test: coverage=0.38 prec=0.89 rec=0.42
+  IF I__dyn_LVC_vol_std ≤ 24.5
+  THEN -2 vote(s) for NOR
+
+clause #247  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF W__EF_RV ≤ 0.37
+  THEN -2 vote(s) for NOR
+
+clause #212  polarity=- (votes AGAINST NOR)  weight=2  literals=2  conditions=2
+  train: coverage=0.39 prec=1.00 rec=0.49 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF I__ES_LVC_volume_per_bsa > 37.8
+     AND W__RV_LV_ES ≤ 0.908
+  THEN -2 vote(s) for NOR
+
+clause #278  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.36 prec=1.00 rec=0.45
+  IF I__ES_LVC_volume_per_bsa > 56.3
+  THEN -2 vote(s) for NOR
+
+clause #309  polarity=- (votes AGAINST NOR)  weight=2  literals=3  conditions=2
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ES_LVC_max_circumference > 135
+     AND W__MYO_LV_ES ≤ 1.19
+  THEN -2 vote(s) for NOR
+
+clause #272  polarity=- (votes AGAINST NOR)  weight=1  literals=2  conditions=2
+  train: coverage=0.38 prec=0.87 rec=0.41 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ES_LVC_mean_circularity ≤ 0.864
+     AND W__EF_LV ≤ 0.594
+  THEN -1 vote(s) for NOR
+
+===== RV - positive clauses firing: 10, total weight +46 =====
+
+clause #2  polarity=+ (votes FOR RV)  weight=6  literals=2  conditions=2
+  train: coverage=0.55 prec=0.18 rec=0.50 | test: coverage=0.50 prec=0.16 rec=0.40
+  IF I__ED_LVM_std_thickness > 1.61
+     AND K__ES_MWT_mean_std ≤ 2.88
+  THEN +6 vote(s) for RV
+
+clause #36  polarity=+ (votes FOR RV)  weight=6  literals=1  conditions=1
+  train: coverage=0.44 prec=0.43 rec=0.95 | test: coverage=0.48 prec=0.33 rec=0.80
+  IF I__ES_RVC_max_circumference > 239
+  THEN +6 vote(s) for RV
+
+clause #146  polarity=+ (votes FOR RV)  weight=6  literals=2  conditions=1
+  train: coverage=0.12 prec=0.25 rec=0.15 | test: coverage=0.02 prec=0.00 rec=0.00
+  IF I__dyn_RVC_vol_std ≤ 11.2
+  THEN +6 vote(s) for RV
+
+clause #166  polarity=+ (votes FOR RV)  weight=6  literals=5  conditions=5
+  train: coverage=0.16 prec=0.69 rec=0.55 | test: coverage=0.18 prec=0.44 rec=0.40
+  IF I__ES_RVC_mean_circumference > 175
+     AND I__dyn_RVC_vol_median > 111
+     AND I__dyn_RVC_vol_skewness ≤ 0.239
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND W__weight ≤ 96
+  THEN +6 vote(s) for RV
+
+clause #46  polarity=+ (votes FOR RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.15 prec=0.40 rec=0.30 | test: coverage=0.20 prec=0.50 rec=0.50
+  IF I__ES_LVC_mean_circularity ≤ 0.864
+     AND K__ED_MWT_std_std ≤ 0.288
+  THEN +5 vote(s) for RV
+
+clause #31  polarity=+ (votes FOR RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.23 prec=0.22 rec=0.25 | test: coverage=0.30 prec=0.27 rec=0.40
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__dyn_LVC_vol_skewness > 0.0615
+  THEN +5 vote(s) for RV
+
+clause #10  polarity=+ (votes FOR RV)  weight=4  literals=2  conditions=2
+  train: coverage=0.32 prec=0.56 rec=0.90 | test: coverage=0.34 prec=0.59 rec=1.00
+  IF I__ES_RVC_mean_circularity > 0.433
+     AND I__ES_RVC_volume_per_bsa > 47.4
+  THEN +4 vote(s) for RV
+
+clause #37  polarity=+ (votes FOR RV)  weight=4  literals=1  conditions=1
+  train: coverage=0.45 prec=0.29 rec=0.65 | test: coverage=0.46 prec=0.22 rec=0.50
+  IF I__dyn_RVC_vol_kurtosis ≤ -1.21
+  THEN +4 vote(s) for RV
+
+clause #113  polarity=+ (votes FOR RV)  weight=3  literals=2  conditions=2
+  train: coverage=0.56 prec=0.34 rec=0.95 | test: coverage=0.64 prec=0.28 rec=0.90
+  IF I__ED_LVC_mean_circumference ≤ 194
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+  THEN +3 vote(s) for RV
+
+clause #38  polarity=+ (votes FOR RV)  weight=1  literals=3  conditions=3
+  train: coverage=0.33 prec=0.30 rec=0.50 | test: coverage=0.16 prec=0.12 rec=0.10
+  IF I__dyn_LVC_vol_std ≤ 20
+     AND I__dyn_LVM_vol_std ≤ 7.79
+     AND W__EF_RV ≤ 0.615
+  THEN +1 vote(s) for RV
+
+===== RV - negative clauses firing: 56, total weight -393 =====
+
+clause #266  polarity=- (votes AGAINST RV)  weight=14  literals=12  conditions=12
+  train: coverage=0.18 prec=1.00 rec=0.23 | test: coverage=0.12 prec=1.00 rec=0.15
+  IF I__ED_LVC_max_circumference > 187
+     AND I__ED_LVC_mean_circumference > 153
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_LVM_mean_thickness ≤ 10.2
+     AND I__ED_LVM_std_thickness > 1.35
+     AND I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ES_LVC_max_circumference > 110
+     AND I__ES_LVC_volume_per_bsa > 56.3
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND W__MYO_LV_ED > 0.529
+     AND W__RV_LV_ES ≤ 0.908
+  THEN -14 vote(s) for RV
+
+clause #192  polarity=- (votes AGAINST RV)  weight=12  literals=9  conditions=9
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.24 prec=0.92 rec=0.28
+  IF I__ED_LVC_mean_circumference > 124
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_RVC_max_circumference > 256
+     AND I__ES_LVC_volume_per_bsa > 18.1
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_LVM_dyn_EF ≤ 0.0805
+     AND W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ED ≤ 0.967
+  THEN -12 vote(s) for RV
+
+clause #187  polarity=- (votes AGAINST RV)  weight=12  literals=4  conditions=4
+  train: coverage=0.41 prec=1.00 rec=0.51 | test: coverage=0.46 prec=0.91 rec=0.53
+  IF I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ES_LVC_mean_circularity > 0.853
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__dyn_RVC_vol_skewness > -0.3
+  THEN -12 vote(s) for RV
+
+clause #257  polarity=- (votes AGAINST RV)  weight=11  literals=2  conditions=2
+  train: coverage=0.54 prec=0.96 rec=0.65 | test: coverage=0.52 prec=1.00 rec=0.65
+  IF I__ES_RVC_size_apical ≤ 72.3
+     AND W__height > 160
+  THEN -11 vote(s) for RV
+
+clause #293  polarity=- (votes AGAINST RV)  weight=11  literals=4  conditions=4
+  train: coverage=0.30 prec=0.97 rec=0.36 | test: coverage=0.36 prec=0.89 rec=0.40
+  IF I__ED_LVC_mean_circumference > 164
+     AND I__ED_LVM_min_thickness ≤ 3.67
+     AND I__ES_LVC_max_circumference > 130
+     AND I__ES_LVC_volume_per_bsa > 30.2
+  THEN -11 vote(s) for RV
+
+clause #326  polarity=- (votes AGAINST RV)  weight=10  literals=3  conditions=3
+  train: coverage=0.22 prec=1.00 rec=0.28 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__ED_LVC_max_circumference > 201
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ES_LVC_max_circumference > 167
+  THEN -10 vote(s) for RV
+
+clause #217  polarity=- (votes AGAINST RV)  weight=10  literals=2  conditions=2
+  train: coverage=0.36 prec=1.00 rec=0.45 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ES_RVC_size_apical ≤ 0
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.89
+  THEN -10 vote(s) for RV
+
+clause #212  polarity=- (votes AGAINST RV)  weight=10  literals=10  conditions=10
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ED_LVM_septum_mean_thickness > 6.38
+     AND I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__ED_RVC_mean_circumference > 170
+     AND I__ES_LVC_mean_circularity > 0.853
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_RVC_mean_circumference > 126
+     AND I__dyn_RVC_vol_median ≤ 190
+     AND K__ED_MWT_mean_std > 1.09
+     AND W__RV_LV_ES ≤ 1.38
+     AND W__weight > 54
+  THEN -10 vote(s) for RV
+
+clause #250  polarity=- (votes AGAINST RV)  weight=9  literals=8  conditions=6
+  train: coverage=0.31 prec=0.97 rec=0.38 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ED_LVM_max_thickness ≤ 13.5
+     AND I__ES_LVC_max_circumference > 130
+     AND I__ES_LVC_volume_per_bsa > 20.9
+     AND I__dyn_LVC_vol_median > 95.5
+     AND W__RV_LV_ED ≤ 1.15
+     AND W__RV_LV_ES ≤ 1.72
+  THEN -9 vote(s) for RV
+
+clause #302  polarity=- (votes AGAINST RV)  weight=9  literals=2  conditions=2
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ED_RVC_size_apical ≤ 851
+     AND W__RV_LV_ES ≤ 0.724
+  THEN -9 vote(s) for RV
+
+clause #314  polarity=- (votes AGAINST RV)  weight=9  literals=2  conditions=2
+  train: coverage=0.53 prec=0.98 rec=0.65 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_RVC_size_apical ≤ 137
+     AND I__ES_RVC_size_apical ≤ 0
+  THEN -9 vote(s) for RV
+
+clause #339  polarity=- (votes AGAINST RV)  weight=9  literals=1  conditions=1
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ES_RVC_mean_circularity ≤ 0.478
+  THEN -9 vote(s) for RV
+
+clause #248  polarity=- (votes AGAINST RV)  weight=9  literals=9  conditions=8
+  train: coverage=0.16 prec=1.00 rec=0.20 | test: coverage=0.18 prec=0.89 rec=0.20
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVM_vol_std ≤ 7.15
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__height ≤ 182
+  THEN -9 vote(s) for RV
+
+clause #246  polarity=- (votes AGAINST RV)  weight=9  literals=6  conditions=4
+  train: coverage=0.37 prec=0.89 rec=0.41 | test: coverage=0.36 prec=0.94 rec=0.42
+  IF I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_max_circumference > 130
+     AND I__dyn_LVC_vol_median > 95.5
+  THEN -9 vote(s) for RV
+
+clause #347  polarity=- (votes AGAINST RV)  weight=9  literals=3  conditions=3
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF I__ED_LVC_volume_per_bsa > 81.6
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND W__RV_LV_ED ≤ 1.01
+  THEN -9 vote(s) for RV
+
+clause #300  polarity=- (votes AGAINST RV)  weight=8  literals=3  conditions=2
+  train: coverage=0.27 prec=0.81 rec=0.28 | test: coverage=0.28 prec=0.93 rec=0.33
+  IF I__ES_RVC_mean_circumference ≤ 209
+     AND -1.26 < I__dyn_LVM_vol_kurtosis ≤ -0.89
+  THEN -8 vote(s) for RV
+
+clause #207  polarity=- (votes AGAINST RV)  weight=8  literals=1  conditions=1
+  train: coverage=0.78 prec=0.99 rec=0.96 | test: coverage=0.60 prec=1.00 rec=0.75
+  IF W__RV_LV_ES ≤ 1.72
+  THEN -8 vote(s) for RV
+
+clause #259  polarity=- (votes AGAINST RV)  weight=8  literals=13  conditions=12
+  train: coverage=0.06 prec=0.83 rec=0.06 | test: coverage=0.12 prec=1.00 rec=0.15
+  IF I__ED_LVM_std_thickness ≤ 1.72
+     AND I__ED_RVC_volume_per_bsa > 66.2
+     AND I__ES_LVC_mean_circularity > 0.853
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__dyn_LVM_vol_skewness ≤ 0.667
+     AND I__dyn_LVM_vol_std ≤ 11.8
+     AND -1.55 < I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND W__MYO_LV_ED ≤ 0.589
+     AND W__RV_LV_ED ≤ 1.32
+  THEN -8 vote(s) for RV
+
+clause #287  polarity=- (votes AGAINST RV)  weight=8  literals=3  conditions=3
+  train: coverage=0.65 prec=0.95 rec=0.78 | test: coverage=0.76 prec=0.87 rec=0.82
+  IF I__ED_LVM_volume_per_bsa > 46.3
+     AND K__ED_MWT_std_std > 0.198
+     AND W__weight > 54
+  THEN -8 vote(s) for RV
+
+clause #269  polarity=- (votes AGAINST RV)  weight=8  literals=4  conditions=4
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF I__dyn_LVM_vol_kurtosis ≤ 0.259
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 0
+     AND W__EF_LV ≤ 0.55
+     AND W__RV_LV_ED ≤ 1.32
+  THEN -8 vote(s) for RV
+
+clause #334  polarity=- (votes AGAINST RV)  weight=8  literals=6  conditions=4
+  train: coverage=0.33 prec=0.97 rec=0.40 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF I__dyn_LVM_vol_skewness ≤ 0.558
+     AND W__RV_LV_ED ≤ 1.15
+     AND W__RV_LV_ES ≤ 1.38
+     AND W__weight ≤ 80
+  THEN -8 vote(s) for RV
+
+clause #341  polarity=- (votes AGAINST RV)  weight=8  literals=5  conditions=4
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF I__ES_LVC_max_circumference > 123
+     AND I__ES_LVC_mean_circularity > 0.853
+     AND K__ED_MWT_mean_std ≤ 2.16
+     AND W__RV_LV_ES ≤ 1.15
+  THEN -8 vote(s) for RV
+
+clause #208  polarity=- (votes AGAINST RV)  weight=8  literals=2  conditions=2
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF I__ES_LVC_volume_per_bsa > 81.3
+     AND I__dyn_LVC_vol_skewness > -0.511
+  THEN -8 vote(s) for RV
+
+clause #213  polarity=- (votes AGAINST RV)  weight=8  literals=3  conditions=3
+  train: coverage=0.37 prec=0.86 rec=0.40 | test: coverage=0.48 prec=0.83 rec=0.50
+  IF I__ES_LVC_max_circumference > 135
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_LVM_vol_std ≤ 7.79
+  THEN -8 vote(s) for RV
+
+clause #249  polarity=- (votes AGAINST RV)  weight=8  literals=1  conditions=1
+  train: coverage=0.78 prec=0.74 rec=0.72 | test: coverage=0.74 prec=0.73 rec=0.68
+  IF I__ED_LVM_septum_std_thickness ≤ 2.78
+  THEN -8 vote(s) for RV
+
+clause #332  polarity=- (votes AGAINST RV)  weight=7  literals=4  conditions=4
+  train: coverage=0.53 prec=0.98 rec=0.65 | test: coverage=0.66 prec=0.85 rec=0.70
+  IF I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__ES_RVC_volume_per_bsa > 18.6
+     AND I__dyn_LVM_vol_kurtosis ≤ 0.259
+  THEN -7 vote(s) for RV
+
+clause #270  polarity=- (votes AGAINST RV)  weight=7  literals=2  conditions=2
+  train: coverage=0.49 prec=0.94 rec=0.57 | test: coverage=0.48 prec=0.92 rec=0.55
+  IF I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__ES_LVC_mean_circumference > 89.9
+  THEN -7 vote(s) for RV
+
+clause #255  polarity=- (votes AGAINST RV)  weight=7  literals=4  conditions=3
+  train: coverage=0.11 prec=1.00 rec=0.14 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_LVM_volume_per_bsa > 64.1
+     AND I__dyn_RVC_vol_skewness > 0.121
+  THEN -7 vote(s) for RV
+
+clause #264  polarity=- (votes AGAINST RV)  weight=7  literals=3  conditions=3
+  train: coverage=0.31 prec=1.00 rec=0.39 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF I__ED_LVC_mean_circularity > 0.849
+     AND I__ES_LVC_max_circumference > 167
+     AND I__dyn_LVC_vol_median > 119
+  THEN -7 vote(s) for RV
+
+clause #195  polarity=- (votes AGAINST RV)  weight=7  literals=1  conditions=1
+  train: coverage=0.77 prec=0.92 rec=0.89 | test: coverage=0.72 prec=1.00 rec=0.90
+  IF I__ED_RVC_volume_per_bsa ≤ 102
+  THEN -7 vote(s) for RV
+
+clause #180  polarity=- (votes AGAINST RV)  weight=7  literals=3  conditions=3
+  train: coverage=0.25 prec=0.96 rec=0.30 | test: coverage=0.14 prec=1.00 rec=0.17
+  IF I__ES_LVM_septum_std_thickness ≤ 1.79
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__dyn_LVM_vol_skewness > -0.593
+  THEN -7 vote(s) for RV
+
+clause #278  polarity=- (votes AGAINST RV)  weight=7  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF I__dyn_LVC_vol_median > 179
+  THEN -7 vote(s) for RV
+
+clause #193  polarity=- (votes AGAINST RV)  weight=6  literals=1  conditions=1
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF I__ES_LVC_max_circumference > 197
+  THEN -6 vote(s) for RV
+
+clause #214  polarity=- (votes AGAINST RV)  weight=6  literals=4  conditions=4
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__dyn_LVC_vol_median > 107
+     AND I__dyn_RVC_vol_kurtosis > -1.35
+     AND I__dyn_RVC_vol_median > 75.7
+     AND W__RV_LV_ED ≤ 1.01
+  THEN -6 vote(s) for RV
+
+clause #223  polarity=- (votes AGAINST RV)  weight=6  literals=3  conditions=3
+  train: coverage=0.26 prec=1.00 rec=0.33 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF I__ED_LVM_std_thickness > 1.61
+     AND I__ED_LVM_volume_per_bsa > 59.8
+     AND W__RV_LV_ES ≤ 0.908
+  THEN -6 vote(s) for RV
+
+clause #183  polarity=- (votes AGAINST RV)  weight=6  literals=1  conditions=1
+  train: coverage=0.89 prec=0.78 rec=0.86 | test: coverage=0.86 prec=0.77 rec=0.82
+  IF I__ED_LVM_septum_std_thickness ≤ 3.41
+  THEN -6 vote(s) for RV
+
+clause #235  polarity=- (votes AGAINST RV)  weight=6  literals=2  conditions=2
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF I__ES_LVC_volume_per_bsa > 81.3
+     AND W__MYO_LV_ES ≤ 1.01
+  THEN -6 vote(s) for RV
+
+clause #343  polarity=- (votes AGAINST RV)  weight=6  literals=2  conditions=2
+  train: coverage=0.41 prec=1.00 rec=0.51 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF I__dyn_LVM_vol_skewness > -0.175
+     AND W__RV_LV_ED ≤ 1.15
+  THEN -6 vote(s) for RV
+
+clause #304  polarity=- (votes AGAINST RV)  weight=6  literals=1  conditions=1
+  train: coverage=0.66 prec=0.88 rec=0.72 | test: coverage=0.60 prec=0.97 rec=0.72
+  IF I__ED_LVM_septum_mean_thickness > 7.47
+  THEN -6 vote(s) for RV
+
+clause #262  polarity=- (votes AGAINST RV)  weight=6  literals=2  conditions=2
+  train: coverage=0.81 prec=0.84 rec=0.85 | test: coverage=0.72 prec=0.83 rec=0.75
+  IF I__dyn_LVM_vol_kurtosis ≤ 0.259
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+  THEN -6 vote(s) for RV
+
+clause #349  polarity=- (votes AGAINST RV)  weight=6  literals=2  conditions=2
+  train: coverage=0.58 prec=0.98 rec=0.71 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_LVC_volume_per_bsa > 59.7
+     AND W__RV_LV_ES ≤ 1.38
+  THEN -6 vote(s) for RV
+
+clause #313  polarity=- (votes AGAINST RV)  weight=6  literals=2  conditions=2
+  train: coverage=0.53 prec=0.96 rec=0.64 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF I__ED_LVC_mean_circumference > 140
+     AND I__ED_RVC_size_apical ≤ 202
+  THEN -6 vote(s) for RV
+
+clause #272  polarity=- (votes AGAINST RV)  weight=5  literals=3  conditions=3
+  train: coverage=0.11 prec=0.91 rec=0.12 | test: coverage=0.14 prec=0.86 rec=0.15
+  IF I__ES_LVM_max_thickness ≤ 26
+     AND I__dyn_RVC_vol_skewness > 0.121
+     AND W__MYO_LV_ED ≤ 0.589
+  THEN -5 vote(s) for RV
+
+clause #186  polarity=- (votes AGAINST RV)  weight=5  literals=6  conditions=6
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_mean_circumference ≤ 221
+     AND I__ED_RVC_size_apical ≤ 202
+     AND I__ES_LVC_volume_per_bsa > 18.1
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__dyn_RVC_vol_median ≤ 190
+  THEN -5 vote(s) for RV
+
+clause #236  polarity=- (votes AGAINST RV)  weight=5  literals=4  conditions=4
+  train: coverage=0.51 prec=1.00 rec=0.64 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF I__ED_RVC_max_circumference ≤ 303
+     AND I__ED_RVC_volume_per_bsa ≤ 102
+     AND I__ES_RVC_mean_circularity ≤ 0.549
+     AND W__RV_LV_ES ≤ 1.72
+  THEN -5 vote(s) for RV
+
+clause #247  polarity=- (votes AGAINST RV)  weight=4  literals=1  conditions=1
+  train: coverage=0.88 prec=0.88 rec=0.96 | test: coverage=0.90 prec=0.84 rec=0.95
+  IF I__ED_LVM_mean_thickness > 5.93
+  THEN -4 vote(s) for RV
+
+clause #215  polarity=- (votes AGAINST RV)  weight=4  literals=1  conditions=1
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF W__EF_LV ≤ 0.359
+  THEN -4 vote(s) for RV
+
+clause #253  polarity=- (votes AGAINST RV)  weight=4  literals=2  conditions=2
+  train: coverage=0.41 prec=1.00 rec=0.51 | test: coverage=0.46 prec=0.91 rec=0.53
+  IF I__ED_RVC_mean_circumference ≤ 215
+     AND I__ES_LVC_mean_circularity > 0.86
+  THEN -4 vote(s) for RV
+
+clause #320  polarity=- (votes AGAINST RV)  weight=4  literals=4  conditions=4
+  train: coverage=0.27 prec=0.70 rec=0.24 | test: coverage=0.22 prec=0.82 rec=0.23
+  IF I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_RVC_volume_per_bsa > 29.9
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.89
+  THEN -4 vote(s) for RV
+
+clause #312  polarity=- (votes AGAINST RV)  weight=4  literals=1  conditions=1
+  train: coverage=0.63 prec=0.98 rec=0.78 | test: coverage=0.58 prec=1.00 rec=0.72
+  IF I__ES_RVC_size_apical ≤ 0
+  THEN -4 vote(s) for RV
+
+clause #338  polarity=- (votes AGAINST RV)  weight=4  literals=2  conditions=2
+  train: coverage=0.46 prec=0.96 rec=0.55 | test: coverage=0.50 prec=0.96 rec=0.60
+  IF I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__dyn_RVC_vol_kurtosis > -1.42
+  THEN -4 vote(s) for RV
+
+clause #196  polarity=- (votes AGAINST RV)  weight=3  literals=2  conditions=2
+  train: coverage=0.26 prec=1.00 rec=0.33 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF I__ES_LVC_mean_circumference > 134
+     AND W__RV_LV_ED ≤ 0.797
+  THEN -3 vote(s) for RV
+
+clause #230  polarity=- (votes AGAINST RV)  weight=3  literals=3  conditions=2
+  train: coverage=0.47 prec=1.00 rec=0.59 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF -1.35 < I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND W__RV_LV_ED ≤ 1.32
+  THEN -3 vote(s) for RV
+
+clause #295  polarity=- (votes AGAINST RV)  weight=3  literals=3  conditions=3
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF I__ED_LVM_septum_std_thickness > 1.6
+     AND I__ES_LVC_max_circumference > 167
+     AND W__RV_LV_ES ≤ 0.908
+  THEN -3 vote(s) for RV
+
+clause #184  polarity=- (votes AGAINST RV)  weight=2  literals=1  conditions=1
+  train: coverage=0.55 prec=0.80 rec=0.55 | test: coverage=0.60 prec=0.80 rec=0.60
+  IF I__dyn_LVC_vol_skewness > -0.164
+  THEN -2 vote(s) for RV
+
+clause #185  polarity=- (votes AGAINST RV)  weight=1  literals=4  conditions=4
+  train: coverage=0.22 prec=1.00 rec=0.28 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF I__ED_LVC_mean_circumference > 156
+     AND I__ED_RVC_size_apical ≤ 137
+     AND I__ES_LVC_mean_circumference > 134
+     AND K__ED_MWT_mean_std > 1.09
+  THEN -1 vote(s) for RV
+

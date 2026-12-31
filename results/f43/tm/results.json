@@ -1,0 +1,471 @@
+{
+  "versions": {
+    "torchtsetlin": "0.6.1",
+    "optuna": "5.0.0",
+    "torch": "2.15.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "python": "3.13.18"
+  },
+  "device": "cpu",
+  "config": {
+    "tuning": "optuna",
+    "n_trials": 30,
+    "n_startup_trials": 10,
+    "sampler": "TPESampler(seed)",
+    "pruner": "MedianPruner(n_warmup_steps=1)",
+    "search_space": {
+      "n_bins": [
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "clauses": [
+        100,
+        400,
+        50
+      ],
+      "T_log": [
+        20,
+        300
+      ],
+      "s_log": [
+        2.0,
+        20.0
+      ]
+    },
+    "n_states": 100,
+    "weighted": true,
+    "feedback_mode": "sequential",
+    "epochs_max": 60,
+    "folds": 5,
+    "n_sel_seeds": 2,
+    "smooth_halfwidth": 2,
+    "n_cal_repeats": 3,
+    "n_runs": 10,
+    "n_boot": 2000,
+    "seed": 42,
+    "std_convention": "ddof=1"
+  },
+  "data": {
+    "train_csv": "features_training.csv",
+    "test_csv": "features_testing.csv",
+    "n_train": 100,
+    "n_test": 50,
+    "features": [
+      "W__RV_LV_ED",
+      "W__MYO_LV_ED",
+      "W__RV_LV_ES",
+      "W__MYO_LV_ES",
+      "W__EF_LV",
+      "W__EF_RV",
+      "W__weight",
+      "W__height",
+      "K__ES_MWT_mean_std",
+      "K__ES_MWT_std_std",
+      "K__ED_MWT_mean_std",
+      "K__ED_MWT_std_std",
+      "I__ED_LVM_max_thickness",
+      "I__ED_LVM_min_thickness",
+      "I__ED_LVM_std_thickness",
+      "I__ED_LVM_mean_thickness",
+      "I__ED_LVM_septum_std_thickness",
+      "I__ED_LVM_septum_mean_thickness",
+      "I__ED_RVC_mean_circularity",
+      "I__ED_RVC_max_circumference",
+      "I__ED_RVC_mean_circumference",
+      "I__ED_LVC_mean_circularity",
+      "I__ED_LVC_max_circumference",
+      "I__ED_LVC_mean_circumference",
+      "I__ED_RVC_size_apical",
+      "I__ED_RVC_volume_per_bsa",
+      "I__ED_LVM_volume_per_bsa",
+      "I__ED_LVC_volume_per_bsa",
+      "I__ES_LVM_max_thickness",
+      "I__ES_LVM_min_thickness",
+      "I__ES_LVM_std_thickness",
+      "I__ES_LVM_mean_thickness",
+      "I__ES_LVM_septum_std_thickness",
+      "I__ES_LVM_septum_mean_thickness",
+      "I__ES_RVC_mean_circularity",
+      "I__ES_RVC_max_circumference",
+      "I__ES_RVC_mean_circumference",
+      "I__ES_LVC_mean_circularity",
+      "I__ES_LVC_max_circumference",
+      "I__ES_LVC_mean_circumference",
+      "I__ES_RVC_size_apical",
+      "I__ES_RVC_volume_per_bsa",
+      "I__ES_LVC_volume_per_bsa"
+    ],
+    "dropped_features": [],
+    "missing_values_imputed": 0
+  },
+  "selection": {
+    "best_n_bins": 10,
+    "best_epoch": 19,
+    "best_clauses": 300,
+    "best_T": 272,
+    "best_s": 2.023960991195685,
+    "n_trials_pruned": 6,
+    "selection_cv_accuracy_biased": 0.9800000000000001,
+    "selection_cv_std": 0.02738612787525833
+  },
+  "nested_cv": {
+    "accuracy_mean": 0.9466666666666667,
+    "accuracy_std": 0.03613247231446466,
+    "folds": [
+      {
+        "fold": 1,
+        "n_bins": 5,
+        "clauses": 150,
+        "T": 31,
+        "s": 2.767465644755747,
+        "epochs": 38,
+        "accuracy": 1.0
+      },
+      {
+        "fold": 2,
+        "n_bins": 5,
+        "clauses": 400,
+        "T": 135,
+        "s": 2.226893324813961,
+        "epochs": 35,
+        "accuracy": 0.9333333333333332
+      },
+      {
+        "fold": 3,
+        "n_bins": 10,
+        "clauses": 150,
+        "T": 156,
+        "s": 2.420425757615759,
+        "epochs": 59,
+        "accuracy": 0.9500000000000001
+      },
+      {
+        "fold": 4,
+        "n_bins": 8,
+        "clauses": 250,
+        "T": 282,
+        "s": 2.3671956158922094,
+        "epochs": 48,
+        "accuracy": 0.9499999999999998
+      },
+      {
+        "fold": 5,
+        "n_bins": 10,
+        "clauses": 150,
+        "T": 79,
+        "s": 3.0453475376793273,
+        "epochs": 59,
+        "accuracy": 0.9
+      }
+    ]
+  },
+  "calibration": {
+    "temperature": 47.32471329024768,
+    "oof_nll": 0.12937907369724547,
+    "oof_accuracy": 0.9633333333333334
+  },
+  "test": {
+    "metrics_mean_std_over_seeds": {
+      "accuracy": {
+        "mean": 0.9460000000000001,
+        "std": 0.02503331114069144
+      },
+      "macro_f1": {
+        "mean": 0.9455191238966982,
+        "std": 0.026407294898330286
+      },
+      "ece": {
+        "mean": 0.05507741855951288,
+        "std": 0.015535513871491269
+      },
+      "brier": {
+        "mean": 0.09839733653765188,
+        "std": 0.020700455146207487
+      },
+      "nll": {
+        "mean": 0.3477340874829228,
+        "std": 0.046115207317278625
+      },
+      "argmax_agreement": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "accuracy_bootstrap_ci95": [
+      0.88195,
+      0.992
+    ],
+    "macro_f1_bootstrap_ci95": [
+      0.8771085460745561,
+      0.9903445335737454
+    ],
+    "per_class_recall": {
+      "DCM": {
+        "mean": 0.9,
+        "std": 0.0
+      },
+      "HCM": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "MINF": {
+        "mean": 0.9,
+        "std": 0.0
+      },
+      "NOR": {
+        "mean": 0.93,
+        "std": 0.12516655570345725
+      },
+      "RV": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "mean_confusion_matrix": [
+      [
+        9.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        9.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.6,
+        0.1,
+        9.3,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0
+      ]
+    ],
+    "misclassified": [
+      [
+        102,
+        "NOR",
+        "10%"
+      ],
+      [
+        110,
+        "NOR",
+        "30%"
+      ],
+      [
+        122,
+        "DCM",
+        "100%"
+      ],
+      [
+        123,
+        "NOR",
+        "20%"
+      ],
+      [
+        128,
+        "NOR",
+        "10%"
+      ],
+      [
+        135,
+        "MINF",
+        "100%"
+      ]
+    ],
+    "representative_run": 1
+  },
+  "clauses_representative_run": {
+    "n_nonempty": 1446,
+    "n_empty_interval": 0,
+    "median_literals_positive": 9.0,
+    "median_conditions_positive": 8.0,
+    "top_rules": {
+      "DCM": [
+        {
+          "clause": 84,
+          "weight": 14,
+          "n_conditions": 32,
+          "precision_train": 1.0,
+          "recall_train": 0.15,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "I__ED_LVC_max_circumference > 187 AND I__ED_LVC_mean_circularity > 0.858 AND I__ED_LVC_mean_circumference > 156 AND I__ED_LVC_volume_per_bsa > 80.7 AND 11 < I__ED_LVM_max_thickness \u2264 21 AND 5.81 < I__ED_LVM_mean_thickness \u2264 9.11 AND I__ED_LVM_min_thickness > 1.48 AND I__ED_LVM_septum_mean_thickness > 7.17 AND I__ED_LVM_septum_std_thickness > 1.37 AND I__ED_LVM_volume_per_bsa \u2264 103 AND I__ED_RVC_max_circumference \u2264 306 AND I__ED_RVC_mean_circularity > 0.45 AND I__ED_RVC_size_apical \u2264 955 AND I__ES_LVC_max_circumference > 143 AND I__ES_LVC_mean_circumference > 86.7 AND I__ES_LVC_volume_per_bsa > 17.8 AND I__ES_LVM_mean_thickness \u2264 10.7 AND I__ES_LVM_min_thickness \u2264 4.42 AND I__ES_LVM_septum_mean_thickness \u2264 11.4 AND I__ES_LVM_septum_std_thickness > 1.39 AND I__ES_LVM_std_thickness \u2264 3 AND I__ES_RVC_mean_circularity > 0.373 AND K__ED_MWT_mean_std \u2264 2.21 AND 0.322 < K__ED_MWT_std_std \u2264 0.904 AND 1.37 < K__ES_MWT_mean_std \u2264 2.12 AND W__EF_LV \u2264 0.297 AND 0.523 < W__MYO_LV_ED \u2264 0.774 AND W__MYO_LV_ES \u2264 1.05 AND W__RV_LV_ED \u2264 1.01 AND W__RV_LV_ES \u2264 1.1 AND W__height \u2264 184 AND W__weight > 64"
+        },
+        {
+          "clause": 139,
+          "weight": 14,
+          "n_conditions": 13,
+          "precision_train": 1.0,
+          "recall_train": 0.55,
+          "precision_test": 0.6666666666666666,
+          "recall_test": 0.4,
+          "rule": "I__ED_LVC_mean_circularity \u2264 0.878 AND I__ED_LVC_volume_per_bsa > 127 AND I__ED_LVM_max_thickness \u2264 16.8 AND I__ED_LVM_volume_per_bsa > 60.1 AND I__ED_RVC_max_circumference > 263 AND I__ED_RVC_mean_circumference > 176 AND I__ES_LVC_volume_per_bsa > 30.9 AND I__ES_LVM_septum_std_thickness \u2264 3.09 AND I__ES_RVC_mean_circumference > 131 AND K__ED_MWT_mean_std > 1.08 AND K__ES_MWT_mean_std \u2264 2.66 AND 0.48 < W__RV_LV_ED \u2264 1.01 AND W__RV_LV_ES \u2264 1.32"
+        },
+        {
+          "clause": 12,
+          "weight": 13,
+          "n_conditions": 33,
+          "precision_train": 1.0,
+          "recall_train": 0.15,
+          "precision_test": 1.0,
+          "recall_test": 0.1,
+          "rule": "I__ED_LVC_max_circumference > 209 AND I__ED_LVC_mean_circumference > 156 AND I__ED_LVC_volume_per_bsa > 80.7 AND I__ED_LVM_max_thickness \u2264 21 AND I__ED_LVM_mean_thickness \u2264 10.4 AND I__ED_LVM_min_thickness > 1.48 AND I__ED_LVM_septum_mean_thickness > 6.68 AND I__ED_LVM_septum_std_thickness \u2264 2.93 AND I__ED_LVM_volume_per_bsa > 70.1 AND I__ED_RVC_max_circumference \u2264 299 AND 0.45 < I__ED_RVC_mean_circularity \u2264 0.595 AND 49.7 < I__ED_RVC_volume_per_bsa \u2264 130 AND I__ES_LVC_max_circumference > 171 AND I__ES_LVC_mean_circumference > 148 AND I__ES_LVM_max_thickness \u2264 18.6 AND I__ES_LVM_mean_thickness \u2264 13.8 AND I__ES_LVM_septum_mean_thickness \u2264 14.7 AND I__ES_LVM_septum_std_thickness \u2264 3.09 AND I__ES_LVM_std_thickness \u2264 4.59 AND I__ES_RVC_max_circumference > 189 AND I__ES_RVC_mean_circularity \u2264 0.598 AND I__ES_RVC_size_apical \u2264 117 AND I__ES_RVC_volume_per_bsa > 34.4 AND K__ED_MWT_mean_std \u2264 1.58 AND K__ED_MWT_std_std \u2264 0.425 AND K__ES_MWT_mean_std \u2264 2.66 AND 0.342 < K__ES_MWT_std_std \u2264 1.17 AND W__EF_LV \u2264 0.55 AND W__MYO_LV_ED > 0.523 AND W__MYO_LV_ES \u2264 1.51 AND W__RV_LV_ED \u2264 0.755 AND W__RV_LV_ES \u2264 0.767 AND W__weight \u2264 97"
+        }
+      ],
+      "HCM": [
+        {
+          "clause": 94,
+          "weight": 15,
+          "n_conditions": 43,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "156 < I__ED_LVC_max_circumference \u2264 187 AND 0.858 < I__ED_LVC_mean_circularity \u2264 0.875 AND 137 < I__ED_LVC_mean_circumference \u2264 171 AND 48.1 < I__ED_LVC_volume_per_bsa \u2264 98.9 AND I__ED_LVM_max_thickness > 14.2 AND 7.57 < I__ED_LVM_mean_thickness \u2264 10.4 AND 1.56 < I__ED_LVM_min_thickness \u2264 2.89 AND I__ED_LVM_septum_mean_thickness > 8.98 AND I__ED_LVM_septum_std_thickness > 2.93 AND I__ED_LVM_std_thickness > 2.5 AND I__ED_LVM_volume_per_bsa > 90.4 AND I__ED_RVC_max_circumference \u2264 272 AND I__ED_RVC_mean_circularity > 0.477 AND 165 < I__ED_RVC_mean_circumference \u2264 188 AND I__ED_RVC_size_apical \u2264 105 AND 49.7 < I__ED_RVC_volume_per_bsa \u2264 74.4 AND I__ES_LVC_max_circumference \u2264 135 AND I__ES_LVC_mean_circularity \u2264 0.86 AND 75.4 < I__ES_LVC_mean_circumference \u2264 130 AND I__ES_LVC_volume_per_bsa \u2264 52 AND I__ES_LVM_max_thickness > 18.6 AND I__ES_LVM_mean_thickness > 11.9 AND I__ES_LVM_min_thickness > 1.93 AND I__ES_LVM_septum_mean_thickness > 12.2 AND I__ES_LVM_septum_std_thickness > 2.68 AND I__ES_LVM_std_thickness > 3 AND 189 < I__ES_RVC_max_circumference \u2264 232 AND 0.42 < I__ES_RVC_mean_circularity \u2264 0.453 AND 131 < I__ES_RVC_mean_circumference \u2264 167 AND I__ES_RVC_size_apical \u2264 0 AND 18.2 < I__ES_RVC_volume_per_bsa \u2264 46.4 AND K__ED_MWT_mean_std > 1.47 AND K__ED_MWT_std_std > 0.425 AND K__ES_MWT_mean_std > 2.66 AND K__ES_MWT_std_std > 0.633 AND 0.391 < W__EF_LV \u2264 0.611 AND 0.393 < W__EF_RV \u2264 0.592 AND W__MYO_LV_ED > 0.835 AND W__MYO_LV_ES > 2.2 AND 0.671 < W__RV_LV_ED \u2264 1.01 AND 0.522 < W__RV_LV_ES \u2264 2.78 AND 159 < W__height \u2264 172 AND W__weight \u2264 76"
+        },
+        {
+          "clause": 8,
+          "weight": 13,
+          "n_conditions": 10,
+          "precision_train": 1.0,
+          "recall_train": 0.55,
+          "precision_test": 1.0,
+          "recall_test": 0.4,
+          "rule": "I__ED_LVC_max_circumference \u2264 197 AND I__ED_LVM_mean_thickness > 7.9 AND I__ED_LVM_septum_mean_thickness > 8.98 AND I__ED_LVM_septum_std_thickness > 1.83 AND I__ED_LVM_volume_per_bsa > 60.1 AND I__ES_LVM_max_thickness > 22.4 AND I__ES_RVC_max_circumference \u2264 249 AND K__ED_MWT_std_std > 0.6 AND W__EF_RV > 0.393 AND W__MYO_LV_ES > 2.93"
+        },
+        {
+          "clause": 127,
+          "weight": 13,
+          "n_conditions": 34,
+          "precision_train": 1.0,
+          "recall_train": 0.15,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "I__ED_LVC_max_circumference \u2264 180 AND I__ED_LVC_mean_circularity \u2264 0.878 AND I__ED_LVC_mean_circumference \u2264 162 AND I__ED_LVC_volume_per_bsa \u2264 98.9 AND I__ED_LVM_max_thickness > 16.8 AND I__ED_LVM_mean_thickness > 9.11 AND I__ED_LVM_min_thickness > 2.5 AND I__ED_LVM_septum_mean_thickness > 8.44 AND I__ED_LVM_septum_std_thickness > 2.09 AND 2.3 < I__ED_LVM_std_thickness \u2264 3.32 AND I__ED_RVC_mean_circularity > 0.477 AND I__ED_RVC_mean_circumference \u2264 203 AND I__ED_RVC_volume_per_bsa \u2264 83.9 AND I__ES_LVC_max_circumference \u2264 135 AND I__ES_LVC_mean_circumference \u2264 148 AND I__ES_LVM_mean_thickness > 11.9 AND I__ES_LVM_min_thickness \u2264 4.94 AND I__ES_LVM_septum_mean_thickness > 12.9 AND I__ES_LVM_septum_std_thickness > 1.54 AND I__ES_LVM_std_thickness > 2.72 AND I__ES_RVC_max_circumference \u2264 239 AND I__ES_RVC_mean_circularity \u2264 0.598 AND I__ES_RVC_mean_circumference \u2264 181 AND I__ES_RVC_size_apical \u2264 0 AND I__ES_RVC_volume_per_bsa \u2264 58.2 AND K__ED_MWT_mean_std > 1.47 AND K__ED_MWT_std_std > 0.219 AND K__ES_MWT_std_std > 0.511 AND W__EF_LV > 0.391 AND W__EF_RV \u2264 0.634 AND W__MYO_LV_ED > 0.835 AND W__MYO_LV_ES > 1.05 AND 0.48 < W__RV_LV_ED \u2264 1.37 AND W__RV_LV_ES > 0.916"
+        }
+      ],
+      "MINF": [
+        {
+          "clause": 138,
+          "weight": 18,
+          "n_conditions": 12,
+          "precision_train": 1.0,
+          "recall_train": 0.35,
+          "precision_test": 0.6666666666666666,
+          "recall_test": 0.4,
+          "rule": "I__ED_LVC_max_circumference > 180 AND I__ED_LVC_mean_circumference > 123 AND I__ED_LVM_max_thickness > 12.2 AND I__ED_RVC_mean_circumference \u2264 227 AND 92.4 < I__ES_LVC_mean_circumference \u2264 172 AND I__ES_LVC_volume_per_bsa > 19.8 AND 12.6 < I__ES_LVM_max_thickness \u2264 22.4 AND I__ES_LVM_std_thickness > 1.98 AND K__ED_MWT_std_std > 0.219 AND 0.15 < W__EF_LV \u2264 0.391 AND 0.29 < W__EF_RV \u2264 0.592 AND W__MYO_LV_ES \u2264 1.86"
+        },
+        {
+          "clause": 8,
+          "weight": 17,
+          "n_conditions": 17,
+          "precision_train": 1.0,
+          "recall_train": 0.2,
+          "precision_test": 1.0,
+          "recall_test": 0.2,
+          "rule": "I__ED_LVC_mean_circumference > 149 AND 1.56 < I__ED_LVM_min_thickness \u2264 3.37 AND I__ED_LVM_volume_per_bsa \u2264 75.1 AND I__ED_RVC_mean_circularity \u2264 0.595 AND I__ES_LVC_max_circumference \u2264 223 AND I__ES_LVC_mean_circumference \u2264 180 AND I__ES_LVC_volume_per_bsa > 19.8 AND I__ES_LVM_max_thickness > 14.3 AND I__ES_LVM_mean_thickness \u2264 10.7 AND I__ES_LVM_std_thickness > 2.72 AND I__ES_RVC_max_circumference > 189 AND I__ES_RVC_mean_circularity \u2264 0.526 AND K__ED_MWT_std_std > 0.168 AND W__EF_LV \u2264 0.611 AND W__MYO_LV_ES \u2264 1.86 AND W__RV_LV_ED \u2264 0.835 AND W__RV_LV_ES \u2264 0.916"
+        },
+        {
+          "clause": 15,
+          "weight": 17,
+          "n_conditions": 30,
+          "precision_train": 1.0,
+          "recall_train": 0.25,
+          "precision_test": 1.0,
+          "recall_test": 0.1,
+          "rule": "I__ED_LVC_max_circumference \u2264 228 AND I__ED_LVC_mean_circumference \u2264 190 AND I__ED_LVM_max_thickness > 12.6 AND 5.81 < I__ED_LVM_mean_thickness \u2264 10.4 AND I__ED_LVM_min_thickness \u2264 1.93 AND I__ED_LVM_septum_std_thickness \u2264 3.53 AND I__ED_LVM_std_thickness > 1.54 AND 42.7 < I__ED_LVM_volume_per_bsa \u2264 75.1 AND I__ED_RVC_max_circumference \u2264 321 AND I__ED_RVC_size_apical \u2264 606 AND I__ED_RVC_volume_per_bsa \u2264 130 AND I__ES_LVC_max_circumference \u2264 223 AND I__ES_LVC_mean_circularity \u2264 0.876 AND 23.1 < I__ES_LVC_volume_per_bsa \u2264 65.9 AND I__ES_LVM_max_thickness > 16.9 AND 8.27 < I__ES_LVM_mean_thickness \u2264 11.9 AND I__ES_LVM_septum_std_thickness > 2.32 AND I__ES_LVM_std_thickness > 2.52 AND I__ES_RVC_mean_circumference \u2264 219 AND I__ES_RVC_size_apical \u2264 680 AND K__ED_MWT_mean_std > 1.47 AND K__ED_MWT_std_std > 0.322 AND K__ES_MWT_mean_std > 1.87 AND K__ES_MWT_std_std > 0.732 AND 0.15 < W__EF_LV \u2264 0.391 AND W__EF_RV > 0.29 AND 0.901 < W__MYO_LV_ES \u2264 1.86 AND W__RV_LV_ED \u2264 1.2 AND W__RV_LV_ES \u2264 0.916 AND W__height \u2264 184"
+        }
+      ],
+      "NOR": [
+        {
+          "clause": 53,
+          "weight": 17,
+          "n_conditions": 31,
+          "precision_train": 1.0,
+          "recall_train": 0.25,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "I__ED_LVC_max_circumference \u2264 228 AND I__ED_LVC_mean_circularity > 0.844 AND I__ED_LVC_mean_circumference \u2264 162 AND I__ED_LVC_volume_per_bsa \u2264 80.7 AND I__ED_LVM_max_thickness \u2264 13.4 AND I__ED_LVM_mean_thickness \u2264 10.4 AND I__ED_LVM_septum_mean_thickness \u2264 12.5 AND I__ED_LVM_std_thickness \u2264 1.83 AND I__ED_RVC_volume_per_bsa \u2264 96.5 AND I__ES_LVC_max_circumference \u2264 223 AND 75.4 < I__ES_LVC_mean_circumference \u2264 102 AND I__ES_LVC_volume_per_bsa \u2264 30.9 AND I__ES_LVM_max_thickness \u2264 26.6 AND 8.27 < I__ES_LVM_mean_thickness \u2264 13.8 AND I__ES_LVM_septum_mean_thickness > 9.16 AND I__ES_LVM_septum_std_thickness \u2264 2.68 AND I__ES_LVM_std_thickness \u2264 3.53 AND I__ES_RVC_max_circumference \u2264 256 AND 0.486 < I__ES_RVC_mean_circularity \u2264 0.648 AND I__ES_RVC_mean_circumference \u2264 181 AND I__ES_RVC_size_apical \u2264 327 AND I__ES_RVC_volume_per_bsa \u2264 70.1 AND K__ED_MWT_mean_std \u2264 1.88 AND K__ED_MWT_std_std \u2264 0.485 AND K__ES_MWT_mean_std \u2264 2.12 AND W__EF_LV > 0.391 AND 0.498 < W__EF_RV \u2264 0.671 AND 0.71 < W__MYO_LV_ED \u2264 0.999 AND 1.86 < W__MYO_LV_ES \u2264 5.31 AND 0.835 < W__RV_LV_ED \u2264 1.37 AND W__RV_LV_ES > 0.767"
+        },
+        {
+          "clause": 56,
+          "weight": 17,
+          "n_conditions": 19,
+          "precision_train": 0.8571428571428571,
+          "recall_train": 0.3,
+          "precision_test": 1.0,
+          "recall_test": 0.1,
+          "rule": "I__ED_LVM_mean_thickness > 6.41 AND I__ED_LVM_septum_std_thickness \u2264 3.53 AND I__ED_RVC_max_circumference > 238 AND 0.518 < I__ED_RVC_mean_circularity \u2264 0.636 AND I__ES_LVC_max_circumference > 132 AND I__ES_LVC_mean_circumference \u2264 112 AND I__ES_LVC_volume_per_bsa > 19.8 AND I__ES_LVM_max_thickness \u2264 22.4 AND I__ES_LVM_mean_thickness \u2264 13.8 AND I__ES_LVM_septum_std_thickness \u2264 4.3 AND I__ES_LVM_std_thickness \u2264 4.59 AND 143 < I__ES_RVC_mean_circumference \u2264 189 AND I__ES_RVC_size_apical \u2264 327 AND K__ED_MWT_std_std \u2264 0.485 AND 0.391 < W__EF_LV \u2264 0.644 AND W__MYO_LV_ES > 0.714 AND W__RV_LV_ED > 0.885 AND W__RV_LV_ES > 0.632 AND W__weight > 59"
+        },
+        {
+          "clause": 76,
+          "weight": 17,
+          "n_conditions": 13,
+          "precision_train": 1.0,
+          "recall_train": 0.45,
+          "precision_test": 1.0,
+          "recall_test": 0.2,
+          "rule": "I__ED_LVC_mean_circularity > 0.844 AND I__ED_LVC_mean_circumference \u2264 190 AND I__ED_LVM_max_thickness \u2264 12.2 AND I__ED_RVC_mean_circularity \u2264 0.603 AND I__ED_RVC_mean_circumference \u2264 217 AND 17.8 < I__ES_LVC_volume_per_bsa \u2264 91.5 AND I__ES_LVM_septum_mean_thickness > 8.27 AND I__ES_RVC_mean_circularity \u2264 0.598 AND I__ES_RVC_volume_per_bsa \u2264 58.2 AND K__ED_MWT_mean_std \u2264 1.72 AND K__ED_MWT_std_std \u2264 0.386 AND 0.391 < W__EF_LV \u2264 0.644 AND W__RV_LV_ES > 0.522"
+        }
+      ],
+      "RV": [
+        {
+          "clause": 90,
+          "weight": 16,
+          "n_conditions": 41,
+          "precision_train": 1.0,
+          "recall_train": 0.1,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "180 < I__ED_LVC_max_circumference \u2264 228 AND I__ED_LVC_mean_circularity > 0.861 AND 123 < I__ED_LVC_mean_circumference \u2264 162 AND 67.9 < I__ED_LVC_volume_per_bsa \u2264 85.1 AND I__ED_LVM_max_thickness \u2264 11.6 AND I__ED_LVM_mean_thickness \u2264 7 AND I__ED_LVM_min_thickness \u2264 2.89 AND I__ED_LVM_septum_mean_thickness \u2264 7.62 AND I__ED_LVM_septum_std_thickness \u2264 2.09 AND I__ED_LVM_std_thickness \u2264 1.65 AND I__ED_LVM_volume_per_bsa \u2264 53 AND I__ED_RVC_max_circumference > 288 AND I__ED_RVC_mean_circularity > 0.45 AND 203 < I__ED_RVC_mean_circumference \u2264 240 AND I__ED_RVC_size_apical > 105 AND 78.9 < I__ED_RVC_volume_per_bsa \u2264 110 AND I__ES_LVC_max_circumference > 118 AND 96.8 < I__ES_LVC_mean_circumference \u2264 148 AND 19.8 < I__ES_LVC_volume_per_bsa \u2264 52 AND I__ES_LVM_max_thickness \u2264 17.8 AND 7.61 < I__ES_LVM_mean_thickness \u2264 9.25 AND 1.56 < I__ES_LVM_min_thickness \u2264 3.49 AND I__ES_LVM_septum_mean_thickness \u2264 12.2 AND 1.7 < I__ES_LVM_septum_std_thickness \u2264 2.32 AND I__ES_LVM_std_thickness \u2264 3.53 AND I__ES_RVC_max_circumference > 239 AND I__ES_RVC_mean_circularity > 0.546 AND 167 < I__ES_RVC_mean_circumference \u2264 219 AND I__ES_RVC_size_apical > 9.77 AND I__ES_RVC_volume_per_bsa > 46.4 AND K__ED_MWT_mean_std \u2264 1.47 AND K__ED_MWT_std_std \u2264 0.322 AND K__ES_MWT_mean_std \u2264 3.01 AND 0.391 < W__EF_LV \u2264 0.611 AND 0.204 < W__EF_RV \u2264 0.467 AND W__MYO_LV_ED \u2264 0.71 AND 1.05 < W__MYO_LV_ES \u2264 1.51 AND W__RV_LV_ED > 1.01 AND W__RV_LV_ES > 0.916 AND 161 < W__height \u2264 180 AND 59 < W__weight \u2264 80"
+        },
+        {
+          "clause": 124,
+          "weight": 16,
+          "n_conditions": 31,
+          "precision_train": 1.0,
+          "recall_train": 0.3,
+          "precision_test": 1.0,
+          "recall_test": 0.5,
+          "rule": "I__ED_LVC_max_circumference \u2264 240 AND I__ED_LVC_mean_circularity \u2264 0.878 AND I__ED_LVC_volume_per_bsa \u2264 127 AND I__ED_LVM_max_thickness \u2264 14.2 AND I__ED_LVM_mean_thickness \u2264 7.9 AND I__ED_LVM_septum_mean_thickness \u2264 12.5 AND I__ED_LVM_septum_std_thickness \u2264 1.75 AND I__ED_LVM_std_thickness \u2264 3.32 AND I__ED_LVM_volume_per_bsa \u2264 60.1 AND I__ED_RVC_max_circumference > 238 AND I__ED_RVC_mean_circumference > 210 AND I__ED_RVC_size_apical > 0 AND I__ED_RVC_volume_per_bsa > 78.9 AND I__ES_LVC_max_circumference \u2264 223 AND I__ES_LVC_mean_circumference \u2264 180 AND I__ES_LVC_volume_per_bsa \u2264 65.9 AND I__ES_LVM_max_thickness \u2264 16.9 AND I__ES_LVM_std_thickness \u2264 3.53 AND I__ES_RVC_max_circumference > 225 AND I__ES_RVC_mean_circularity > 0.546 AND I__ES_RVC_mean_circumference > 143 AND I__ES_RVC_volume_per_bsa > 34.4 AND K__ED_MWT_mean_std \u2264 2.21 AND K__ES_MWT_mean_std \u2264 2.66 AND W__EF_LV > 0.297 AND 0.204 < W__EF_RV \u2264 0.634 AND W__MYO_LV_ED \u2264 0.71 AND W__MYO_LV_ES > 0.901 AND W__RV_LV_ED > 1.01 AND W__RV_LV_ES > 1.1 AND W__weight \u2264 76"
+        },
+        {
+          "clause": 64,
+          "weight": 15,
+          "n_conditions": 39,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "I__ED_LVC_max_circumference \u2264 228 AND I__ED_LVC_mean_circularity > 0.864 AND I__ED_LVC_mean_circumference \u2264 162 AND I__ED_LVC_volume_per_bsa \u2264 80.7 AND 10.4 < I__ED_LVM_max_thickness \u2264 14.2 AND I__ED_LVM_mean_thickness \u2264 7.57 AND 1.56 < I__ED_LVM_min_thickness \u2264 3.37 AND I__ED_LVM_septum_mean_thickness \u2264 8.14 AND I__ED_LVM_septum_std_thickness \u2264 2.09 AND I__ED_LVM_std_thickness \u2264 2.1 AND I__ED_LVM_volume_per_bsa \u2264 60.1 AND I__ED_RVC_mean_circularity > 0.518 AND I__ED_RVC_mean_circumference > 203 AND I__ED_RVC_volume_per_bsa > 56.4 AND I__ES_LVC_max_circumference \u2264 171 AND I__ES_LVC_mean_circularity \u2264 0.847 AND 75.4 < I__ES_LVC_mean_circumference \u2264 130 AND I__ES_LVC_volume_per_bsa \u2264 52 AND I__ES_LVM_max_thickness \u2264 16.9 AND 7.61 < I__ES_LVM_mean_thickness \u2264 10.1 AND I__ES_LVM_min_thickness \u2264 3.49 AND I__ES_LVM_septum_mean_thickness \u2264 12.2 AND 1.7 < I__ES_LVM_septum_std_thickness \u2264 2.68 AND I__ES_LVM_std_thickness \u2264 3.91 AND I__ES_RVC_max_circumference > 249 AND I__ES_RVC_mean_circularity > 0.546 AND I__ES_RVC_mean_circumference > 167 AND I__ES_RVC_volume_per_bsa > 38.8 AND K__ED_MWT_mean_std \u2264 1.72 AND 0.168 < K__ED_MWT_std_std \u2264 0.485 AND 1.37 < K__ES_MWT_mean_std \u2264 2.66 AND K__ES_MWT_std_std > 0.342 AND 0.391 < W__EF_LV \u2264 0.586 AND W__EF_RV \u2264 0.467 AND 0.562 < W__MYO_LV_ED \u2264 0.774 AND 1.05 < W__MYO_LV_ES \u2264 2.2 AND W__RV_LV_ED > 1.11 AND W__RV_LV_ES > 1.1 AND W__weight \u2264 76"
+        }
+      ]
+    }
+  }
+}

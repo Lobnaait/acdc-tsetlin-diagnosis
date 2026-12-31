@@ -1,0 +1,489 @@
+{
+  "versions": {
+    "torchtsetlin": "0.6.1",
+    "optuna": "5.0.0",
+    "torch": "2.15.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "python": "3.13.18"
+  },
+  "device": "cpu",
+  "config": {
+    "tuning": "optuna",
+    "n_trials": 30,
+    "n_startup_trials": 10,
+    "sampler": "TPESampler(seed)",
+    "pruner": "MedianPruner(n_warmup_steps=1)",
+    "search_space": {
+      "n_bins": [
+        2,
+        3,
+        5,
+        8,
+        10
+      ],
+      "clauses": [
+        100,
+        400,
+        50
+      ],
+      "T_log": [
+        20,
+        300
+      ],
+      "s_log": [
+        2.0,
+        20.0
+      ]
+    },
+    "n_states": 100,
+    "weighted": true,
+    "feedback_mode": "sequential",
+    "epochs_max": 60,
+    "folds": 5,
+    "n_sel_seeds": 2,
+    "smooth_halfwidth": 2,
+    "n_cal_repeats": 3,
+    "n_runs": 10,
+    "n_boot": 2000,
+    "seed": 42,
+    "std_convention": "ddof=1"
+  },
+  "data": {
+    "train_csv": "features_train.csv",
+    "test_csv": "features_test.csv",
+    "n_train": 100,
+    "n_test": 50,
+    "features": [
+      "LV_EDV",
+      "LV_ESV",
+      "LV_EF",
+      "RV_EDV",
+      "RV_ESV",
+      "RV_EF",
+      "MYO_mass_ED",
+      "MYO_vol_ES",
+      "LV_EDV_idx",
+      "LV_ESV_idx",
+      "RV_EDV_idx",
+      "RV_ESV_idx",
+      "MYO_mass_idx",
+      "RV_LV_EDV_ratio",
+      "RV_LV_ESV_ratio",
+      "MYO_LV_ED_ratio",
+      "MYO_LV_ES_ratio",
+      "Thick_max_ED",
+      "Thick_mean_ED",
+      "Thick_std_ED",
+      "Thick_max_ES",
+      "Thick_mean_ES",
+      "Thick_std_ES",
+      "Height",
+      "Weight",
+      "BSA"
+    ],
+    "dropped_features": [],
+    "missing_values_imputed": 0
+  },
+  "selection": {
+    "best_n_bins": 10,
+    "best_epoch": 56,
+    "best_clauses": 400,
+    "best_T": 120,
+    "best_s": 4.314822684008428,
+    "n_trials_pruned": 1,
+    "selection_cv_accuracy_biased": 0.9549999999999998,
+    "selection_cv_std": 0.03259601202601323
+  },
+  "nested_cv": {
+    "accuracy_mean": 0.9233333333333332,
+    "accuracy_std": 0.053489355119603996,
+    "folds": [
+      {
+        "fold": 1,
+        "n_bins": 5,
+        "clauses": 100,
+        "T": 86,
+        "s": 2.0139081860111614,
+        "epochs": 36,
+        "accuracy": 0.9499999999999998
+      },
+      {
+        "fold": 2,
+        "n_bins": 10,
+        "clauses": 150,
+        "T": 83,
+        "s": 2.9204160452833676,
+        "epochs": 24,
+        "accuracy": 0.8333333333333334
+      },
+      {
+        "fold": 3,
+        "n_bins": 5,
+        "clauses": 250,
+        "T": 245,
+        "s": 2.5146132479239065,
+        "epochs": 60,
+        "accuracy": 0.9666666666666667
+      },
+      {
+        "fold": 4,
+        "n_bins": 3,
+        "clauses": 150,
+        "T": 206,
+        "s": 2.198518624891476,
+        "epochs": 55,
+        "accuracy": 0.9499999999999998
+      },
+      {
+        "fold": 5,
+        "n_bins": 5,
+        "clauses": 350,
+        "T": 204,
+        "s": 2.7975623604367414,
+        "epochs": 52,
+        "accuracy": 0.9166666666666666
+      }
+    ]
+  },
+  "calibration": {
+    "temperature": 28.402477660500153,
+    "oof_nll": 0.26132446968754003,
+    "oof_accuracy": 0.9033333333333333
+  },
+  "test": {
+    "metrics_mean_std_over_seeds": {
+      "accuracy": {
+        "mean": 0.8540000000000001,
+        "std": 0.018973665961010293
+      },
+      "macro_f1": {
+        "mean": 0.851267318688102,
+        "std": 0.01994741905896818
+      },
+      "ece": {
+        "mean": 0.10699618185402596,
+        "std": 0.023874707829620704
+      },
+      "brier": {
+        "mean": 0.22810959500042313,
+        "std": 0.02151730235364707
+      },
+      "nll": {
+        "mean": 0.5642172504967085,
+        "std": 0.0536477225478508
+      },
+      "argmax_agreement": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "accuracy_bootstrap_ci95": [
+      0.76595,
+      0.9320499999999998
+    ],
+    "macro_f1_bootstrap_ci95": [
+      0.7488689994306466,
+      0.9308605553824401
+    ],
+    "per_class_recall": {
+      "DCM": {
+        "mean": 0.8400000000000001,
+        "std": 0.05163977794943222
+      },
+      "HCM": {
+        "mean": 0.9800000000000001,
+        "std": 0.04216370213557838
+      },
+      "MINF": {
+        "mean": 0.75,
+        "std": 0.052704627669473036
+      },
+      "NOR": {
+        "mean": 0.7300000000000001,
+        "std": 0.08232726023485648
+      },
+      "RV": {
+        "mean": 0.97,
+        "std": 0.04830458915396478
+      }
+    },
+    "mean_confusion_matrix": [
+      [
+        8.4,
+        0.0,
+        1.6,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        9.8,
+        0.0,
+        0.2,
+        0.0
+      ],
+      [
+        2.2,
+        0.3,
+        7.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.5,
+        0.1,
+        7.3,
+        1.1
+      ],
+      [
+        0.0,
+        0.3,
+        0.0,
+        0.0,
+        9.7
+      ]
+    ],
+    "misclassified": [
+      [
+        101,
+        "DCM",
+        "50%"
+      ],
+      [
+        107,
+        "NOR",
+        "90%"
+      ],
+      [
+        110,
+        "NOR",
+        "70%"
+      ],
+      [
+        122,
+        "DCM",
+        "10%"
+      ],
+      [
+        123,
+        "NOR",
+        "90%"
+      ],
+      [
+        125,
+        "NOR",
+        "10%"
+      ],
+      [
+        128,
+        "NOR",
+        "10%"
+      ],
+      [
+        134,
+        "HCM",
+        "20%"
+      ],
+      [
+        135,
+        "MINF",
+        "100%"
+      ],
+      [
+        143,
+        "MINF",
+        "100%"
+      ],
+      [
+        145,
+        "MINF",
+        "50%"
+      ],
+      [
+        147,
+        "RV",
+        "30%"
+      ],
+      [
+        149,
+        "DCM",
+        "100%"
+      ]
+    ],
+    "representative_run": 1
+  },
+  "clauses_representative_run": {
+    "n_nonempty": 1970,
+    "n_empty_interval": 5,
+    "median_literals_positive": 9.0,
+    "median_conditions_positive": 8.0,
+    "top_rules": {
+      "DCM": [
+        {
+          "clause": 187,
+          "weight": 12,
+          "n_conditions": 26,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "1.56 < BSA \u2264 1.96 AND Height \u2264 180 AND 121 < LV_EDV \u2264 291 AND 98.9 < LV_EDV_idx \u2264 161 AND 0.15 < LV_EF \u2264 0.297 AND LV_ESV > 120 AND 65.9 < LV_ESV_idx \u2264 128 AND MYO_LV_ED_ratio \u2264 0.614 AND 0.714 < MYO_LV_ES_ratio \u2264 1.05 AND 112 < MYO_mass_ED \u2264 155 AND 67.3 < MYO_mass_idx \u2264 78.8 AND 73.2 < MYO_vol_ES \u2264 141 AND 104 < RV_EDV \u2264 161 AND 56.4 < RV_EDV_idx \u2264 96.5 AND 0.467 < RV_EF \u2264 0.634 AND 59.5 < RV_ESV \u2264 84.7 AND 18.2 < RV_ESV_idx \u2264 46.4 AND RV_LV_EDV_ratio \u2264 0.755 AND RV_LV_ESV_ratio \u2264 1.1 AND Thick_max_ED \u2264 11.1 AND Thick_max_ES \u2264 19.6 AND 7.03 < Thick_mean_ED \u2264 7.86 AND 9.42 < Thick_mean_ES \u2264 12.5 AND Thick_std_ED \u2264 0.889 AND 0.959 < Thick_std_ES \u2264 4.02 AND 54 < Weight \u2264 76"
+        },
+        {
+          "clause": 23,
+          "weight": 11,
+          "n_conditions": 15,
+          "precision_train": 1.0,
+          "recall_train": 0.15,
+          "precision_test": 1.0,
+          "recall_test": 0.1,
+          "rule": "BSA \u2264 1.86 AND LV_EDV_idx > 74.6 AND LV_ESV > 35.1 AND LV_ESV_idx > 30.9 AND MYO_vol_ES > 141 AND RV_EDV_idx \u2264 74.4 AND RV_LV_EDV_ratio \u2264 0.755 AND RV_LV_ESV_ratio \u2264 0.522 AND 12.2 < Thick_max_ED \u2264 21 AND Thick_max_ES \u2264 24.8 AND Thick_mean_ED > 7.29 AND Thick_mean_ES \u2264 11 AND Thick_std_ED > 0.697 AND Thick_std_ES \u2264 3.23 AND Weight \u2264 76"
+        },
+        {
+          "clause": 78,
+          "weight": 11,
+          "n_conditions": 26,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA \u2264 1.72 AND Height \u2264 161 AND LV_EDV > 152 AND LV_EDV_idx > 98.9 AND LV_EF \u2264 0.297 AND LV_ESV > 69.8 AND LV_ESV_idx > 65.9 AND 0.562 < MYO_LV_ED_ratio \u2264 0.659 AND MYO_LV_ES_ratio \u2264 1.51 AND 112 < MYO_mass_ED \u2264 155 AND MYO_mass_idx > 63.1 AND 89.7 < MYO_vol_ES \u2264 154 AND 87.2 < RV_EDV \u2264 127 AND RV_EDV_idx \u2264 74.4 AND 0.393 < RV_EF \u2264 0.544 AND 40.9 < RV_ESV \u2264 66.3 AND 34.4 < RV_ESV_idx \u2264 38.8 AND RV_LV_EDV_ratio \u2264 0.835 AND RV_LV_ESV_ratio \u2264 0.522 AND Thick_max_ED \u2264 11.1 AND Thick_max_ES \u2264 17.7 AND 7.03 < Thick_mean_ED \u2264 7.29 AND 8.84 < Thick_mean_ES \u2264 10.4 AND 0.565 < Thick_std_ED \u2264 0.889 AND 1.3 < Thick_std_ES \u2264 2.09 AND Weight \u2264 59"
+        }
+      ],
+      "HCM": [
+        {
+          "clause": 149,
+          "weight": 11,
+          "n_conditions": 26,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "1.88 < BSA \u2264 2.21 AND 168 < Height \u2264 172 AND 77 < LV_EDV \u2264 121 AND LV_EDV_idx \u2264 55.2 AND 0.644 < LV_EF \u2264 0.696 AND 28.6 < LV_ESV \u2264 35.1 AND 17.8 < LV_ESV_idx \u2264 27 AND 0.835 < MYO_LV_ED_ratio \u2264 0.999 AND 2.93 < MYO_LV_ES_ratio \u2264 5.31 AND 97.2 < MYO_mass_ED \u2264 121 AND 51.1 < MYO_mass_idx \u2264 63.1 AND 154 < MYO_vol_ES \u2264 165 AND 112 < RV_EDV \u2264 161 AND 63.2 < RV_EDV_idx \u2264 74.4 AND 0.634 < RV_EF \u2264 0.671 AND 40.9 < RV_ESV \u2264 52.7 AND 18.2 < RV_ESV_idx \u2264 27 AND 1.11 < RV_LV_EDV_ratio \u2264 1.37 AND 1.32 < RV_LV_ESV_ratio \u2264 1.6 AND 14.7 < Thick_max_ED \u2264 17.6 AND Thick_max_ES > 24.8 AND 8.61 < Thick_mean_ED \u2264 9.3 AND 13.8 < Thick_mean_ES \u2264 18.4 AND 1.71 < Thick_std_ED \u2264 2.13 AND 2.09 < Thick_std_ES \u2264 3.23 AND 76 < Weight \u2264 80"
+        },
+        {
+          "clause": 113,
+          "weight": 10,
+          "n_conditions": 26,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "1.56 < BSA \u2264 1.81 AND Height \u2264 180 AND LV_EDV > 135 AND LV_EDV_idx > 67.9 AND 0.297 < LV_EF \u2264 0.696 AND 35.1 < LV_ESV \u2264 185 AND 27 < LV_ESV_idx \u2264 91.5 AND MYO_LV_ED_ratio > 0.835 AND 2.2 < MYO_LV_ES_ratio \u2264 5.31 AND MYO_mass_ED > 97.2 AND MYO_mass_idx > 63.1 AND MYO_vol_ES > 122 AND 104 < RV_EDV \u2264 170 AND 49.7 < RV_EDV_idx \u2264 66.8 AND RV_EF > 0.393 AND 40.9 < RV_ESV \u2264 66.3 AND 27 < RV_ESV_idx \u2264 94.4 AND RV_LV_EDV_ratio \u2264 1.37 AND RV_LV_ESV_ratio > 0.767 AND Thick_max_ED > 13.3 AND Thick_max_ES > 21.9 AND Thick_mean_ED > 7.42 AND Thick_mean_ES > 11.6 AND Thick_std_ED > 1.43 AND Thick_std_ES > 0.959 AND Weight > 54"
+        },
+        {
+          "clause": 62,
+          "weight": 9,
+          "n_conditions": 21,
+          "precision_train": 1.0,
+          "recall_train": 0.1,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA > 1.72 AND 159 < Height \u2264 175 AND 77 < LV_EDV \u2264 226 AND LV_EF > 0.5 AND LV_ESV \u2264 92.2 AND MYO_LV_ED_ratio > 0.774 AND MYO_LV_ES_ratio \u2264 5.31 AND 139 < MYO_mass_ED \u2264 201 AND 55.7 < MYO_mass_idx \u2264 94.9 AND MYO_vol_ES > 141 AND RV_EDV \u2264 161 AND 49.7 < RV_EDV_idx \u2264 110 AND RV_EF > 0.634 AND RV_ESV > 40.9 AND 18.2 < RV_ESV_idx \u2264 38.8 AND RV_LV_EDV_ratio \u2264 1.11 AND Thick_max_ED > 13.3 AND Thick_max_ES > 21.9 AND Thick_std_ED > 0.889 AND Thick_std_ES > 1.13 AND Weight > 70"
+        }
+      ],
+      "MINF": [
+        {
+          "clause": 38,
+          "weight": 13,
+          "n_conditions": 26,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "1.81 < BSA \u2264 1.88 AND 170 < Height \u2264 184 AND 161 < LV_EDV \u2264 226 AND 80.7 < LV_EDV_idx \u2264 127 AND 0.244 < LV_EF \u2264 0.391 AND 92.2 < LV_ESV \u2264 233 AND 65.9 < LV_ESV_idx \u2264 91.5 AND MYO_LV_ED_ratio \u2264 0.523 AND 0.714 < MYO_LV_ES_ratio \u2264 1.29 AND 82.2 < MYO_mass_ED \u2264 128 AND 51.1 < MYO_mass_idx \u2264 78.8 AND 122 < MYO_vol_ES \u2264 141 AND 112 < RV_EDV \u2264 161 AND 74.4 < RV_EDV_idx \u2264 130 AND 0.393 < RV_EF \u2264 0.671 AND 75.5 < RV_ESV \u2264 84.7 AND 31.9 < RV_ESV_idx \u2264 58.2 AND 0.67 < RV_LV_EDV_ratio \u2264 0.835 AND RV_LV_ESV_ratio \u2264 0.767 AND 11.5 < Thick_max_ED \u2264 21 AND 15.6 < Thick_max_ES \u2264 17.7 AND 7.03 < Thick_mean_ED \u2264 7.68 AND 8.23 < Thick_mean_ES \u2264 11 AND 0.697 < Thick_std_ED \u2264 1.71 AND 0.803 < Thick_std_ES \u2264 3.23 AND Weight \u2264 70"
+        },
+        {
+          "clause": 89,
+          "weight": 13,
+          "n_conditions": 23,
+          "precision_train": 1.0,
+          "recall_train": 0.1,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA \u2264 1.88 AND 161 < Height \u2264 172 AND LV_EDV_idx > 62.2 AND LV_EF \u2264 0.55 AND 92.2 < LV_ESV \u2264 233 AND LV_ESV_idx > 23.1 AND 0.523 < MYO_LV_ED_ratio \u2264 0.562 AND MYO_LV_ES_ratio \u2264 2.63 AND MYO_mass_ED \u2264 173 AND MYO_mass_idx > 55.7 AND 89.7 < MYO_vol_ES \u2264 165 AND 87.2 < RV_EDV \u2264 112 AND RV_EDV_idx \u2264 110 AND RV_EF > 0.498 AND RV_ESV \u2264 84.7 AND RV_ESV_idx \u2264 34.4 AND RV_LV_EDV_ratio \u2264 0.67 AND RV_LV_ESV_ratio \u2264 2.78 AND Thick_max_ED \u2264 14.7 AND 6.35 < Thick_mean_ED \u2264 8.61 AND 0.565 < Thick_std_ED \u2264 1.02 AND 0.959 < Thick_std_ES \u2264 1.82 AND Weight \u2264 74"
+        },
+        {
+          "clause": 93,
+          "weight": 13,
+          "n_conditions": 22,
+          "precision_train": 1.0,
+          "recall_train": 0.1,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA \u2264 2.09 AND 77 < LV_EDV \u2264 152 AND LV_EDV_idx \u2264 98.9 AND 0.297 < LV_EF \u2264 0.391 AND 44.3 < LV_ESV \u2264 233 AND LV_ESV_idx > 17.8 AND 0.523 < MYO_LV_ED_ratio \u2264 0.999 AND 0.901 < MYO_LV_ES_ratio \u2264 2.93 AND 38 < MYO_mass_idx \u2264 73.7 AND MYO_vol_ES \u2264 154 AND RV_EDV \u2264 180 AND RV_EDV_idx \u2264 63.2 AND 0.393 < RV_EF \u2264 0.634 AND RV_ESV \u2264 84.7 AND RV_LV_EDV_ratio \u2264 1.37 AND 0.305 < RV_LV_ESV_ratio \u2264 0.767 AND 12.7 < Thick_max_ED \u2264 21 AND Thick_max_ES \u2264 19.6 AND 7.03 < Thick_mean_ED \u2264 10.7 AND Thick_mean_ES \u2264 12.5 AND 1.02 < Thick_std_ED \u2264 2.13 AND Thick_std_ES > 1.3"
+        }
+      ],
+      "NOR": [
+        {
+          "clause": 38,
+          "weight": 15,
+          "n_conditions": 25,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA \u2264 2.02 AND LV_EDV \u2264 146 AND 48.1 < LV_EDV_idx \u2264 62.2 AND 0.5 < LV_EF \u2264 0.644 AND 28.6 < LV_ESV \u2264 53.2 AND 19.8 < LV_ESV_idx \u2264 27 AND 0.835 < MYO_LV_ED_ratio \u2264 0.999 AND 1.86 < MYO_LV_ES_ratio \u2264 2.93 AND MYO_mass_ED \u2264 121 AND 38 < MYO_mass_idx \u2264 63.1 AND MYO_vol_ES \u2264 141 AND RV_EDV \u2264 127 AND RV_EDV_idx \u2264 78.9 AND 0.498 < RV_EF \u2264 0.671 AND RV_ESV \u2264 84.7 AND 18.2 < RV_ESV_idx \u2264 31.9 AND 0.885 < RV_LV_EDV_ratio \u2264 1.2 AND 0.767 < RV_LV_ESV_ratio \u2264 1.32 AND Thick_max_ED > 11.5 AND Thick_max_ES \u2264 21.9 AND 7.42 < Thick_mean_ED \u2264 8.17 AND 11.6 < Thick_mean_ES \u2264 13.8 AND 0.79 < Thick_std_ED \u2264 1.43 AND Thick_std_ES > 1.3 AND 64 < Weight \u2264 80"
+        },
+        {
+          "clause": 24,
+          "weight": 13,
+          "n_conditions": 21,
+          "precision_train": 1.0,
+          "recall_train": 0.15,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA > 1.56 AND Height > 168 AND 77 < LV_EDV \u2264 195 AND 55.2 < LV_EDV_idx \u2264 80.7 AND LV_EF > 0.391 AND 28.6 < LV_ESV \u2264 233 AND LV_ESV_idx \u2264 91.5 AND MYO_LV_ED_ratio > 0.523 AND 1.29 < MYO_LV_ES_ratio \u2264 2.93 AND MYO_mass_ED > 64.1 AND 44.9 < MYO_mass_idx \u2264 78.8 AND MYO_vol_ES \u2264 154 AND RV_EDV > 104 AND RV_EDV_idx > 56.4 AND 59.5 < RV_ESV \u2264 75.5 AND 27 < RV_ESV_idx \u2264 58.2 AND 1.11 < RV_LV_EDV_ratio \u2264 1.8 AND RV_LV_ESV_ratio \u2264 2.78 AND Thick_max_ED \u2264 14 AND 6.35 < Thick_mean_ED \u2264 10.7 AND 8.84 < Thick_mean_ES \u2264 18.4"
+        },
+        {
+          "clause": 135,
+          "weight": 13,
+          "n_conditions": 19,
+          "precision_train": 1.0,
+          "recall_train": 0.25,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA > 1.81 AND LV_EDV_idx \u2264 98.9 AND 44.3 < LV_ESV \u2264 92.2 AND 19.8 < LV_ESV_idx \u2264 65.9 AND 1.29 < MYO_LV_ES_ratio \u2264 2.93 AND MYO_mass_ED > 64.1 AND 112 < RV_EDV \u2264 194 AND RV_EDV_idx \u2264 110 AND 0.393 < RV_EF \u2264 0.592 AND 52.7 < RV_ESV \u2264 99.6 AND RV_ESV_idx \u2264 46.4 AND RV_LV_EDV_ratio > 0.885 AND RV_LV_ESV_ratio > 1.1 AND Thick_max_ED \u2264 21 AND Thick_max_ES \u2264 21.9 AND 7.42 < Thick_mean_ED \u2264 9.3 AND 10.4 < Thick_mean_ES \u2264 18.4 AND Thick_std_ES \u2264 3.23 AND 70 < Weight \u2264 97"
+        }
+      ],
+      "RV": [
+        {
+          "clause": 47,
+          "weight": 11,
+          "n_conditions": 24,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "BSA > 1.56 AND Height \u2264 184 AND LV_EDV \u2264 291 AND LV_EDV_idx \u2264 80.7 AND 0.15 < LV_EF \u2264 0.611 AND 44.3 < LV_ESV \u2264 92.2 AND LV_ESV_idx \u2264 52 AND 0.614 < MYO_LV_ED_ratio \u2264 0.774 AND 1.05 < MYO_LV_ES_ratio \u2264 2.93 AND 64.1 < MYO_mass_ED \u2264 112 AND MYO_mass_idx \u2264 63.1 AND MYO_vol_ES \u2264 102 AND 161 < RV_EDV \u2264 241 AND RV_EDV_idx > 83.9 AND RV_EF \u2264 0.544 AND RV_ESV_idx > 18.2 AND RV_LV_EDV_ratio > 0.48 AND 0.916 < RV_LV_ESV_ratio \u2264 1.84 AND 11.1 < Thick_max_ED \u2264 13.5 AND 16.3 < Thick_max_ES \u2264 19.6 AND 8.23 < Thick_mean_ES \u2264 11.6 AND 0.565 < Thick_std_ED \u2264 1.02 AND 0.803 < Thick_std_ES \u2264 2.79 AND 64 < Weight \u2264 70"
+        },
+        {
+          "clause": 183,
+          "weight": 11,
+          "n_conditions": 26,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "1.72 < BSA \u2264 1.88 AND 165 < Height \u2264 184 AND LV_EDV \u2264 195 AND LV_EDV_idx \u2264 161 AND 0.391 < LV_EF \u2264 0.611 AND 69.8 < LV_ESV \u2264 120 AND LV_ESV_idx \u2264 52 AND MYO_LV_ED_ratio > 0.614 AND 1.29 < MYO_LV_ES_ratio \u2264 2.2 AND 82.2 < MYO_mass_ED \u2264 121 AND MYO_mass_idx \u2264 55.7 AND MYO_vol_ES \u2264 102 AND RV_EDV > 112 AND RV_EDV_idx > 83.9 AND 0.393 < RV_EF \u2264 0.634 AND 75.5 < RV_ESV \u2264 130 AND 38.8 < RV_ESV_idx \u2264 94.4 AND 1.11 < RV_LV_EDV_ratio \u2264 1.2 AND 0.916 < RV_LV_ESV_ratio \u2264 2.78 AND Thick_max_ED \u2264 13.3 AND Thick_max_ES \u2264 18.7 AND Thick_mean_ED \u2264 7.68 AND 8.84 < Thick_mean_ES \u2264 10 AND 0.565 < Thick_std_ED \u2264 0.697 AND Thick_std_ES \u2264 2.09 AND Weight \u2264 74"
+        },
+        {
+          "clause": 59,
+          "weight": 10,
+          "n_conditions": 25,
+          "precision_train": 1.0,
+          "recall_train": 0.05,
+          "precision_test": null,
+          "recall_test": 0.0,
+          "rule": "1.81 < BSA \u2264 2.21 AND 175 < Height \u2264 184 AND 98.4 < LV_EDV \u2264 152 AND 48.1 < LV_EDV_idx \u2264 80.7 AND 0.244 < LV_EF \u2264 0.5 AND 35.1 < LV_ESV \u2264 120 AND LV_ESV_idx > 30.9 AND MYO_LV_ED_ratio \u2264 0.744 AND 0.901 < MYO_LV_ES_ratio \u2264 1.86 AND 97.2 < MYO_mass_ED \u2264 112 AND 44.9 < MYO_mass_idx \u2264 55.7 AND 89.7 < MYO_vol_ES \u2264 102 AND RV_EDV > 161 AND RV_EDV_idx > 83.9 AND 0.442 < RV_EF \u2264 0.498 AND 84.7 < RV_ESV \u2264 130 AND 38.8 < RV_ESV_idx \u2264 70.1 AND 1.01 < RV_LV_EDV_ratio \u2264 1.8 AND RV_LV_ESV_ratio > 1.1 AND Thick_max_ED \u2264 12.2 AND 7.29 < Thick_mean_ED \u2264 8.17 AND 8.84 < Thick_mean_ES \u2264 10.4 AND 0.565 < Thick_std_ED \u2264 1.26 AND 0.959 < Thick_std_ES \u2264 1.82 AND 64 < Weight \u2264 91"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# ACDC images and masks are not part of the repository
+/training/
+/testing/
+*.nii.gz
+*.nii
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

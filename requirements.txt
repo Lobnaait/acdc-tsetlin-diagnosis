@@ -1,0 +1,16 @@
+# Versions used for the results in results/ (Python 3.13, CPU)
+torchtsetlin==0.6.1
+torch==2.15.0
+optuna==5.0.0
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+joblib==1.6.0
+shap==0.54.1
+# feature extraction from the masks (versions used for automatic_masks.py)
+nibabel==5.4.2
+scikit-image==0.26.0
+# to run acdc_tm.ipynb
+jupyter

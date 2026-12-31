@@ -1,0 +1,1689 @@
+torchtsetlin - top 10 positive clauses (rules) per class, representative run 5
+prec = fraction of patients where the rule fires that belong to the class; rec = fraction of the class where the rule fires
+
+=== DCM ===
+clause #110  weight=16  conditions=52  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 194
+     AND 0.849 < I__ED_LVC_mean_circularity ≤ 0.86
+     AND I__ED_LVC_mean_circumference > 164
+     AND I__ED_LVC_volume_per_bsa > 105
+     AND 11.3 < I__ED_LVM_max_thickness ≤ 12.9
+     AND 7.31 < I__ED_LVM_mean_thickness ≤ 7.92
+     AND I__ED_LVM_min_thickness > 2.5
+     AND 7.47 < I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND 1.39 < I__ED_LVM_septum_std_thickness ≤ 1.74
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_LVM_volume_per_bsa > 70.9
+     AND 0.465 < I__ED_RVC_mean_circularity ≤ 0.494
+     AND I__ED_RVC_mean_circumference ≤ 221
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_max_circumference > 167
+     AND I__ES_LVC_mean_circularity > 0.86
+     AND 112 < I__ES_LVC_mean_circumference ≤ 177
+     AND I__ES_LVC_volume_per_bsa > 56.3
+     AND 13.3 < I__ES_LVM_max_thickness ≤ 21.7
+     AND 8.8 < I__ES_LVM_mean_thickness ≤ 11.4
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND 211 < I__ES_RVC_max_circumference ≤ 270
+     AND I__ES_RVC_mean_circularity ≤ 0.384
+     AND I__ES_RVC_size_apical ≤ 72.3
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND -1.28 < I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median > 119
+     AND -0.164 < I__dyn_LVC_vol_skewness ≤ 0.157
+     AND 24.5 < I__dyn_LVC_vol_std ≤ 33.5
+     AND 0.000104 < I__dyn_LVM_dyn_EF ≤ 0.0206
+     AND -1.38 < I__dyn_LVM_vol_kurtosis ≤ -0.634
+     AND I__dyn_LVM_vol_skewness ≤ 0.423
+     AND 7.15 < I__dyn_LVM_vol_std ≤ 11.8
+     AND -1.35 < I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND 75.7 < I__dyn_RVC_vol_median ≤ 190
+     AND I__dyn_RVC_vol_skewness ≤ 0.239
+     AND 18.2 < I__dyn_RVC_vol_std ≤ 33
+     AND I__dyn_dt_vmin_LVC_RVC > 0
+     AND 1.09 < K__ED_MWT_mean_std ≤ 1.86
+     AND K__ED_MWT_std_std ≤ 0.44
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND 0.167 < W__EF_LV ≤ 0.359
+     AND W__EF_RV > 0.416
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED ≤ 0.695
+     AND W__RV_LV_ES ≤ 0.536
+     AND W__height ≤ 166
+  THEN DCM
+
+clause #30  weight=15  conditions=23  train prec=1.00 rec=0.40 | test prec=1.00 rec=0.50
+  IF I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_LVM_std_thickness ≤ 3.19
+     AND I__ED_RVC_mean_circumference > 193
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_max_circumference > 143
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 96.4
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVC_vol_median > 119
+     AND I__dyn_LVC_vol_std ≤ 24.5
+     AND I__dyn_RVC_vol_median > 121
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__MYO_LV_ED ≤ 0.747
+     AND W__RV_LV_ES ≤ 1.15
+  THEN DCM
+
+clause #46  weight=15  conditions=17  train prec=1.00 rec=0.45 | test prec=1.00 rec=0.20
+  IF I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ED_RVC_max_circumference > 277
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ES_LVC_max_circumference > 143
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 134
+     AND I__ES_LVC_volume_per_bsa > 18.1
+     AND I__ES_LVM_max_thickness ≤ 16.8
+     AND I__ES_LVM_mean_thickness ≤ 17
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 4.5
+     AND I__ES_RVC_max_circumference > 231
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND K__ES_MWT_mean_std ≤ 2.88
+     AND W__MYO_LV_ES ≤ 2.71
+  THEN DCM
+
+clause #50  weight=15  conditions=38  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 194
+     AND 0.856 < I__ED_LVC_mean_circularity ≤ 0.873
+     AND I__ED_LVC_volume_per_bsa > 105
+     AND I__ED_LVM_min_thickness > 1.68
+     AND I__ED_LVM_septum_mean_thickness > 8.58
+     AND 1.39 < I__ED_LVM_septum_std_thickness ≤ 1.74
+     AND I__ED_LVM_std_thickness > 1.35
+     AND I__ED_RVC_max_circumference ≤ 303
+     AND I__ED_RVC_size_apical ≤ 137
+     AND I__ES_LVC_max_circumference > 130
+     AND I__ES_LVC_mean_circularity ≤ 0.874
+     AND I__ES_LVC_mean_circumference > 89.9
+     AND I__ES_LVC_volume_per_bsa > 25.4
+     AND I__ES_LVM_max_thickness > 15
+     AND I__ES_LVM_min_thickness > 2.72
+     AND 7.71 < I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_RVC_max_circumference ≤ 288
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND I__dyn_LVC_vol_median > 179
+     AND I__dyn_LVC_vol_skewness > -0.164
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND 0 < I__dyn_LVM_dyn_EF ≤ 0.0805
+     AND I__dyn_LVM_vol_kurtosis ≤ 0.259
+     AND I__dyn_LVM_vol_skewness ≤ -0.175
+     AND I__dyn_LVM_vol_std > 7.15
+     AND -1.55 < I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_RVC_vol_median ≤ 121
+     AND I__dyn_RVC_vol_std ≤ 28.9
+     AND 0.288 < K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_mean_std ≤ 2.88
+     AND W__MYO_LV_ED ≤ 1.26
+     AND W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED ≤ 1.32
+     AND W__RV_LV_ES ≤ 0.724
+     AND W__height ≤ 175
+     AND 54 < W__weight ≤ 96
+  THEN DCM
+
+clause #80  weight=15  conditions=30  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_LVC_mean_circularity ≤ 0.871
+     AND I__ED_LVC_mean_circumference > 181
+     AND 87.4 < I__ED_LVC_volume_per_bsa ≤ 151
+     AND 10.5 < I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_mean_thickness > 5.93
+     AND 7.47 < I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness > 1.46
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_max_circumference > 167
+     AND I__ES_LVC_mean_circumference > 134
+     AND I__ES_LVC_volume_per_bsa > 18.1
+     AND I__ES_LVM_max_thickness ≤ 21.7
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness > 1.78
+     AND 211 < I__ES_RVC_max_circumference ≤ 288
+     AND I__dyn_LVC_vol_median > 88.5
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND I__dyn_LVM_dyn_EF ≤ 0.0206
+     AND I__dyn_LVM_vol_std ≤ 11.8
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND W__EF_LV ≤ 0.484
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES ≤ 1.49
+     AND W__weight > 54
+  THEN DCM
+
+clause #104  weight=15  conditions=44  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 175
+     AND I__ED_LVC_mean_circumference > 153
+     AND I__ED_LVC_volume_per_bsa > 105
+     AND I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_mean_thickness > 6.63
+     AND 1.53 < I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ED_LVM_volume_per_bsa > 70.9
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ED_RVC_mean_circularity ≤ 0.591
+     AND 167 < I__ES_LVC_max_circumference ≤ 216
+     AND I__ES_LVC_mean_circumference > 134
+     AND 81.3 < I__ES_LVC_volume_per_bsa ≤ 119
+     AND I__ES_LVM_max_thickness ≤ 26
+     AND 8.8 < I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference > 211
+     AND I__ES_RVC_mean_circularity ≤ 0.528
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND -1.34 < I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVC_vol_skewness > -0.224
+     AND I__dyn_LVC_vol_std > 17.5
+     AND I__dyn_LVM_dyn_EF > 0.000104
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_LVM_vol_std > 4.72
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND I__dyn_RVC_vol_median ≤ 138
+     AND I__dyn_RVC_vol_skewness ≤ 0.121
+     AND I__dyn_RVC_vol_std > 15.2
+     AND I__dyn_dt_vmin_LVC_RVC > -1
+     AND 1.09 < K__ED_MWT_mean_std ≤ 2.16
+     AND 0.198 < K__ED_MWT_std_std ≤ 0.44
+     AND K__ES_MWT_std_std > 0.393
+     AND W__EF_RV > 0.416
+     AND 0.529 < W__MYO_LV_ED ≤ 0.709
+     AND 0.773 < W__MYO_LV_ES ≤ 1.49
+     AND W__RV_LV_ED ≤ 0.797
+     AND W__RV_LV_ES ≤ 0.536
+     AND W__weight > 61
+  THEN DCM
+
+clause #14  weight=14  conditions=39  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 223
+     AND 0.849 < I__ED_LVC_mean_circularity ≤ 0.877
+     AND I__ED_LVC_mean_circumference > 181
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_LVM_max_thickness ≤ 12.9
+     AND I__ED_LVM_min_thickness > 2.5
+     AND 7.47 < I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ED_LVM_septum_std_thickness ≤ 1.74
+     AND I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ED_RVC_mean_circumference ≤ 215
+     AND I__ED_RVC_size_apical ≤ 202
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 96.4
+     AND 56.3 < I__ES_LVC_volume_per_bsa ≤ 119
+     AND I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_LVM_min_thickness > 2.72
+     AND 8.81 < I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_septum_std_thickness > 1.41
+     AND I__ES_RVC_max_circumference ≤ 288
+     AND I__ES_RVC_size_apical ≤ 0
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median > 138
+     AND I__dyn_LVM_dyn_EF ≤ 0.0271
+     AND -1.02 < I__dyn_LVM_vol_kurtosis ≤ -0.634
+     AND -0.593 < I__dyn_LVM_vol_skewness ≤ 0.087
+     AND I__dyn_LVM_vol_std > 7.79
+     AND -1.42 < I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND 75.7 < I__dyn_RVC_vol_median ≤ 163
+     AND I__dyn_RVC_vol_std ≤ 28.9
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND 0.167 < W__EF_LV ≤ 0.55
+     AND W__MYO_LV_ED ≤ 0.654
+     AND W__MYO_LV_ES ≤ 1.91
+     AND W__weight > 68
+  THEN DCM
+
+clause #20  weight=14  conditions=39  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_LVC_mean_circumference > 146
+     AND I__ED_LVC_volume_per_bsa > 81.6
+     AND I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_LVM_volume_per_bsa > 59.8
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ED_RVC_mean_circularity ≤ 0.494
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ED_RVC_volume_per_bsa ≤ 86.7
+     AND I__ES_LVC_max_circumference > 135
+     AND I__ES_LVC_mean_circularity > 0.853
+     AND I__ES_LVC_mean_circumference > 102
+     AND I__ES_LVC_volume_per_bsa > 56.3
+     AND I__ES_LVM_septum_mean_thickness ≤ 10.6
+     AND I__ES_LVM_septum_std_thickness ≤ 2.2
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__ES_RVC_mean_circularity ≤ 0.549
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_skewness > -0.224
+     AND I__dyn_LVC_vol_std ≤ 28.8
+     AND I__dyn_LVM_dyn_EF ≤ 0.044
+     AND -0.593 < I__dyn_LVM_vol_skewness ≤ -0.175
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND I__dyn_RVC_vol_kurtosis > -1.42
+     AND I__dyn_RVC_vol_skewness ≤ -0.0193
+     AND I__dyn_RVC_vol_std ≤ 28.9
+     AND I__dyn_dt_vmax_LVC_RVC > -1
+     AND I__dyn_dt_vmin_LVC_RVC > -2
+     AND K__ED_MWT_mean_std ≤ 2.16
+     AND W__EF_LV ≤ 0.484
+     AND W__MYO_LV_ED ≤ 0.709
+     AND W__MYO_LV_ES ≤ 1.19
+     AND W__RV_LV_ES ≤ 1.38
+  THEN DCM
+
+clause #114  weight=14  conditions=43  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF 223 < I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVC_mean_circumference > 156
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND 11.9 < I__ED_LVM_max_thickness ≤ 15.8
+     AND 5.93 < I__ED_LVM_mean_thickness ≤ 10.2
+     AND 1.39 < I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND 1.35 < I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ED_LVM_volume_per_bsa > 46.3
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ED_RVC_mean_circularity ≤ 0.591
+     AND I__ES_LVC_max_circumference > 130
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference > 112
+     AND I__ES_LVC_volume_per_bsa > 81.3
+     AND I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_LVM_min_thickness ≤ 3.12
+     AND I__ES_LVM_septum_mean_thickness ≤ 10.6
+     AND 1.41 < I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__ES_RVC_max_circumference > 211
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND 0.000104 < I__dyn_LVM_dyn_EF ≤ 0.0118
+     AND I__dyn_LVM_vol_kurtosis > -1.38
+     AND I__dyn_LVM_vol_skewness ≤ -0.175
+     AND I__dyn_LVM_vol_std ≤ 8.63
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND I__dyn_RVC_vol_median > 75.7
+     AND I__dyn_RVC_vol_skewness ≤ 0.239
+     AND I__dyn_RVC_vol_std ≤ 26.7
+     AND I__dyn_dt_vmax_LVC_RVC > -1
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__EF_LV ≤ 0.55
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES ≤ 1.49
+     AND W__RV_LV_ED ≤ 1.01
+     AND W__RV_LV_ES ≤ 1.15
+     AND 54 < W__weight ≤ 87
+  THEN DCM
+
+clause #116  weight=14  conditions=32  train prec=1.00 rec=0.25 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 194
+     AND I__ED_LVC_mean_circumference > 156
+     AND I__ED_LVC_volume_per_bsa > 87.4
+     AND I__ED_LVM_max_thickness > 10.5
+     AND I__ED_LVM_septum_mean_thickness > 6.38
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_RVC_mean_circularity ≤ 0.591
+     AND I__ES_LVC_max_circumference > 167
+     AND I__ES_LVC_mean_circumference > 112
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__ES_RVC_volume_per_bsa > 29.9
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND 13.1 < I__dyn_LVC_vol_std ≤ 28.8
+     AND I__dyn_LVM_dyn_EF > 0
+     AND -0.593 < I__dyn_LVM_vol_skewness ≤ 0.423
+     AND I__dyn_LVM_vol_std ≤ 11.8
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_dt_vmin_LVC_RVC > -2
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__EF_LV ≤ 0.359
+     AND W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ED ≤ 0.709
+     AND W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED ≤ 1.15
+     AND W__RV_LV_ES ≤ 0.908
+     AND W__weight ≤ 87
+  THEN DCM
+
+=== HCM ===
+clause #107  weight=14  conditions=37  train prec=1.00 rec=0.20 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 157
+     AND I__ED_LVC_mean_circularity ≤ 0.867
+     AND I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_max_thickness > 12.6
+     AND I__ED_LVM_mean_thickness > 6.94
+     AND I__ED_LVM_min_thickness > 1.56
+     AND I__ED_LVM_septum_mean_thickness > 8.17
+     AND I__ED_LVM_septum_std_thickness > 1.74
+     AND I__ED_LVM_std_thickness > 1.72
+     AND I__ED_RVC_mean_circularity > 0.465
+     AND I__ED_RVC_size_apical ≤ 202
+     AND 123 < I__ES_LVC_max_circumference ≤ 167
+     AND I__ES_LVC_mean_circularity ≤ 0.874
+     AND I__ES_LVC_mean_circumference ≤ 157
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_max_thickness > 17.8
+     AND I__ES_LVM_mean_thickness > 9.19
+     AND I__ES_LVM_septum_mean_thickness > 9.85
+     AND I__ES_LVM_septum_std_thickness > 1.79
+     AND I__ES_RVC_max_circumference > 190
+     AND 0.384 < I__ES_RVC_mean_circularity ≤ 0.528
+     AND I__ES_RVC_mean_circumference ≤ 168
+     AND I__ES_RVC_size_apical ≤ 72.3
+     AND I__dyn_LVC_vol_skewness ≤ 0.468
+     AND I__dyn_LVC_vol_std > 15
+     AND I__dyn_LVM_dyn_EF > 0
+     AND I__dyn_LVM_vol_skewness > -0.175
+     AND I__dyn_RVC_vol_median ≤ 138
+     AND K__ED_MWT_std_std > 0.198
+     AND K__ES_MWT_std_std > 0.393
+     AND W__EF_LV > 0.167
+     AND W__MYO_LV_ED > 0.747
+     AND 1.91 < W__MYO_LV_ES ≤ 4.44
+     AND W__RV_LV_ED > 0.797
+     AND W__RV_LV_ES ≤ 1.38
+     AND 160 < W__height ≤ 182
+     AND W__weight > 68
+  THEN HCM
+
+clause #159  weight=13  conditions=23  train prec=1.00 rec=0.30 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_mean_circumference ≤ 181
+     AND I__ED_LVM_max_thickness > 10.5
+     AND I__ED_LVM_septum_mean_thickness > 7.47
+     AND I__ED_LVM_std_thickness > 1.89
+     AND I__ED_RVC_mean_circularity > 0.465
+     AND I__ED_RVC_mean_circumference ≤ 193
+     AND I__ES_LVC_mean_circumference ≤ 89.9
+     AND I__ES_LVM_septum_mean_thickness > 9.85
+     AND I__ES_RVC_mean_circumference ≤ 184
+     AND I__ES_RVC_volume_per_bsa ≤ 38.8
+     AND I__dyn_LVC_vol_median ≤ 138
+     AND I__dyn_LVC_vol_std > 15
+     AND I__dyn_LVM_vol_skewness ≤ 0.667
+     AND I__dyn_LVM_vol_std > 4.06
+     AND I__dyn_RVC_vol_median ≤ 163
+     AND I__dyn_RVC_vol_skewness > -0.3
+     AND I__dyn_RVC_vol_std ≤ 20.7
+     AND K__ED_MWT_mean_std > 1.64
+     AND K__ED_MWT_std_std > 0.234
+     AND K__ES_MWT_mean_std > 1.67
+     AND K__ES_MWT_std_std > 0.311
+     AND W__EF_LV > 0.55
+     AND W__RV_LV_ED ≤ 1.32
+  THEN HCM
+
+clause #52  weight=12  conditions=24  train prec=1.00 rec=0.35 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_mean_circumference ≤ 156
+     AND I__ED_LVM_max_thickness > 12.6
+     AND I__ED_LVM_septum_std_thickness > 1.53
+     AND I__ED_LVM_std_thickness > 2.12
+     AND I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__ED_RVC_mean_circularity > 0.494
+     AND I__ED_RVC_size_apical ≤ 494
+     AND I__ES_LVC_max_circumference ≤ 216
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference ≤ 102
+     AND I__ES_LVC_volume_per_bsa ≤ 30.2
+     AND I__ES_LVM_max_thickness > 17.8
+     AND I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_RVC_mean_circumference ≤ 168
+     AND I__ES_RVC_size_apical ≤ 0
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVC_vol_median ≤ 107
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 4
+     AND K__ED_MWT_mean_std > 1.64
+     AND K__ED_MWT_std_std > 0.44
+     AND K__ES_MWT_mean_std ≤ 2.88
+     AND K__ES_MWT_std_std > 0.393
+     AND W__EF_LV > 0.594
+     AND W__EF_RV > 0.37
+  THEN HCM
+
+clause #71  weight=12  conditions=32  train prec=1.00 rec=0.25 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVC_volume_per_bsa ≤ 81.6
+     AND I__ED_LVM_max_thickness > 13.5
+     AND I__ED_LVM_septum_mean_thickness > 8.17
+     AND I__ED_LVM_std_thickness > 1.46
+     AND I__ED_LVM_volume_per_bsa > 52
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_size_apical ≤ 137
+     AND I__ED_RVC_volume_per_bsa ≤ 102
+     AND I__ES_LVC_mean_circularity > 0.86
+     AND I__ES_LVC_mean_circumference ≤ 177
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_max_thickness > 18.9
+     AND I__ES_LVM_mean_thickness > 9.19
+     AND I__ES_LVM_min_thickness > 3.12
+     AND I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness > 1.78
+     AND I__ES_RVC_max_circumference ≤ 270
+     AND I__ES_RVC_mean_circumference ≤ 175
+     AND I__ES_RVC_size_apical ≤ 0
+     AND I__dyn_LVC_vol_std > 17.5
+     AND I__dyn_LVM_dyn_EF > 0
+     AND I__dyn_LVM_vol_skewness > -0.313
+     AND I__dyn_LVM_vol_std > 3.39
+     AND K__ED_MWT_mean_std > 1.64
+     AND K__ES_MWT_mean_std > 1.38
+     AND K__ES_MWT_std_std > 0.311
+     AND W__EF_RV > 0.464
+     AND W__MYO_LV_ED > 0.967
+     AND W__MYO_LV_ES > 2.71
+     AND W__RV_LV_ED > 0.536
+     AND W__height ≤ 182
+  THEN HCM
+
+clause #113  weight=12  conditions=27  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 194
+     AND I__ED_LVC_mean_circularity ≤ 0.86
+     AND I__ED_LVC_mean_circumference ≤ 153
+     AND I__ED_LVM_max_thickness > 13.5
+     AND I__ED_LVM_septum_mean_thickness > 11.4
+     AND I__ED_LVM_std_thickness > 1.72
+     AND 0.513 < I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVM_max_thickness > 13.3
+     AND I__ES_LVM_mean_thickness > 11.4
+     AND I__ES_LVM_septum_mean_thickness > 7.71
+     AND I__ES_RVC_max_circumference ≤ 239
+     AND 0.384 < I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__ES_RVC_mean_circumference ≤ 168
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.89
+     AND I__dyn_RVC_vol_std > 11.2
+     AND K__ED_MWT_mean_std > 1.25
+     AND K__ED_MWT_std_std > 0.44
+     AND 2.17 < K__ES_MWT_mean_std ≤ 2.88
+     AND W__EF_LV > 0.167
+     AND W__EF_RV ≤ 0.615
+     AND W__MYO_LV_ED > 1.26
+     AND W__MYO_LV_ES > 0.773
+     AND W__RV_LV_ED ≤ 1.32
+     AND W__RV_LV_ES > 0.357
+  THEN HCM
+
+clause #7  weight=11  conditions=12  train prec=1.00 rec=0.15 | test prec=1.00 rec=0.10
+  IF I__ED_LVM_max_thickness > 13.5
+     AND I__ED_LVM_std_thickness > 1.72
+     AND I__ED_LVM_volume_per_bsa > 52
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ES_LVC_max_circumference ≤ 143
+     AND I__ES_LVM_mean_thickness > 7.98
+     AND I__ES_RVC_mean_circumference ≤ 184
+     AND 18.6 < I__ES_RVC_volume_per_bsa ≤ 68.3
+     AND I__dyn_LVC_vol_std > 20
+     AND I__dyn_LVM_dyn_EF > 0
+     AND I__dyn_RVC_vol_median ≤ 138
+     AND W__height ≤ 160
+  THEN HCM
+
+clause #39  weight=11  conditions=42  train prec=1.00 rec=0.20 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_mean_circularity ≤ 0.871
+     AND I__ED_LVC_mean_circumference ≤ 146
+     AND I__ED_LVC_volume_per_bsa ≤ 87.4
+     AND I__ED_LVM_max_thickness > 13.5
+     AND I__ED_LVM_mean_thickness > 6.63
+     AND I__ED_LVM_septum_std_thickness > 1.74
+     AND I__ED_LVM_std_thickness > 1.61
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_max_circumference ≤ 282
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ED_RVC_mean_circumference ≤ 221
+     AND I__ED_RVC_size_apical ≤ 202
+     AND I__ED_RVC_volume_per_bsa ≤ 124
+     AND I__ES_LVC_max_circumference ≤ 216
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_mean_circumference ≤ 112
+     AND I__ES_LVC_volume_per_bsa ≤ 37.8
+     AND I__ES_LVM_max_thickness > 17.8
+     AND I__ES_LVM_mean_thickness > 10.8
+     AND I__ES_LVM_min_thickness > 1.56
+     AND I__ES_LVM_septum_mean_thickness > 11.6
+     AND I__ES_LVM_std_thickness > 2.22
+     AND I__ES_RVC_max_circumference ≤ 231
+     AND I__ES_RVC_mean_circumference ≤ 168
+     AND I__ES_RVC_size_apical ≤ 0
+     AND I__ES_RVC_volume_per_bsa ≤ 38.8
+     AND I__dyn_LVM_dyn_EF > 0.0206
+     AND I__dyn_LVM_vol_kurtosis > -1.26
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_RVC_vol_median ≤ 163
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND K__ED_MWT_mean_std > 1.35
+     AND K__ED_MWT_std_std > 0.322
+     AND K__ES_MWT_std_std > 0.634
+     AND W__EF_LV > 0.484
+     AND W__EF_RV > 0.416
+     AND W__MYO_LV_ED > 0.747
+     AND W__MYO_LV_ES > 1.91
+     AND 0.695 < W__RV_LV_ED ≤ 1.71
+     AND 0.357 < W__RV_LV_ES ≤ 2.56
+     AND W__height ≤ 175
+     AND W__weight ≤ 96
+  THEN HCM
+
+clause #42  weight=11  conditions=29  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 187
+     AND I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_max_thickness > 13.5
+     AND I__ED_LVM_mean_thickness > 8.7
+     AND I__ED_LVM_septum_mean_thickness > 8.58
+     AND I__ED_LVM_septum_std_thickness > 2.18
+     AND I__ED_RVC_max_circumference ≤ 303
+     AND 0.494 < I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ED_RVC_volume_per_bsa ≤ 80.4
+     AND I__ES_LVM_mean_thickness > 10.8
+     AND I__ES_LVM_min_thickness > 1.56
+     AND I__ES_LVM_septum_std_thickness > 2.2
+     AND I__ES_RVC_mean_circularity > 0.384
+     AND I__ES_RVC_mean_circumference ≤ 184
+     AND I__dyn_LVC_vol_kurtosis > -1.56
+     AND 57.4 < I__dyn_LVC_vol_median ≤ 107
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_LVM_dyn_EF > 0.00577
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.634
+     AND -0.593 < I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_LVM_vol_std > 7.79
+     AND I__dyn_RVC_vol_median ≤ 121
+     AND I__dyn_RVC_vol_skewness > -0.177
+     AND K__ED_MWT_mean_std > 1.86
+     AND K__ED_MWT_std_std > 0.322
+     AND K__ES_MWT_mean_std > 1.67
+     AND W__MYO_LV_ES > 2.24
+     AND W__RV_LV_ED ≤ 1.01
+     AND W__RV_LV_ES > 0.908
+  THEN HCM
+
+clause #75  weight=11  conditions=36  train prec=1.00 rec=0.40 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND I__ED_LVC_mean_circularity ≤ 0.873
+     AND I__ED_LVC_volume_per_bsa ≤ 105
+     AND I__ED_LVM_max_thickness > 12.9
+     AND I__ED_LVM_mean_thickness > 7.31
+     AND I__ED_LVM_septum_mean_thickness > 8.58
+     AND I__ED_LVM_septum_std_thickness > 1.74
+     AND I__ED_LVM_std_thickness > 1.72
+     AND I__ED_RVC_mean_circularity ≤ 0.599
+     AND I__ED_RVC_mean_circumference ≤ 221
+     AND I__ED_RVC_size_apical ≤ 137
+     AND I__ED_RVC_volume_per_bsa ≤ 102
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_max_thickness > 15.7
+     AND I__ES_LVM_mean_thickness > 10.8
+     AND I__ES_LVM_min_thickness > 1.56
+     AND I__ES_LVM_septum_mean_thickness > 8.81
+     AND I__ES_LVM_std_thickness > 2.72
+     AND I__ES_RVC_max_circumference ≤ 254
+     AND 0.433 < I__ES_RVC_mean_circularity ≤ 0.637
+     AND I__ES_RVC_mean_circumference ≤ 168
+     AND I__ES_RVC_volume_per_bsa ≤ 68.3
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median ≤ 138
+     AND I__dyn_LVC_vol_std > 13.1
+     AND I__dyn_LVM_vol_skewness > -0.313
+     AND I__dyn_LVM_vol_std > 3.39
+     AND I__dyn_RVC_vol_median ≤ 190
+     AND K__ED_MWT_mean_std > 1.49
+     AND K__ES_MWT_mean_std > 1.83
+     AND W__EF_RV > 0.37
+     AND W__MYO_LV_ED > 0.809
+     AND W__MYO_LV_ES > 2.71
+     AND W__RV_LV_ED > 0.695
+     AND W__RV_LV_ES > 0.536
+     AND W__height > 164
+  THEN HCM
+
+clause #80  weight=11  conditions=40  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 157
+     AND I__ED_LVC_mean_circumference ≤ 156
+     AND I__ED_LVM_max_thickness > 12.9
+     AND I__ED_LVM_mean_thickness > 7.31
+     AND I__ED_LVM_min_thickness ≤ 3.06
+     AND I__ED_LVM_septum_mean_thickness > 7.47
+     AND I__ED_LVM_septum_std_thickness > 1.74
+     AND I__ED_LVM_std_thickness > 1.35
+     AND I__ED_RVC_max_circumference > 240
+     AND I__ED_RVC_mean_circularity ≤ 0.599
+     AND I__ED_RVC_size_apical ≤ 202
+     AND I__ED_RVC_volume_per_bsa ≤ 66.2
+     AND I__ES_LVC_max_circumference ≤ 167
+     AND I__ES_LVC_mean_circumference ≤ 102
+     AND I__ES_LVM_mean_thickness > 7.98
+     AND I__ES_LVM_septum_mean_thickness > 11.6
+     AND I__ES_LVM_septum_std_thickness > 1.41
+     AND I__ES_LVM_std_thickness > 3.17
+     AND 190 < I__ES_RVC_max_circumference ≤ 254
+     AND I__ES_RVC_mean_circularity ≤ 0.507
+     AND I__ES_RVC_mean_circumference ≤ 175
+     AND I__ES_RVC_size_apical ≤ 72.3
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND I__dyn_LVC_vol_median ≤ 179
+     AND 15 < I__dyn_LVC_vol_std ≤ 28.8
+     AND 0.0271 < I__dyn_LVM_dyn_EF ≤ 0.0805
+     AND I__dyn_LVM_vol_kurtosis > -0.634
+     AND I__dyn_LVM_vol_skewness > -0.593
+     AND I__dyn_LVM_vol_std > 3.39
+     AND I__dyn_RVC_vol_median ≤ 138
+     AND I__dyn_RVC_vol_std ≤ 28.9
+     AND K__ED_MWT_std_std > 0.234
+     AND K__ES_MWT_mean_std > 1.38
+     AND K__ES_MWT_std_std > 0.553
+     AND W__EF_LV > 0.594
+     AND W__MYO_LV_ES > 1.91
+     AND W__RV_LV_ED > 0.695
+     AND 0.536 < W__RV_LV_ES ≤ 1.72
+     AND W__height ≤ 182
+     AND W__weight ≤ 87
+  THEN HCM
+
+=== MINF ===
+clause #128  weight=18  conditions=32  train prec=1.00 rec=0.20 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_std_thickness > 1.46
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_max_circumference ≤ 291
+     AND I__ED_RVC_mean_circularity ≤ 0.57
+     AND I__ED_RVC_mean_circumference ≤ 193
+     AND I__ED_RVC_size_apical ≤ 0
+     AND I__ED_RVC_volume_per_bsa ≤ 80.4
+     AND I__ES_LVC_mean_circularity > 0.853
+     AND I__ES_LVC_mean_circumference > 89.9
+     AND I__ES_LVC_volume_per_bsa ≤ 119
+     AND I__ES_LVM_max_thickness > 13.3
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__ES_RVC_mean_circumference ≤ 168
+     AND I__ES_RVC_size_apical ≤ 72.3
+     AND I__ES_RVC_volume_per_bsa ≤ 38.8
+     AND I__dyn_LVC_vol_skewness > -0.369
+     AND I__dyn_LVM_dyn_EF ≤ 0.0271
+     AND -1.42 < I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND I__dyn_dt_vmin_LVC_RVC > -2
+     AND K__ED_MWT_mean_std > 1.09
+     AND K__ED_MWT_std_std > 0.288
+     AND K__ES_MWT_mean_std > 1.38
+     AND 0.167 < W__EF_LV ≤ 0.594
+     AND W__EF_RV > 0.514
+     AND W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ES ≤ 0.908
+     AND W__height > 164
+     AND W__weight ≤ 96
+  THEN MINF
+
+clause #16  weight=17  conditions=18  train prec=1.00 rec=0.15 | test prec=0.50 rec=0.10
+  IF I__ED_LVC_max_circumference > 157
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_volume_per_bsa ≤ 124
+     AND I__ES_LVC_max_circumference > 123
+     AND I__ES_LVC_mean_circularity ≤ 0.87
+     AND I__ES_LVC_volume_per_bsa > 25.4
+     AND I__ES_LVM_min_thickness ≤ 3.12
+     AND 2.2 < I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness > 2.47
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__ES_RVC_volume_per_bsa > 25.2
+     AND 88.5 < I__dyn_LVC_vol_median ≤ 179
+     AND I__dyn_LVM_vol_kurtosis > -1.38
+     AND K__ED_MWT_std_std > 0.198
+     AND W__MYO_LV_ED ≤ 1.26
+     AND W__MYO_LV_ES ≤ 1.91
+     AND W__RV_LV_ES ≤ 0.908
+  THEN MINF
+
+clause #88  weight=17  conditions=56  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 194 < I__ED_LVC_max_circumference ≤ 201
+     AND I__ED_LVC_mean_circularity ≤ 0.863
+     AND 124 < I__ED_LVC_mean_circumference ≤ 181
+     AND 48.8 < I__ED_LVC_volume_per_bsa ≤ 87.4
+     AND 13.5 < I__ED_LVM_max_thickness ≤ 19.9
+     AND 5.93 < I__ED_LVM_mean_thickness ≤ 10.2
+     AND I__ED_LVM_min_thickness ≤ 1.56
+     AND 8.58 < I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_septum_std_thickness > 1.74
+     AND I__ED_LVM_std_thickness > 2.12
+     AND 52 < I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ED_RVC_mean_circularity > 0.546
+     AND 193 < I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_size_apical ≤ 0
+     AND 51.7 < I__ED_RVC_volume_per_bsa ≤ 102
+     AND 143 < I__ES_LVC_max_circumference ≤ 216
+     AND 0.84 < I__ES_LVC_mean_circularity ≤ 0.853
+     AND 112 < I__ES_LVC_mean_circumference ≤ 157
+     AND 37.8 < I__ES_LVC_volume_per_bsa ≤ 81.3
+     AND 18.9 < I__ES_LVM_max_thickness ≤ 26
+     AND 7.98 < I__ES_LVM_mean_thickness ≤ 17
+     AND 1.68 < I__ES_LVM_min_thickness ≤ 4.71
+     AND 11.6 < I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND 2.42 < I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness > 3.88
+     AND I__ES_RVC_max_circumference > 190
+     AND I__ES_RVC_mean_circularity ≤ 0.637
+     AND 162 < I__ES_RVC_mean_circumference ≤ 184
+     AND I__ES_RVC_size_apical ≤ 0
+     AND I__ES_RVC_volume_per_bsa > 33.4
+     AND I__dyn_LVC_vol_kurtosis > -1.28
+     AND 88.5 < I__dyn_LVC_vol_median ≤ 138
+     AND I__dyn_LVC_vol_skewness > 0.0615
+     AND I__dyn_LVC_vol_std ≤ 20
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.423
+     AND -0.593 < I__dyn_LVM_vol_skewness ≤ 0.172
+     AND 7.79 < I__dyn_LVM_vol_std ≤ 11.8
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND 89.7 < I__dyn_RVC_vol_median ≤ 138
+     AND I__dyn_RVC_vol_skewness > -0.556
+     AND I__dyn_RVC_vol_std > 18.2
+     AND -27 < I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 1
+     AND K__ED_MWT_mean_std > 1.35
+     AND K__ED_MWT_std_std > 0.506
+     AND K__ES_MWT_mean_std > 2.88
+     AND K__ES_MWT_std_std > 1.16
+     AND W__EF_LV ≤ 0.484
+     AND 0.37 < W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ED > 0.589
+     AND 0.773 < W__MYO_LV_ES ≤ 1.91
+     AND 0.536 < W__RV_LV_ED ≤ 1.71
+     AND W__RV_LV_ES ≤ 1.38
+     AND 160 < W__height ≤ 175
+     AND 73 < W__weight ≤ 87
+  THEN MINF
+
+clause #90  weight=16  conditions=39  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF 175 < I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVC_mean_circumference ≤ 181
+     AND 65.7 < I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_max_thickness > 11.9
+     AND I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_std_thickness > 1.46
+     AND I__ED_RVC_max_circumference > 269
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ES_LVC_mean_circularity > 0.84
+     AND I__ES_LVC_volume_per_bsa ≤ 81.3
+     AND I__ES_LVM_max_thickness > 18.9
+     AND I__ES_LVM_mean_thickness ≤ 17
+     AND I__ES_LVM_min_thickness ≤ 3.57
+     AND I__ES_LVM_septum_std_thickness > 1.79
+     AND I__ES_LVM_std_thickness > 2.72
+     AND I__ES_RVC_max_circumference ≤ 288
+     AND 162 < I__ES_RVC_mean_circumference ≤ 175
+     AND -1.56 < I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND 107 < I__dyn_LVC_vol_median ≤ 248
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_LVM_vol_kurtosis > -1.38
+     AND I__dyn_LVM_vol_skewness ≤ 0.667
+     AND I__dyn_LVM_vol_std > 5.81
+     AND 75.7 < I__dyn_RVC_vol_median ≤ 138
+     AND -0.556 < I__dyn_RVC_vol_skewness ≤ 0.468
+     AND I__dyn_RVC_vol_std > 15.2
+     AND -2 < I__dyn_dt_vmin_LVC_RVC ≤ 0
+     AND K__ED_MWT_mean_std > 1.25
+     AND K__ED_MWT_std_std > 0.288
+     AND K__ES_MWT_mean_std > 2.17
+     AND K__ES_MWT_std_std > 0.484
+     AND 0.167 < W__EF_LV ≤ 0.484
+     AND 0.529 < W__MYO_LV_ED ≤ 0.747
+     AND 1.01 < W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED ≤ 1.01
+     AND W__RV_LV_ES ≤ 1.38
+     AND W__weight > 73
+  THEN MINF
+
+clause #104  weight=16  conditions=10  train prec=0.72 rec=0.65 | test prec=0.67 rec=0.40
+  IF I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVM_min_thickness ≤ 3.14
+     AND I__ES_LVM_min_thickness ≤ 3.57
+     AND I__ES_LVM_std_thickness > 2.22
+     AND I__ES_RVC_max_circumference > 190
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND W__EF_LV ≤ 0.628
+     AND W__MYO_LV_ED ≤ 1.26
+     AND W__MYO_LV_ES ≤ 1.91
+  THEN MINF
+
+clause #59  weight=15  conditions=18  train prec=1.00 rec=0.30 | test prec=0.67 rec=0.20
+  IF I__ED_LVC_volume_per_bsa > 81.6
+     AND I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_mean_thickness ≤ 7.59
+     AND I__ED_LVM_std_thickness > 1.61
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_max_circumference > 240
+     AND I__ED_RVC_size_apical ≤ 851
+     AND I__ES_LVC_mean_circumference > 112
+     AND I__ES_LVC_volume_per_bsa > 30.2
+     AND I__ES_LVM_mean_thickness > 7.98
+     AND I__ES_LVM_min_thickness ≤ 3.12
+     AND I__ES_LVM_septum_std_thickness > 2.06
+     AND I__ES_LVM_std_thickness > 2.22
+     AND I__ES_RVC_volume_per_bsa ≤ 68.3
+     AND I__dyn_LVC_vol_kurtosis > -1.42
+     AND I__dyn_LVC_vol_median > 57.4
+     AND I__dyn_RVC_vol_skewness > -0.556
+     AND I__dyn_RVC_vol_std > 15.2
+  THEN MINF
+
+clause #108  weight=15  conditions=25  train prec=1.00 rec=0.30 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_mean_circumference > 140
+     AND I__ED_LVC_volume_per_bsa > 59.7
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_max_circumference ≤ 320
+     AND I__ED_RVC_mean_circularity ≤ 0.621
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ES_LVC_mean_circumference > 89.9
+     AND I__ES_LVC_volume_per_bsa ≤ 119
+     AND I__ES_LVM_mean_thickness > 7.98
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__ES_LVM_septum_std_thickness > 2.2
+     AND I__ES_LVM_std_thickness > 2.72
+     AND I__ES_RVC_max_circumference > 211
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__dyn_LVC_vol_median > 95.5
+     AND I__dyn_LVM_vol_kurtosis ≤ 0.259
+     AND 4.06 < I__dyn_LVM_vol_std ≤ 11.8
+     AND I__dyn_RVC_vol_median > 56.8
+     AND K__ES_MWT_mean_std > 2.17
+     AND W__EF_LV > 0.167
+     AND W__MYO_LV_ED ≤ 1.26
+     AND 0.773 < W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED ≤ 1.71
+     AND W__RV_LV_ES ≤ 0.908
+  THEN MINF
+
+clause #143  weight=15  conditions=24  train prec=1.00 rec=0.25 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_max_circumference > 175
+     AND I__ED_LVM_max_thickness > 11.3
+     AND I__ED_LVM_std_thickness ≤ 3.19
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND I__ED_RVC_max_circumference > 240
+     AND I__ED_RVC_size_apical ≤ 137
+     AND 135 < I__ES_LVC_max_circumference ≤ 197
+     AND 20.9 < I__ES_LVC_volume_per_bsa ≤ 81.3
+     AND 8.8 < I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_std_thickness > 2.72
+     AND I__ES_RVC_mean_circularity ≤ 0.549
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__dyn_LVC_vol_kurtosis > -1.5
+     AND I__dyn_LVC_vol_median ≤ 248
+     AND I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_RVC_vol_median ≤ 190
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 4
+     AND K__ED_MWT_mean_std > 1.2
+     AND K__ED_MWT_std_std > 0.234
+     AND 0.167 < W__EF_LV ≤ 0.679
+     AND W__EF_RV > 0.37
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES > 1.01
+     AND W__height > 166
+  THEN MINF
+
+clause #14  weight=14  conditions=23  train prec=1.00 rec=0.20 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVC_mean_circularity ≤ 0.877
+     AND I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_septum_std_thickness > 1.39
+     AND I__ED_LVM_volume_per_bsa > 36.5
+     AND 240 < I__ED_RVC_max_circumference ≤ 303
+     AND I__ES_LVC_mean_circularity ≤ 0.874
+     AND I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_LVM_septum_std_thickness > 2.06
+     AND I__ES_RVC_max_circumference > 190
+     AND I__ES_RVC_mean_circumference > 126
+     AND I__dyn_LVC_vol_kurtosis > -1.56
+     AND I__dyn_LVM_vol_kurtosis ≤ -0.634
+     AND I__dyn_LVM_vol_skewness > -0.313
+     AND I__dyn_RVC_vol_median ≤ 190
+     AND I__dyn_RVC_vol_std ≤ 23.9
+     AND 0.234 < K__ED_MWT_std_std ≤ 0.796
+     AND K__ES_MWT_mean_std > 2.17
+     AND K__ES_MWT_std_std > 0.311
+     AND W__EF_LV ≤ 0.628
+     AND W__MYO_LV_ED ≤ 0.967
+     AND W__MYO_LV_ES ≤ 2.24
+  THEN MINF
+
+clause #55  weight=14  conditions=12  train prec=1.00 rec=0.25 | test prec=1.00 rec=0.40
+  IF I__ED_LVC_max_circumference > 157
+     AND I__ED_RVC_mean_circumference > 170
+     AND I__ES_LVM_max_thickness > 15
+     AND I__ES_LVM_septum_std_thickness > 1.79
+     AND I__ES_RVC_mean_circularity ≤ 0.528
+     AND I__ES_RVC_volume_per_bsa ≤ 38.8
+     AND I__dyn_LVC_vol_skewness > 0.157
+     AND K__ED_MWT_std_std > 0.198
+     AND K__ES_MWT_mean_std > 2.01
+     AND W__MYO_LV_ES ≤ 2.71
+     AND W__RV_LV_ED ≤ 1.15
+     AND W__weight > 61
+  THEN MINF
+
+=== NOR ===
+clause #121  weight=22  conditions=40  train prec=1.00 rec=0.25 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND I__ED_LVC_mean_circumference ≤ 181
+     AND I__ED_LVC_volume_per_bsa ≤ 105
+     AND I__ED_LVM_mean_thickness ≤ 7.59
+     AND 6.38 < I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 1.72
+     AND I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__ED_RVC_mean_circularity > 0.513
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_size_apical ≤ 494
+     AND I__ED_RVC_volume_per_bsa ≤ 124
+     AND I__ES_LVC_max_circumference ≤ 197
+     AND I__ES_LVC_mean_circularity ≤ 0.87
+     AND I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_max_thickness ≤ 21.7
+     AND 7.98 < I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_septum_std_thickness ≤ 2.06
+     AND I__ES_LVM_std_thickness ≤ 2.72
+     AND I__ES_RVC_max_circumference ≤ 254
+     AND 0.433 < I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__ES_RVC_mean_circumference ≤ 209
+     AND I__ES_RVC_size_apical ≤ 196
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median ≤ 179
+     AND I__dyn_LVC_vol_skewness ≤ 0.157
+     AND I__dyn_LVC_vol_std > 13.1
+     AND I__dyn_LVM_vol_kurtosis > -1.26
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND I__dyn_RVC_vol_std > 15.2
+     AND I__dyn_dt_vmax_LVC_RVC > -1
+     AND K__ED_MWT_mean_std ≤ 1.49
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__MYO_LV_ED ≤ 1.26
+     AND 1.01 < W__RV_LV_ED ≤ 1.71
+     AND 0.536 < W__RV_LV_ES ≤ 1.72
+  THEN NOR
+
+clause #116  weight=20  conditions=46  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND 0.856 < I__ED_LVC_mean_circularity ≤ 0.873
+     AND I__ED_LVC_mean_circumference ≤ 194
+     AND I__ED_LVC_volume_per_bsa ≤ 81.6
+     AND I__ED_LVM_max_thickness ≤ 13.5
+     AND I__ED_LVM_septum_mean_thickness ≤ 9.8
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ED_LVM_volume_per_bsa ≤ 101
+     AND I__ED_RVC_mean_circularity ≤ 0.599
+     AND I__ED_RVC_size_apical > 202
+     AND I__ED_RVC_volume_per_bsa ≤ 86.7
+     AND I__ES_LVC_max_circumference ≤ 143
+     AND I__ES_LVC_mean_circularity ≤ 0.867
+     AND I__ES_LVC_mean_circumference ≤ 112
+     AND I__ES_LVC_volume_per_bsa ≤ 30.2
+     AND I__ES_LVM_septum_mean_thickness > 7.71
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__ES_RVC_max_circumference ≤ 254
+     AND I__ES_RVC_mean_circularity ≤ 0.589
+     AND I__ES_RVC_mean_circumference ≤ 175
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND I__dyn_LVC_vol_kurtosis > -1.56
+     AND I__dyn_LVC_vol_median ≤ 179
+     AND I__dyn_LVC_vol_skewness ≤ 0.157
+     AND I__dyn_LVC_vol_std > 17.5
+     AND I__dyn_LVM_vol_kurtosis ≤ 0.259
+     AND I__dyn_LVM_vol_skewness > 0.172
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND 56.8 < I__dyn_RVC_vol_median ≤ 190
+     AND I__dyn_RVC_vol_skewness ≤ 0.6
+     AND I__dyn_RVC_vol_std > 11.2
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 4
+     AND -3 < I__dyn_dt_vmin_LVC_RVC ≤ 2
+     AND K__ED_MWT_mean_std ≤ 1.35
+     AND K__ED_MWT_std_std ≤ 0.796
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND K__ES_MWT_std_std ≤ 0.76
+     AND 0.484 < W__EF_LV ≤ 0.679
+     AND W__EF_RV > 0.37
+     AND 0.654 < W__MYO_LV_ED ≤ 0.809
+     AND W__MYO_LV_ES > 1.01
+     AND W__RV_LV_ED > 0.879
+     AND 0.908 < W__RV_LV_ES ≤ 1.38
+  THEN NOR
+
+clause #58  weight=19  conditions=31  train prec=1.00 rec=0.25 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 157
+     AND I__ED_LVC_mean_circularity ≤ 0.877
+     AND I__ED_LVC_mean_circumference > 124
+     AND I__ED_LVC_volume_per_bsa > 48.8
+     AND I__ED_LVM_min_thickness > 1.68
+     AND I__ED_LVM_septum_std_thickness ≤ 2.78
+     AND I__ED_RVC_max_circumference > 269
+     AND I__ED_RVC_size_apical ≤ 494
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_mean_circularity ≤ 0.874
+     AND I__ES_LVC_mean_circumference > 89.9
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND 190 < I__ES_RVC_max_circumference ≤ 270
+     AND I__ES_RVC_mean_circularity > 0.384
+     AND I__ES_RVC_mean_circumference > 138
+     AND I__ES_RVC_size_apical ≤ 587
+     AND I__dyn_LVC_vol_kurtosis > -1.5
+     AND I__dyn_LVC_vol_skewness ≤ -0.224
+     AND 13.1 < I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_RVC_vol_median > 75.7
+     AND I__dyn_RVC_vol_skewness ≤ -0.0193
+     AND I__dyn_RVC_vol_std > 20.7
+     AND K__ED_MWT_mean_std ≤ 2.16
+     AND K__ED_MWT_std_std ≤ 0.386
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND 0.484 < W__EF_LV ≤ 0.679
+     AND W__MYO_LV_ES ≤ 4.44
+     AND W__RV_LV_ED > 0.695
+     AND W__RV_LV_ES > 0.724
+  THEN NOR
+
+clause #95  weight=18  conditions=15  train prec=1.00 rec=0.45 | test prec=0.50 rec=0.10
+  IF I__ED_LVC_mean_circumference ≤ 194
+     AND I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ES_LVC_max_circumference ≤ 135
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_LVM_mean_thickness > 9.19
+     AND I__ES_RVC_max_circumference ≤ 270
+     AND I__dyn_LVC_vol_skewness ≤ 0.157
+     AND I__dyn_dt_vmax_LVC_RVC > -27
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_std_std ≤ 0.872
+     AND W__EF_RV > 0.464
+     AND W__MYO_LV_ES ≤ 4.44
+     AND W__RV_LV_ED > 0.536
+     AND W__height ≤ 182
+  THEN NOR
+
+clause #125  weight=18  conditions=34  train prec=1.00 rec=0.25 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 194
+     AND I__ED_LVC_mean_circumference ≤ 194
+     AND I__ED_LVC_volume_per_bsa ≤ 105
+     AND I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_mean_thickness > 6.38
+     AND I__ED_LVM_volume_per_bsa ≤ 64.1
+     AND I__ED_RVC_max_circumference ≤ 291
+     AND 0.465 < I__ED_RVC_mean_circularity ≤ 0.621
+     AND 170 < I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_max_circumference > 123
+     AND I__ES_LVC_mean_circumference ≤ 102
+     AND I__ES_LVC_volume_per_bsa ≤ 37.8
+     AND 13.3 < I__ES_LVM_max_thickness ≤ 21.7
+     AND I__ES_LVM_mean_thickness > 9.19
+     AND I__ES_LVM_septum_mean_thickness > 10.6
+     AND 1.78 < I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference ≤ 270
+     AND I__ES_RVC_mean_circularity > 0.478
+     AND I__ES_RVC_mean_circumference ≤ 209
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND I__dyn_LVC_vol_kurtosis ≤ -0.923
+     AND I__dyn_LVC_vol_median ≤ 138
+     AND I__dyn_LVC_vol_std > 20
+     AND 3.39 < I__dyn_LVM_vol_std ≤ 8.63
+     AND I__dyn_RVC_vol_median ≤ 163
+     AND I__dyn_RVC_vol_std > 11.2
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND W__EF_LV > 0.167
+     AND W__MYO_LV_ED > 0.589
+     AND W__MYO_LV_ES > 1.91
+     AND W__RV_LV_ED > 1.01
+     AND W__RV_LV_ES > 0.908
+  THEN NOR
+
+clause #6  weight=16  conditions=45  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF 175 < I__ED_LVC_max_circumference ≤ 194
+     AND I__ED_LVC_mean_circularity ≤ 0.871
+     AND 124 < I__ED_LVC_mean_circumference ≤ 181
+     AND I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_max_thickness ≤ 13.5
+     AND 5.93 < I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 1.89
+     AND 46.3 < I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_max_circumference ≤ 303
+     AND 0.465 < I__ED_RVC_mean_circularity ≤ 0.621
+     AND 170 < I__ED_RVC_mean_circumference ≤ 234
+     AND I__ED_RVC_volume_per_bsa > 61.6
+     AND I__ES_LVC_max_circumference ≤ 197
+     AND 0.84 < I__ES_LVC_mean_circularity ≤ 0.874
+     AND 89.9 < I__ES_LVC_mean_circumference ≤ 134
+     AND 25.4 < I__ES_LVC_volume_per_bsa ≤ 81.3
+     AND 13.3 < I__ES_LVM_max_thickness ≤ 21.7
+     AND 7.98 < I__ES_LVM_mean_thickness ≤ 17
+     AND 10.6 < I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND I__ES_LVM_std_thickness ≤ 4.5
+     AND 222 < I__ES_RVC_max_circumference ≤ 288
+     AND 0.433 < I__ES_RVC_mean_circularity ≤ 0.637
+     AND 33.4 < I__ES_RVC_volume_per_bsa ≤ 86.4
+     AND I__dyn_LVC_vol_median > 107
+     AND I__dyn_LVC_vol_skewness ≤ -0.224
+     AND I__dyn_LVC_vol_std > 20
+     AND I__dyn_LVM_vol_kurtosis > -0.89
+     AND 3.39 < I__dyn_LVM_vol_std ≤ 8.63
+     AND I__dyn_RVC_vol_median > 89.7
+     AND I__dyn_RVC_vol_skewness ≤ 0.121
+     AND I__dyn_RVC_vol_std > 18.2
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 1
+     AND K__ED_MWT_mean_std ≤ 1.35
+     AND K__ED_MWT_std_std ≤ 0.506
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND K__ES_MWT_std_std ≤ 1.16
+     AND W__EF_LV > 0.359
+     AND 0.416 < W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ED > 0.747
+     AND W__MYO_LV_ES ≤ 4.44
+     AND W__RV_LV_ED ≤ 1.71
+     AND W__RV_LV_ES > 1.15
+     AND 166 < W__height ≤ 175
+  THEN NOR
+
+clause #13  weight=15  conditions=12  train prec=0.62 rec=0.25 | test prec=0.50 rec=0.10
+  IF I__ED_LVM_max_thickness ≤ 13.5
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_mean_circumference > 193
+     AND I__ES_LVM_septum_mean_thickness ≤ 17.3
+     AND I__ES_RVC_max_circumference > 211
+     AND I__dyn_LVC_vol_skewness ≤ -0.0585
+     AND I__dyn_LVC_vol_std > 15
+     AND I__dyn_LVM_vol_skewness > 0.172
+     AND 23.9 < I__dyn_RVC_vol_std ≤ 28.9
+     AND K__ED_MWT_std_std ≤ 0.386
+     AND W__MYO_LV_ES > 1.01
+     AND W__RV_LV_ES ≤ 2.56
+  THEN NOR
+
+clause #22  weight=15  conditions=21  train prec=0.91 rec=0.50 | test prec=1.00 rec=0.20
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND I__ED_LVM_max_thickness ≤ 15.8
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_max_thickness ≤ 26
+     AND I__ES_LVM_mean_thickness > 10
+     AND I__ES_LVM_septum_mean_thickness > 8.81
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference ≤ 288
+     AND I__dyn_LVC_vol_skewness ≤ 0.468
+     AND I__dyn_LVC_vol_std > 17.5
+     AND I__dyn_LVM_vol_skewness > -0.175
+     AND I__dyn_RVC_vol_median > 89.7
+     AND I__dyn_RVC_vol_skewness ≤ 0.121
+     AND K__ED_MWT_mean_std ≤ 1.49
+     AND W__EF_LV > 0.484
+     AND 0.529 < W__MYO_LV_ED ≤ 1.26
+     AND W__RV_LV_ED > 0.879
+     AND W__RV_LV_ES > 0.724
+  THEN NOR
+
+clause #23  weight=15  conditions=11  train prec=0.62 rec=0.25 | test prec=0.00 rec=0.00
+  IF I__ED_LVM_std_thickness > 1.46
+     AND I__ED_LVM_volume_per_bsa ≤ 70.9
+     AND I__ES_LVC_max_circumference ≤ 167
+     AND I__ES_LVC_mean_circumference ≤ 102
+     AND I__ES_LVM_septum_std_thickness ≤ 2.42
+     AND I__ES_RVC_mean_circumference > 138
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND I__dyn_RVC_vol_median > 56.8
+     AND K__ED_MWT_mean_std ≤ 1.86
+     AND W__MYO_LV_ES > 1.49
+     AND W__RV_LV_ES > 0.536
+  THEN NOR
+
+clause #72  weight=15  conditions=10  train prec=0.83 rec=0.25 | test prec=nan rec=0.00
+  IF I__ED_LVC_mean_circularity > 0.849
+     AND I__ED_LVC_mean_circumference ≤ 194
+     AND I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVC_volume_per_bsa ≤ 37.8
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND I__ES_RVC_size_apical > 0
+     AND I__ES_RVC_volume_per_bsa ≤ 47.4
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 0
+     AND 0.773 < W__MYO_LV_ES ≤ 4.44
+  THEN NOR
+
+=== RV ===
+clause #99  weight=17  conditions=51  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 187 < I__ED_LVC_max_circumference ≤ 239
+     AND 0.856 < I__ED_LVC_mean_circularity ≤ 0.873
+     AND 146 < I__ED_LVC_mean_circumference ≤ 181
+     AND 65.7 < I__ED_LVC_volume_per_bsa ≤ 87.4
+     AND I__ED_LVM_mean_thickness ≤ 7.92
+     AND I__ED_LVM_min_thickness ≤ 3.67
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.17
+     AND 1.39 < I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND 1.46 < I__ED_LVM_std_thickness ≤ 1.89
+     AND I__ED_LVM_volume_per_bsa ≤ 59.8
+     AND I__ED_RVC_max_circumference > 303
+     AND I__ED_RVC_mean_circularity > 0.513
+     AND I__ED_RVC_mean_circumference > 204
+     AND I__ED_RVC_size_apical > 137
+     AND I__ED_RVC_volume_per_bsa > 86.7
+     AND 123 < I__ES_LVC_max_circumference ≤ 197
+     AND 0.84 < I__ES_LVC_mean_circularity ≤ 0.874
+     AND 96.4 < I__ES_LVC_mean_circumference ≤ 134
+     AND 25.4 < I__ES_LVC_volume_per_bsa ≤ 81.3
+     AND I__ES_LVM_max_thickness ≤ 18.9
+     AND 7.98 < I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_mean_thickness ≤ 12.6
+     AND 1.79 < I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_LVM_std_thickness ≤ 3.17
+     AND I__ES_RVC_max_circumference > 231
+     AND I__ES_RVC_mean_circularity > 0.528
+     AND 151 < I__ES_RVC_mean_circumference ≤ 209
+     AND I__ES_RVC_size_apical > 0
+     AND I__ES_RVC_volume_per_bsa > 47.4
+     AND -1.56 < I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND 57.4 < I__dyn_LVC_vol_median ≤ 119
+     AND I__dyn_LVC_vol_skewness ≤ -0.0585
+     AND I__dyn_LVC_vol_std > 20
+     AND I__dyn_LVM_dyn_EF > 0.000104
+     AND I__dyn_LVM_vol_skewness ≤ 0.667
+     AND -1.55 < I__dyn_RVC_vol_kurtosis ≤ -0.527
+     AND I__dyn_RVC_vol_median > 89.7
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND I__dyn_RVC_vol_std > 15.2
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 4
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 2
+     AND K__ED_MWT_mean_std ≤ 1.49
+     AND 0.234 < K__ED_MWT_std_std ≤ 0.44
+     AND 0.359 < W__EF_LV ≤ 0.628
+     AND 0.242 < W__EF_RV ≤ 0.464
+     AND W__MYO_LV_ED ≤ 0.747
+     AND W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED > 1.01
+     AND W__RV_LV_ES > 1.15
+     AND 61 < W__weight ≤ 87
+  THEN RV
+
+clause #71  weight=15  conditions=48  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 183
+     AND I__ED_LVC_mean_circularity ≤ 0.867
+     AND 146 < I__ED_LVC_mean_circumference ≤ 164
+     AND I__ED_LVC_volume_per_bsa ≤ 81.6
+     AND I__ED_LVM_max_thickness > 11.3
+     AND 5.93 < I__ED_LVM_mean_thickness ≤ 7.59
+     AND I__ED_LVM_septum_std_thickness > 1.39
+     AND 1.35 < I__ED_LVM_std_thickness ≤ 2.39
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_max_circumference > 269
+     AND I__ED_RVC_mean_circularity ≤ 0.591
+     AND I__ED_RVC_mean_circumference > 204
+     AND I__ED_RVC_volume_per_bsa > 80.4
+     AND 110 < I__ES_LVC_max_circumference ≤ 197
+     AND I__ES_LVC_mean_circularity ≤ 0.86
+     AND I__ES_LVC_mean_circumference ≤ 157
+     AND 15 < I__ES_LVM_max_thickness ≤ 26
+     AND 7.98 < I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_min_thickness ≤ 3.57
+     AND 9.85 < I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_LVM_std_thickness > 2.22
+     AND I__ES_RVC_max_circumference > 239
+     AND I__ES_RVC_mean_circularity > 0.433
+     AND I__ES_RVC_mean_circumference > 168
+     AND 38.8 < I__ES_RVC_volume_per_bsa ≤ 68.3
+     AND I__dyn_LVC_vol_kurtosis > -1.56
+     AND I__dyn_LVC_vol_median ≤ 119
+     AND I__dyn_LVC_vol_skewness ≤ 0.157
+     AND I__dyn_LVC_vol_std > 24.5
+     AND I__dyn_LVM_vol_kurtosis > -0.423
+     AND I__dyn_LVM_vol_skewness ≤ -0.313
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.06
+     AND I__dyn_RVC_vol_median > 89.7
+     AND I__dyn_RVC_vol_skewness ≤ 0.468
+     AND I__dyn_RVC_vol_std > 23.9
+     AND I__dyn_dt_vmin_LVC_RVC > -3
+     AND 1.09 < K__ED_MWT_mean_std ≤ 2.16
+     AND K__ED_MWT_std_std > 0.234
+     AND K__ES_MWT_mean_std > 1.83
+     AND K__ES_MWT_std_std > 0.393
+     AND W__EF_LV > 0.359
+     AND W__EF_RV ≤ 0.615
+     AND W__MYO_LV_ED ≤ 0.809
+     AND 1.19 < W__MYO_LV_ES ≤ 2.71
+     AND W__RV_LV_ED > 1.01
+     AND W__RV_LV_ES > 1.15
+     AND W__height > 166
+  THEN RV
+
+clause #147  weight=15  conditions=39  train prec=1.00 rec=0.15 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVC_mean_circumference ≤ 181
+     AND I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_max_thickness ≤ 19.9
+     AND I__ED_LVM_mean_thickness ≤ 7.31
+     AND I__ED_LVM_min_thickness ≤ 3.06
+     AND I__ED_LVM_septum_mean_thickness ≤ 6.98
+     AND I__ED_LVM_septum_std_thickness ≤ 1.6
+     AND I__ED_LVM_std_thickness ≤ 3.19
+     AND I__ED_LVM_volume_per_bsa ≤ 46.3
+     AND I__ED_RVC_mean_circularity > 0.465
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ES_LVC_max_circumference ≤ 167
+     AND I__ES_LVC_mean_circularity ≤ 0.87
+     AND I__ES_LVC_volume_per_bsa ≤ 37.8
+     AND I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_LVM_mean_thickness ≤ 12.8
+     AND I__ES_LVM_septum_std_thickness ≤ 3.92
+     AND I__ES_LVM_std_thickness ≤ 2.47
+     AND I__ES_RVC_mean_circularity > 0.433
+     AND I__ES_RVC_mean_circumference > 151
+     AND I__ES_RVC_size_apical > 0
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_LVC_vol_median ≤ 179
+     AND I__dyn_LVC_vol_skewness > -0.511
+     AND I__dyn_LVC_vol_std ≤ 26.6
+     AND I__dyn_LVM_vol_std ≤ 5.81
+     AND -1.55 < I__dyn_RVC_vol_kurtosis ≤ -1.06
+     AND I__dyn_RVC_vol_median ≤ 163
+     AND I__dyn_RVC_vol_skewness > -0.556
+     AND K__ED_MWT_mean_std ≤ 1.49
+     AND K__ES_MWT_mean_std ≤ 1.67
+     AND K__ES_MWT_std_std ≤ 0.484
+     AND W__EF_LV > 0.167
+     AND W__EF_RV ≤ 0.563
+     AND W__MYO_LV_ES ≤ 2.71
+     AND W__RV_LV_ED > 0.879
+     AND W__RV_LV_ES > 1.72
+     AND W__height ≤ 179
+  THEN RV
+
+clause #130  weight=14  conditions=35  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND I__ED_LVM_max_thickness ≤ 12.6
+     AND I__ED_LVM_mean_thickness ≤ 7.59
+     AND I__ED_LVM_min_thickness ≤ 3.06
+     AND I__ED_LVM_septum_mean_thickness ≤ 7.47
+     AND I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 1.46
+     AND I__ED_RVC_mean_circumference > 204
+     AND I__ED_RVC_volume_per_bsa > 51.7
+     AND I__ES_LVC_max_circumference ≤ 143
+     AND I__ES_LVC_mean_circumference ≤ 157
+     AND I__ES_LVC_volume_per_bsa ≤ 37.8
+     AND I__ES_LVM_mean_thickness ≤ 10.8
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_RVC_max_circumference > 231
+     AND I__ES_RVC_mean_circularity > 0.528
+     AND I__ES_RVC_volume_per_bsa > 38.8
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.2
+     AND I__dyn_LVC_vol_skewness ≤ 0.0615
+     AND I__dyn_LVM_vol_skewness ≤ 0.087
+     AND I__dyn_LVM_vol_std ≤ 5.81
+     AND I__dyn_RVC_vol_kurtosis ≤ -1.11
+     AND I__dyn_RVC_vol_median > 56.8
+     AND I__dyn_RVC_vol_skewness ≤ 0.6
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 4
+     AND I__dyn_dt_vmin_LVC_RVC > -3
+     AND K__ED_MWT_mean_std ≤ 1.35
+     AND K__ED_MWT_std_std ≤ 0.796
+     AND K__ES_MWT_mean_std ≤ 2.52
+     AND K__ES_MWT_std_std > 0.393
+     AND W__EF_LV ≤ 0.594
+     AND W__MYO_LV_ES > 1.01
+     AND W__RV_LV_ES > 0.724
+     AND W__weight ≤ 73
+  THEN RV
+
+clause #21  weight=13  conditions=49  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF 157 < I__ED_LVC_max_circumference ≤ 239
+     AND I__ED_LVC_mean_circularity > 0.856
+     AND 146 < I__ED_LVC_mean_circumference ≤ 181
+     AND 65.7 < I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_mean_thickness ≤ 7.59
+     AND I__ED_LVM_min_thickness ≤ 2.5
+     AND I__ED_LVM_septum_mean_thickness ≤ 7.47
+     AND I__ED_LVM_septum_std_thickness ≤ 1.74
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_max_circumference > 303
+     AND I__ED_RVC_mean_circularity > 0.465
+     AND 204 < I__ED_RVC_mean_circumference ≤ 234
+     AND 137 < I__ED_RVC_size_apical ≤ 851
+     AND I__ED_RVC_volume_per_bsa > 86.7
+     AND I__ES_LVC_max_circumference ≤ 216
+     AND 102 < I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVC_volume_per_bsa ≤ 56.3
+     AND I__ES_LVM_max_thickness ≤ 17.8
+     AND I__ES_LVM_mean_thickness ≤ 9.19
+     AND 1.56 < I__ES_LVM_min_thickness ≤ 3.12
+     AND I__ES_LVM_septum_mean_thickness ≤ 10.6
+     AND 1.64 < I__ES_LVM_septum_std_thickness ≤ 2.2
+     AND I__ES_LVM_std_thickness ≤ 3.88
+     AND I__ES_RVC_max_circumference > 222
+     AND I__ES_RVC_mean_circularity > 0.507
+     AND I__ES_RVC_mean_circumference > 126
+     AND I__ES_RVC_volume_per_bsa > 18.6
+     AND I__dyn_LVC_vol_kurtosis ≤ -1.11
+     AND 57.4 < I__dyn_LVC_vol_median ≤ 138
+     AND -0.511 < I__dyn_LVC_vol_skewness ≤ 0.157
+     AND I__dyn_LVC_vol_std > 26.6
+     AND I__dyn_LVM_dyn_EF > 0.000104
+     AND I__dyn_LVM_vol_skewness ≤ 0.558
+     AND I__dyn_LVM_vol_std ≤ 7.15
+     AND -1.55 < I__dyn_RVC_vol_kurtosis ≤ -1.35
+     AND I__dyn_RVC_vol_median > 111
+     AND I__dyn_RVC_vol_std > 15.2
+     AND I__dyn_dt_vmax_LVC_RVC ≤ 1
+     AND -2 < I__dyn_dt_vmin_LVC_RVC ≤ 2
+     AND K__ED_MWT_mean_std ≤ 1.64
+     AND K__ED_MWT_std_std ≤ 0.288
+     AND W__EF_LV ≤ 0.628
+     AND W__EF_RV ≤ 0.464
+     AND W__MYO_LV_ED ≤ 0.809
+     AND W__MYO_LV_ES ≤ 1.49
+     AND W__RV_LV_ED > 1.01
+     AND W__RV_LV_ES > 0.908
+     AND W__height > 164
+     AND W__weight ≤ 77
+  THEN RV
+
+clause #47  weight=13  conditions=12  train prec=1.00 rec=0.25 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_volume_per_bsa ≤ 151
+     AND I__ED_LVM_septum_mean_thickness ≤ 11.4
+     AND I__ED_LVM_volume_per_bsa ≤ 81.9
+     AND I__ED_RVC_max_circumference > 303
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND 0.433 < I__ES_RVC_mean_circularity ≤ 0.637
+     AND I__dyn_LVC_vol_std > 13.1
+     AND I__dyn_RVC_vol_median > 111
+     AND I__dyn_dt_vmin_LVC_RVC > -2
+     AND K__ED_MWT_std_std ≤ 0.322
+     AND W__EF_LV > 0.257
+     AND W__EF_RV ≤ 0.464
+  THEN RV
+
+clause #53  weight=13  conditions=19  train prec=1.00 rec=0.30 | test prec=0.33 rec=0.10
+  IF I__ED_LVC_max_circumference ≤ 223
+     AND I__ED_LVC_mean_circularity > 0.863
+     AND I__ED_LVC_mean_circumference ≤ 194
+     AND I__ED_LVM_min_thickness > 1.56
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_volume_per_bsa ≤ 70.9
+     AND I__ED_RVC_mean_circumference ≤ 234
+     AND I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVM_min_thickness ≤ 4.71
+     AND I__ES_LVM_septum_mean_thickness ≤ 11.6
+     AND I__ES_RVC_volume_per_bsa > 38.8
+     AND I__dyn_RVC_vol_kurtosis ≤ -0.829
+     AND I__dyn_RVC_vol_std ≤ 33
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 2
+     AND W__EF_LV > 0.167
+     AND W__MYO_LV_ES > 1.01
+     AND W__RV_LV_ED > 0.797
+     AND W__RV_LV_ES > 0.536
+     AND W__weight ≤ 73
+  THEN RV
+
+clause #73  weight=13  conditions=29  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF I__ED_LVM_mean_thickness ≤ 8.7
+     AND I__ED_LVM_min_thickness ≤ 3.06
+     AND I__ED_LVM_septum_mean_thickness ≤ 8.58
+     AND I__ED_LVM_septum_std_thickness ≤ 3.41
+     AND I__ED_RVC_max_circumference > 282
+     AND I__ED_RVC_mean_circularity > 0.494
+     AND I__ED_RVC_mean_circumference > 215
+     AND I__ED_RVC_volume_per_bsa > 66.2
+     AND I__ES_LVC_max_circumference > 123
+     AND I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVC_volume_per_bsa > 18.1
+     AND I__ES_LVM_max_thickness ≤ 21.7
+     AND I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND I__ES_RVC_max_circumference > 231
+     AND I__ES_RVC_mean_circularity > 0.528
+     AND I__ES_RVC_mean_circumference > 175
+     AND I__dyn_LVC_vol_kurtosis > -1.56
+     AND I__dyn_LVC_vol_median ≤ 179
+     AND I__dyn_LVC_vol_std ≤ 26.6
+     AND I__dyn_LVM_vol_skewness ≤ 0.667
+     AND I__dyn_RVC_vol_median > 56.8
+     AND I__dyn_RVC_vol_skewness ≤ 0.6
+     AND K__ED_MWT_mean_std ≤ 1.35
+     AND K__ED_MWT_std_std ≤ 0.44
+     AND 0.311 < K__ES_MWT_std_std ≤ 1.16
+     AND 0.257 < W__EF_LV ≤ 0.594
+     AND W__MYO_LV_ES ≤ 4.44
+     AND W__RV_LV_ED > 1.32
+     AND W__RV_LV_ES > 1.72
+  THEN RV
+
+clause #95  weight=13  conditions=15  train prec=1.00 rec=0.30 | test prec=1.00 rec=0.10
+  IF I__ED_LVC_max_circumference ≤ 194
+     AND I__ED_LVM_mean_thickness ≤ 7.92
+     AND I__ES_LVC_mean_circumference ≤ 89.9
+     AND I__ES_LVC_volume_per_bsa ≤ 30.2
+     AND I__ES_LVM_max_thickness ≤ 21.7
+     AND I__ES_LVM_min_thickness ≤ 5.94
+     AND I__ES_RVC_mean_circularity > 0.433
+     AND I__ES_RVC_volume_per_bsa > 29.9
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_RVC_vol_std ≤ 23.9
+     AND I__dyn_dt_vmin_LVC_RVC ≤ 2
+     AND K__ES_MWT_mean_std ≤ 2.17
+     AND W__EF_RV ≤ 0.416
+     AND W__RV_LV_ES > 0.536
+     AND W__height ≤ 179
+  THEN RV
+
+clause #102  weight=13  conditions=53  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF I__ED_LVC_max_circumference > 183
+     AND 0.849 < I__ED_LVC_mean_circularity ≤ 0.867
+     AND I__ED_LVC_mean_circumference > 153
+     AND 73.1 < I__ED_LVC_volume_per_bsa ≤ 105
+     AND I__ED_LVM_max_thickness ≤ 12.6
+     AND I__ED_LVM_mean_thickness ≤ 7.59
+     AND I__ED_LVM_min_thickness ≤ 3.06
+     AND I__ED_LVM_septum_mean_thickness ≤ 7.89
+     AND 1.53 < I__ED_LVM_septum_std_thickness ≤ 2.18
+     AND I__ED_LVM_std_thickness ≤ 2.12
+     AND I__ED_LVM_volume_per_bsa ≤ 70.9
+     AND I__ED_RVC_max_circumference > 303
+     AND 0.494 < I__ED_RVC_mean_circularity ≤ 0.599
+     AND I__ED_RVC_mean_circumference > 204
+     AND I__ED_RVC_size_apical > 137
+     AND I__ED_RVC_volume_per_bsa > 66.2
+     AND 130 < I__ES_LVC_max_circumference ≤ 167
+     AND I__ES_LVC_mean_circularity ≤ 0.867
+     AND 102 < I__ES_LVC_mean_circumference ≤ 134
+     AND I__ES_LVC_volume_per_bsa > 37.8
+     AND 13.3 < I__ES_LVM_max_thickness ≤ 17.8
+     AND 8.8 < I__ES_LVM_mean_thickness ≤ 12.8
+     AND 1.56 < I__ES_LVM_min_thickness ≤ 3.12
+     AND I__ES_LVM_septum_mean_thickness ≤ 14.1
+     AND 1.79 < I__ES_LVM_septum_std_thickness ≤ 2.89
+     AND 2.22 < I__ES_LVM_std_thickness ≤ 3.17
+     AND 239 < I__ES_RVC_max_circumference ≤ 288
+     AND I__ES_RVC_mean_circularity > 0.549
+     AND I__ES_RVC_mean_circumference > 175
+     AND I__ES_RVC_size_apical > 0
+     AND I__ES_RVC_volume_per_bsa > 47.4
+     AND I__dyn_LVC_vol_kurtosis > -1.34
+     AND 107 < I__dyn_LVC_vol_median ≤ 179
+     AND I__dyn_LVC_vol_skewness ≤ -0.224
+     AND 20 < I__dyn_LVC_vol_std ≤ 33.5
+     AND I__dyn_LVM_dyn_EF > 0.000104
+     AND I__dyn_LVM_vol_kurtosis > -0.89
+     AND I__dyn_LVM_vol_std > 4.72
+     AND I__dyn_RVC_vol_kurtosis > -1.55
+     AND I__dyn_RVC_vol_median > 75.7
+     AND I__dyn_RVC_vol_skewness ≤ 0.239
+     AND 23.9 < I__dyn_RVC_vol_std ≤ 33
+     AND -27 < I__dyn_dt_vmax_LVC_RVC ≤ 0
+     AND K__ED_MWT_mean_std ≤ 1.35
+     AND K__ED_MWT_std_std ≤ 0.288
+     AND 2.01 < K__ES_MWT_mean_std ≤ 2.88
+     AND 0.359 < W__EF_LV ≤ 0.594
+     AND 0.242 < W__EF_RV ≤ 0.514
+     AND W__MYO_LV_ED ≤ 0.709
+     AND 0.773 < W__MYO_LV_ES ≤ 2.24
+     AND W__RV_LV_ED > 1.01
+     AND W__RV_LV_ES > 1.15
+     AND W__height > 160
+  THEN RV
+

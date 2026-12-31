@@ -1,0 +1,1546 @@
+Patient 101 - true DCM, predicted MINF (representative run 1); wrong in 50% of the 10 seeds
+Class sums: DCM=-6 (p=0.21), HCM=-120 (p=0.00), MINF=+31 (p=0.78), NOR=-120 (p=0.00), RV=-120 (p=0.00)
+Feature values: LV_EDV=222.6, LV_ESV=156, LV_EF=0.2992, RV_EDV=129.8, RV_ESV=70.06, RV_EF=0.4602, MYO_mass_ED=134, MYO_vol_ES=128.8, LV_EDV_idx=115.6, LV_ESV_idx=81.01, RV_EDV_idx=67.4, RV_ESV_idx=36.38, MYO_mass_idx=69.56, RV_LV_EDV_ratio=0.5831, RV_LV_ESV_ratio=0.4491, MYO_LV_ED_ratio=0.5732, MYO_LV_ES_ratio=0.8256, Thick_max_ED=9.844, Thick_mean_ED=7.012, Thick_std_ED=0.8527, Thick_max_ES=13.53, Thick_mean_ES=8.594, Thick_std_ES=0.3592, Height=169, Weight=79, BSA=1.926
+
+===== DCM - positive clauses firing: 6, total weight +32 =====
+
+clause #69  polarity=+ (votes FOR DCM)  weight=9  literals=6  conditions=6
+  train: coverage=0.07 prec=0.71 rec=0.25 | test: coverage=0.10 prec=0.80 rec=0.40
+  IF Height ≤ 184
+     AND LV_EDV ≤ 291
+     AND LV_EF ≤ 0.644
+     AND RV_ESV_idx > 34.4
+     AND RV_LV_ESV_ratio ≤ 1.32
+     AND Thick_max_ES ≤ 16.3
+  THEN +9 vote(s) for DCM
+
+clause #59  polarity=+ (votes FOR DCM)  weight=7  literals=11  conditions=7
+  train: coverage=0.11 prec=0.91 rec=0.50 | test: coverage=0.14 prec=1.00 rec=0.70
+  IF LV_EDV_idx > 67.9
+     AND LV_EF ≤ 0.391
+     AND MYO_LV_ED_ratio ≤ 0.614
+     AND MYO_LV_ES_ratio ≤ 1.29
+     AND RV_EF ≤ 0.467
+     AND RV_LV_EDV_ratio ≤ 1.2
+     AND RV_LV_ESV_ratio ≤ 1.32
+  THEN +7 vote(s) for DCM
+
+clause #194  polarity=+ (votes FOR DCM)  weight=7  literals=7  conditions=7
+  train: coverage=0.11 prec=0.73 rec=0.40 | test: coverage=0.16 prec=0.88 rec=0.70
+  IF LV_EDV > 121
+     AND MYO_LV_ES_ratio ≤ 1.05
+     AND MYO_mass_idx > 38
+     AND RV_EDV_idx > 49.7
+     AND Thick_max_ES ≤ 19.6
+     AND Thick_mean_ED ≤ 7.86
+     AND Weight > 59
+  THEN +7 vote(s) for DCM
+
+clause #138  polarity=+ (votes FOR DCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.34 prec=0.35 rec=0.60 | test: coverage=0.40 prec=0.45 rec=0.90
+  IF MYO_LV_ED_ratio ≤ 0.774
+     AND RV_ESV > 66.3
+     AND Weight > 64
+  THEN +4 vote(s) for DCM
+
+clause #144  polarity=+ (votes FOR DCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.18 prec=0.39 rec=0.35 | test: coverage=0.20 prec=0.60 rec=0.60
+  IF BSA > 1.62
+     AND Thick_max_ES ≤ 16.3
+     AND Weight > 59
+  THEN +3 vote(s) for DCM
+
+clause #51  polarity=+ (votes FOR DCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.05 prec=0.80 rec=0.20 | test: coverage=0.06 prec=1.00 rec=0.30
+  IF BSA > 1.81
+     AND Thick_max_ES ≤ 13.7
+  THEN +2 vote(s) for DCM
+
+===== DCM - negative clauses firing: 7, total weight -38 =====
+
+clause #355  polarity=- (votes AGAINST DCM)  weight=8  literals=6  conditions=6
+  train: coverage=0.42 prec=0.98 rec=0.51 | test: coverage=0.46 prec=0.83 rec=0.47
+  IF LV_EF > 0.297
+     AND RV_EDV ≤ 241
+     AND RV_EDV_idx > 49.7
+     AND RV_EF ≤ 0.634
+     AND Thick_mean_ES > 8.23
+     AND Weight > 54
+  THEN -8 vote(s) for DCM
+
+clause #340  polarity=- (votes AGAINST DCM)  weight=7  literals=3  conditions=3
+  train: coverage=0.43 prec=0.67 rec=0.36 | test: coverage=0.32 prec=0.69 rec=0.28
+  IF BSA ≤ 1.96
+     AND LV_EF ≤ 0.586
+     AND LV_ESV_idx > 19.8
+  THEN -7 vote(s) for DCM
+
+clause #241  polarity=- (votes AGAINST DCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.39 prec=0.90 rec=0.44 | test: coverage=0.32 prec=0.88 rec=0.35
+  IF MYO_mass_ED ≤ 173
+     AND RV_ESV ≤ 75.5
+     AND Thick_std_ED > 0.565
+  THEN -5 vote(s) for DCM
+
+clause #260  polarity=- (votes AGAINST DCM)  weight=5  literals=7  conditions=7
+  train: coverage=0.08 prec=0.88 rec=0.09 | test: coverage=0.08 prec=0.75 rec=0.07
+  IF Height ≤ 172
+     AND MYO_mass_ED ≤ 201
+     AND RV_EF > 0.29
+     AND RV_ESV ≤ 99.6
+     AND Thick_max_ED ≤ 13.3
+     AND Thick_max_ES ≤ 17.2
+     AND Thick_mean_ED ≤ 7.29
+  THEN -5 vote(s) for DCM
+
+clause #244  polarity=- (votes AGAINST DCM)  weight=5  literals=2  conditions=2
+  train: coverage=0.72 prec=0.96 rec=0.86 | test: coverage=0.74 prec=0.92 rec=0.85
+  IF LV_ESV ≤ 185
+     AND RV_EDV_idx > 49.7
+  THEN -5 vote(s) for DCM
+
+clause #322  polarity=- (votes AGAINST DCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.72 prec=0.99 rec=0.89 | test: coverage=0.78 prec=0.90 rec=0.88
+  IF LV_EF > 0.297
+  THEN -5 vote(s) for DCM
+
+clause #291  polarity=- (votes AGAINST DCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.35 prec=0.94 rec=0.41 | test: coverage=0.28 prec=0.93 rec=0.33
+  IF MYO_mass_idx ≤ 73.7
+     AND RV_EDV_idx ≤ 96.5
+     AND Thick_std_ED > 0.565
+     AND Weight > 59
+  THEN -3 vote(s) for DCM
+
+===== HCM - positive clauses firing: 6, total weight +10 =====
+
+clause #164  polarity=+ (votes FOR HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.54 prec=0.15 rec=0.40 | test: coverage=0.52 prec=0.12 rec=0.30
+  IF LV_EDV > 146
+  THEN +3 vote(s) for HCM
+
+clause #122  polarity=+ (votes FOR HCM)  weight=3  literals=3  conditions=3
+  train: coverage=0.17 prec=0.18 rec=0.15 | test: coverage=0.28 prec=0.07 rec=0.10
+  IF LV_EDV_idx > 74.6
+     AND RV_LV_ESV_ratio ≤ 0.916
+     AND Weight > 76
+  THEN +3 vote(s) for HCM
+
+clause #46  polarity=+ (votes FOR HCM)  weight=1  literals=2  conditions=2
+  train: coverage=0.20 prec=0.00 rec=0.00 | test: coverage=0.22 prec=0.00 rec=0.00
+  IF Height ≤ 172
+     AND Thick_std_ED ≤ 0.889
+  THEN +1 vote(s) for HCM
+
+clause #40  polarity=+ (votes FOR HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.19 prec=0.00 rec=0.00 | test: coverage=0.16 prec=0.00 rec=0.00
+  IF Thick_mean_ES ≤ 8.84
+  THEN +1 vote(s) for HCM
+
+clause #172  polarity=+ (votes FOR HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.28 prec=0.00 rec=0.00 | test: coverage=0.40 prec=0.00 rec=0.00
+  IF MYO_LV_ED_ratio ≤ 0.614
+  THEN +1 vote(s) for HCM
+
+clause #195  polarity=+ (votes FOR HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.19 prec=0.00 rec=0.00 | test: coverage=0.16 prec=0.00 rec=0.00
+  IF Thick_mean_ES ≤ 8.84
+  THEN +1 vote(s) for HCM
+
+===== HCM - negative clauses firing: 67, total weight -268 =====
+
+clause #310  polarity=- (votes AGAINST HCM)  weight=9  literals=13  conditions=11
+  train: coverage=0.09 prec=1.00 rec=0.11 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF LV_EDV ≤ 291
+     AND LV_ESV_idx > 23.1
+     AND MYO_mass_ED > 82.2
+     AND MYO_mass_idx > 55.7
+     AND RV_ESV_idx > 27
+     AND RV_LV_EDV_ratio > 0.48
+     AND Thick_max_ES ≤ 18.7
+     AND Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES ≤ 11.6
+     AND Thick_std_ES ≤ 4.02
+     AND Weight ≤ 91
+  THEN -9 vote(s) for HCM
+
+clause #398  polarity=- (votes AGAINST HCM)  weight=8  literals=6  conditions=6
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF RV_EDV_idx ≤ 130
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ED > 6.35
+     AND Thick_std_ED ≤ 1.43
+     AND Thick_std_ES ≤ 2.79
+     AND Weight ≤ 80
+  THEN -8 vote(s) for HCM
+
+clause #342  polarity=- (votes AGAINST HCM)  weight=7  literals=12  conditions=10
+  train: coverage=0.08 prec=1.00 rec=0.10 | test: coverage=0.08 prec=1.00 rec=0.10
+  IF BSA > 1.88
+     AND Height > 161
+     AND LV_EDV > 121
+     AND LV_ESV > 35.1
+     AND MYO_LV_ED_ratio ≤ 0.835
+     AND MYO_mass_idx > 51.1
+     AND 66.8 < RV_EDV_idx ≤ 110
+     AND RV_ESV ≤ 99.6
+     AND Thick_std_ED > 0.565
+     AND Weight > 74
+  THEN -7 vote(s) for HCM
+
+clause #355  polarity=- (votes AGAINST HCM)  weight=7  literals=8  conditions=7
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF LV_ESV > 44.3
+     AND LV_ESV_idx > 23.1
+     AND MYO_vol_ES > 73.2
+     AND RV_ESV > 32.9
+     AND RV_LV_ESV_ratio ≤ 0.767
+     AND Thick_mean_ED ≤ 10.7
+     AND Thick_std_ED ≤ 1.26
+  THEN -7 vote(s) for HCM
+
+clause #245  polarity=- (votes AGAINST HCM)  weight=7  literals=6  conditions=6
+  train: coverage=0.11 prec=1.00 rec=0.14 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF BSA > 1.72
+     AND LV_ESV_idx ≤ 128
+     AND MYO_LV_ED_ratio > 0.523
+     AND MYO_LV_ES_ratio ≤ 1.86
+     AND MYO_mass_idx > 67.3
+     AND Thick_mean_ES ≤ 11
+  THEN -7 vote(s) for HCM
+
+clause #207  polarity=- (votes AGAINST HCM)  weight=6  literals=4  conditions=3
+  train: coverage=0.32 prec=1.00 rec=0.40 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF LV_EDV_idx > 62.2
+     AND LV_ESV > 92.2
+     AND Thick_mean_ES ≤ 11
+  THEN -6 vote(s) for HCM
+
+clause #373  polarity=- (votes AGAINST HCM)  weight=6  literals=6  conditions=5
+  train: coverage=0.30 prec=0.93 rec=0.35 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF BSA > 1.56
+     AND LV_EDV > 98.4
+     AND LV_EDV_idx > 85.1
+     AND MYO_vol_ES > 122
+     AND Thick_std_ES ≤ 4.02
+  THEN -6 vote(s) for HCM
+
+clause #357  polarity=- (votes AGAINST HCM)  weight=6  literals=5  conditions=5
+  train: coverage=0.30 prec=1.00 rec=0.38 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF LV_EDV_idx > 62.2
+     AND LV_EF ≤ 0.391
+     AND MYO_vol_ES > 89.7
+     AND RV_LV_ESV_ratio ≤ 1.84
+     AND Thick_mean_ES ≤ 10.4
+  THEN -6 vote(s) for HCM
+
+clause #271  polarity=- (votes AGAINST HCM)  weight=6  literals=7  conditions=6
+  train: coverage=0.13 prec=1.00 rec=0.16 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF BSA ≤ 2.21
+     AND Height > 165
+     AND MYO_LV_ES_ratio ≤ 2.93
+     AND RV_EF > 0.204
+     AND RV_LV_EDV_ratio ≤ 0.835
+     AND Weight > 59
+  THEN -6 vote(s) for HCM
+
+clause #259  polarity=- (votes AGAINST HCM)  weight=6  literals=2  conditions=2
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF Thick_max_ED ≤ 14.7
+     AND Thick_std_ES ≤ 0.959
+  THEN -6 vote(s) for HCM
+
+clause #211  polarity=- (votes AGAINST HCM)  weight=6  literals=1  conditions=1
+  train: coverage=0.54 prec=0.98 rec=0.66 | test: coverage=0.54 prec=1.00 rec=0.68
+  IF Thick_std_ES ≤ 1.82
+  THEN -6 vote(s) for HCM
+
+clause #316  polarity=- (votes AGAINST HCM)  weight=6  literals=5  conditions=4
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.56 prec=1.00 rec=0.70
+  IF LV_EDV_idx > 62.2
+     AND MYO_LV_ED_ratio ≤ 0.774
+     AND MYO_LV_ES_ratio ≤ 2.2
+     AND RV_EDV > 112
+  THEN -6 vote(s) for HCM
+
+clause #351  polarity=- (votes AGAINST HCM)  weight=6  literals=2  conditions=2
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF LV_ESV_idx > 37.6
+     AND Thick_mean_ED ≤ 10.7
+  THEN -6 vote(s) for HCM
+
+clause #377  polarity=- (votes AGAINST HCM)  weight=6  literals=2  conditions=2
+  train: coverage=0.46 prec=0.96 rec=0.55 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF LV_ESV_idx > 37.6
+     AND Thick_max_ES ≤ 28.8
+  THEN -6 vote(s) for HCM
+
+clause #203  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=4
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF LV_EDV > 195
+     AND LV_ESV > 92.2
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND Thick_mean_ES > 8.23
+  THEN -5 vote(s) for HCM
+
+clause #321  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF Thick_mean_ES ≤ 10.4
+  THEN -5 vote(s) for HCM
+
+clause #260  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=4
+  train: coverage=0.31 prec=1.00 rec=0.39 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF MYO_mass_idx ≤ 78.8
+     AND MYO_vol_ES > 89.7
+     AND Thick_max_ED ≤ 21
+     AND Thick_mean_ED ≤ 7.86
+  THEN -5 vote(s) for HCM
+
+clause #241  polarity=- (votes AGAINST HCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.12 prec=1.00 rec=0.15
+  IF RV_LV_ESV_ratio ≤ 0.916
+     AND Thick_mean_ES ≤ 11
+     AND Thick_std_ED ≤ 1.02
+  THEN -5 vote(s) for HCM
+
+clause #212  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF Thick_max_ED ≤ 12.2
+  THEN -5 vote(s) for HCM
+
+clause #279  polarity=- (votes AGAINST HCM)  weight=5  literals=6  conditions=6
+  train: coverage=0.30 prec=0.93 rec=0.35 | test: coverage=0.36 prec=0.94 rec=0.42
+  IF Height > 159
+     AND LV_ESV_idx ≤ 91.5
+     AND MYO_mass_idx > 44.9
+     AND RV_EDV_idx ≤ 130
+     AND Thick_std_ED ≤ 1.71
+     AND Thick_std_ES ≤ 2.79
+  THEN -5 vote(s) for HCM
+
+clause #250  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.64 prec=0.98 rec=0.79 | test: coverage=0.62 prec=1.00 rec=0.78
+  IF Thick_mean_ED ≤ 8.17
+  THEN -5 vote(s) for HCM
+
+clause #224  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=4
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF RV_LV_EDV_ratio ≤ 1.37
+     AND Thick_max_ES ≤ 28.8
+     AND Thick_mean_ED > 6.35
+     AND Thick_std_ES ≤ 1.13
+  THEN -5 vote(s) for HCM
+
+clause #340  polarity=- (votes AGAINST HCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.35 prec=1.00 rec=0.44 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF Thick_max_ED ≤ 13.3
+     AND Thick_mean_ED ≤ 8.17
+     AND Thick_std_ED ≤ 1.02
+  THEN -5 vote(s) for HCM
+
+clause #330  polarity=- (votes AGAINST HCM)  weight=5  literals=3  conditions=3
+  train: coverage=0.42 prec=1.00 rec=0.53 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES > 8.23
+     AND Thick_std_ED ≤ 1.14
+  THEN -5 vote(s) for HCM
+
+clause #337  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=4
+  train: coverage=0.40 prec=1.00 rec=0.50 | test: coverage=0.48 prec=1.00 rec=0.60
+  IF BSA > 1.72
+     AND MYO_LV_ES_ratio ≤ 2.2
+     AND RV_EF > 0.204
+     AND Thick_max_ED ≤ 21
+  THEN -5 vote(s) for HCM
+
+clause #365  polarity=- (votes AGAINST HCM)  weight=5  literals=6  conditions=6
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF Height ≤ 172
+     AND LV_ESV_idx > 23.1
+     AND MYO_LV_ED_ratio ≤ 0.999
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ES ≤ 12.5
+     AND Thick_std_ES ≤ 2.79
+  THEN -5 vote(s) for HCM
+
+clause #345  polarity=- (votes AGAINST HCM)  weight=5  literals=1  conditions=1
+  train: coverage=0.55 prec=1.00 rec=0.69 | test: coverage=0.62 prec=1.00 rec=0.78
+  IF MYO_LV_ED_ratio ≤ 0.744
+  THEN -5 vote(s) for HCM
+
+clause #305  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=3
+  train: coverage=0.43 prec=0.79 rec=0.42 | test: coverage=0.44 prec=0.86 rec=0.47
+  IF MYO_mass_ED > 112
+     AND RV_EDV_idx > 63.2
+     AND RV_EF ≤ 0.671
+  THEN -5 vote(s) for HCM
+
+clause #264  polarity=- (votes AGAINST HCM)  weight=5  literals=4  conditions=3
+  train: coverage=0.39 prec=1.00 rec=0.49 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF Height > 161
+     AND LV_ESV_idx > 17.8
+     AND Thick_max_ES ≤ 18.7
+  THEN -5 vote(s) for HCM
+
+clause #208  polarity=- (votes AGAINST HCM)  weight=4  literals=4  conditions=3
+  train: coverage=0.15 prec=1.00 rec=0.19 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF MYO_vol_ES > 89.7
+     AND Thick_std_ED ≤ 1.71
+     AND Thick_std_ES ≤ 0.959
+  THEN -4 vote(s) for HCM
+
+clause #336  polarity=- (votes AGAINST HCM)  weight=4  literals=7  conditions=6
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF BSA > 1.62
+     AND Height ≤ 175
+     AND RV_EDV_idx > 66.8
+     AND RV_ESV > 66.3
+     AND Thick_mean_ES ≤ 18.4
+     AND Thick_std_ED ≤ 1.43
+  THEN -4 vote(s) for HCM
+
+clause #289  polarity=- (votes AGAINST HCM)  weight=4  literals=4  conditions=4
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF LV_ESV_idx > 37.6
+     AND MYO_LV_ES_ratio ≤ 2.63
+     AND MYO_mass_ED > 82.2
+     AND MYO_mass_idx > 44.9
+  THEN -4 vote(s) for HCM
+
+clause #282  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.38 prec=0.95 rec=0.45 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF RV_ESV_idx ≤ 94.4
+     AND Thick_std_ED ≤ 1.14
+     AND Weight > 59
+  THEN -4 vote(s) for HCM
+
+clause #312  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF BSA > 1.86
+     AND MYO_LV_ES_ratio ≤ 2.2
+     AND RV_ESV_idx > 31.9
+  THEN -4 vote(s) for HCM
+
+clause #223  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.37 prec=0.97 rec=0.45 | test: coverage=0.36 prec=0.94 rec=0.42
+  IF RV_LV_ESV_ratio ≤ 0.916
+     AND Thick_mean_ES ≤ 13.8
+     AND Weight ≤ 97
+  THEN -4 vote(s) for HCM
+
+clause #397  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.24 prec=1.00 rec=0.30 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF LV_EDV > 135
+     AND MYO_vol_ES > 89.7
+     AND Thick_mean_ED ≤ 7.68
+  THEN -4 vote(s) for HCM
+
+clause #383  polarity=- (votes AGAINST HCM)  weight=4  literals=1  conditions=1
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF Thick_max_ES ≤ 17.2
+  THEN -4 vote(s) for HCM
+
+clause #388  polarity=- (votes AGAINST HCM)  weight=4  literals=1  conditions=1
+  train: coverage=0.48 prec=1.00 rec=0.60 | test: coverage=0.42 prec=1.00 rec=0.53
+  IF Thick_max_ES ≤ 17.7
+  THEN -4 vote(s) for HCM
+
+clause #374  polarity=- (votes AGAINST HCM)  weight=4  literals=4  conditions=4
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF LV_ESV > 44.3
+     AND MYO_LV_ES_ratio ≤ 2.93
+     AND Thick_max_ED ≤ 13.3
+     AND Thick_std_ES ≤ 2.79
+  THEN -4 vote(s) for HCM
+
+clause #332  polarity=- (votes AGAINST HCM)  weight=4  literals=3  conditions=3
+  train: coverage=0.43 prec=1.00 rec=0.54 | test: coverage=0.56 prec=1.00 rec=0.70
+  IF LV_ESV_idx ≤ 128
+     AND MYO_LV_ED_ratio ≤ 0.774
+     AND RV_ESV_idx > 31.9
+  THEN -4 vote(s) for HCM
+
+clause #322  polarity=- (votes AGAINST HCM)  weight=4  literals=1  conditions=1
+  train: coverage=0.82 prec=0.94 rec=0.96 | test: coverage=0.68 prec=0.94 rec=0.80
+  IF LV_EF ≤ 0.644
+  THEN -4 vote(s) for HCM
+
+clause #319  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.10 prec=1.00 rec=0.12 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF Thick_std_ES ≤ 0.803
+  THEN -3 vote(s) for HCM
+
+clause #347  polarity=- (votes AGAINST HCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.48 prec=0.98 rec=0.59 | test: coverage=0.60 prec=1.00 rec=0.75
+  IF LV_EDV > 98.4
+     AND RV_ESV_idx > 31.9
+     AND Thick_max_ED ≤ 21
+     AND Thick_std_ED ≤ 1.71
+  THEN -3 vote(s) for HCM
+
+clause #393  polarity=- (votes AGAINST HCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.30 prec=1.00 rec=0.38 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF MYO_mass_ED ≤ 173
+     AND MYO_mass_idx > 38
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED ≤ 14.7
+  THEN -3 vote(s) for HCM
+
+clause #389  polarity=- (votes AGAINST HCM)  weight=3  literals=13  conditions=11
+  train: coverage=0.07 prec=1.00 rec=0.09 | test: coverage=0.04 prec=1.00 rec=0.05
+  IF LV_ESV ≤ 185
+     AND LV_ESV_idx > 19.8
+     AND MYO_mass_ED ≤ 201
+     AND 89.7 < MYO_vol_ES ≤ 154
+     AND RV_EDV > 112
+     AND RV_EDV_idx > 63.2
+     AND RV_EF ≤ 0.498
+     AND RV_ESV > 52.7
+     AND RV_ESV_idx > 34.4
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_mean_ED ≤ 10.7
+  THEN -3 vote(s) for HCM
+
+clause #335  polarity=- (votes AGAINST HCM)  weight=3  literals=4  conditions=4
+  train: coverage=0.15 prec=1.00 rec=0.19 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF LV_EDV > 161
+     AND LV_EDV_idx > 62.2
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND RV_LV_ESV_ratio ≤ 0.522
+  THEN -3 vote(s) for HCM
+
+clause #221  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.64 prec=1.00 rec=0.80 | test: coverage=0.64 prec=1.00 rec=0.80
+  IF MYO_LV_ED_ratio ≤ 0.774
+  THEN -3 vote(s) for HCM
+
+clause #280  polarity=- (votes AGAINST HCM)  weight=3  literals=1  conditions=1
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF Thick_mean_ES ≤ 9.42
+  THEN -3 vote(s) for HCM
+
+clause #313  polarity=- (votes AGAINST HCM)  weight=3  literals=11  conditions=10
+  train: coverage=0.06 prec=1.00 rec=0.07 | test: coverage=0.06 prec=1.00 rec=0.07
+  IF BSA > 1.62
+     AND LV_ESV > 69.8
+     AND MYO_LV_ES_ratio ≤ 1.86
+     AND MYO_vol_ES ≤ 154
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ED ≤ 10.7
+     AND Thick_mean_ES ≤ 9.42
+     AND Weight > 64
+  THEN -3 vote(s) for HCM
+
+clause #354  polarity=- (votes AGAINST HCM)  weight=3  literals=2  conditions=2
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF MYO_LV_ED_ratio ≤ 0.71
+     AND MYO_LV_ES_ratio ≤ 0.901
+  THEN -3 vote(s) for HCM
+
+clause #231  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.64 prec=1.00 rec=0.80 | test: coverage=0.58 prec=1.00 rec=0.72
+  IF Thick_max_ES ≤ 19.6
+  THEN -2 vote(s) for HCM
+
+clause #251  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.16 prec=1.00 rec=0.20
+  IF Thick_mean_ES ≤ 8.84
+  THEN -2 vote(s) for HCM
+
+clause #234  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF Thick_std_ES ≤ 1.13
+  THEN -2 vote(s) for HCM
+
+clause #385  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.54 prec=0.85 rec=0.57 | test: coverage=0.52 prec=0.88 rec=0.57
+  IF LV_EDV > 146
+  THEN -2 vote(s) for HCM
+
+clause #339  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.63 prec=0.95 rec=0.75 | test: coverage=0.76 prec=0.89 rec=0.85
+  IF RV_ESV > 59.5
+  THEN -2 vote(s) for HCM
+
+clause #395  polarity=- (votes AGAINST HCM)  weight=2  literals=4  conditions=3
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF RV_EDV > 127
+     AND Thick_max_ED ≤ 14
+     AND Thick_mean_ED ≤ 7.29
+  THEN -2 vote(s) for HCM
+
+clause #286  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.81 prec=0.83 rec=0.84 | test: coverage=0.86 prec=0.86 rec=0.93
+  IF LV_EDV_idx > 55.2
+  THEN -2 vote(s) for HCM
+
+clause #301  polarity=- (votes AGAINST HCM)  weight=2  literals=1  conditions=1
+  train: coverage=0.64 prec=0.95 rec=0.76 | test: coverage=0.62 prec=0.97 rec=0.75
+  IF Thick_std_ED ≤ 1.26
+  THEN -2 vote(s) for HCM
+
+clause #302  polarity=- (votes AGAINST HCM)  weight=2  literals=2  conditions=2
+  train: coverage=0.72 prec=0.99 rec=0.89 | test: coverage=0.64 prec=1.00 rec=0.80
+  IF MYO_LV_ED_ratio ≤ 0.835
+     AND Thick_mean_ED ≤ 9.3
+  THEN -2 vote(s) for HCM
+
+clause #299  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF MYO_LV_ED_ratio ≤ 0.659
+  THEN -1 vote(s) for HCM
+
+clause #287  polarity=- (votes AGAINST HCM)  weight=1  literals=2  conditions=2
+  train: coverage=0.23 prec=1.00 rec=0.29 | test: coverage=0.26 prec=1.00 rec=0.33
+  IF LV_EDV > 195
+     AND Thick_std_ED ≤ 1.26
+  THEN -1 vote(s) for HCM
+
+clause #267  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.36 prec=1.00 rec=0.45 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF LV_ESV > 92.2
+  THEN -1 vote(s) for HCM
+
+clause #249  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.46 prec=0.96 rec=0.55 | test: coverage=0.42 prec=1.00 rec=0.53
+  IF Thick_std_ED ≤ 1.02
+  THEN -1 vote(s) for HCM
+
+clause #214  polarity=- (votes AGAINST HCM)  weight=1  literals=2  conditions=2
+  train: coverage=0.43 prec=0.95 rec=0.51 | test: coverage=0.60 prec=0.97 rec=0.72
+  IF LV_EDV_idx > 67.9
+     AND RV_ESV_idx > 31.9
+  THEN -1 vote(s) for HCM
+
+clause #325  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.36 prec=1.00 rec=0.45
+  IF Thick_std_ES ≤ 1.3
+  THEN -1 vote(s) for HCM
+
+clause #323  polarity=- (votes AGAINST HCM)  weight=1  literals=2  conditions=2
+  train: coverage=0.14 prec=1.00 rec=0.17 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF MYO_LV_ES_ratio ≤ 0.901
+     AND Thick_std_ES ≤ 1.13
+  THEN -1 vote(s) for HCM
+
+clause #320  polarity=- (votes AGAINST HCM)  weight=1  literals=1  conditions=1
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF Thick_std_ES ≤ 0.959
+  THEN -1 vote(s) for HCM
+
+===== MINF - positive clauses firing: 15, total weight +97 =====
+
+clause #168  polarity=+ (votes FOR MINF)  weight=13  literals=33  conditions=21
+  train: coverage=0.03 prec=1.00 rec=0.15 | test: coverage=0.04 prec=0.50 rec=0.10
+  IF BSA ≤ 2.21
+     AND Height > 161
+     AND LV_EDV > 77
+     AND LV_EDV_idx ≤ 127
+     AND LV_EF > 0.244
+     AND LV_ESV > 61.8
+     AND 37.6 < LV_ESV_idx ≤ 91.5
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND MYO_mass_ED ≤ 139
+     AND MYO_mass_idx ≤ 108
+     AND RV_EDV ≤ 194
+     AND 49.7 < RV_EDV_idx ≤ 96.5
+     AND 0.29 < RV_EF ≤ 0.634
+     AND RV_ESV ≤ 84.7
+     AND RV_ESV_idx ≤ 70.1
+     AND RV_LV_EDV_ratio ≤ 1.2
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED ≤ 14.7
+     AND 6.35 < Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES ≤ 11
+     AND Thick_std_ED > 0.697
+  THEN +13 vote(s) for MINF
+
+clause #101  polarity=+ (votes FOR MINF)  weight=11  literals=16  conditions=14
+  train: coverage=0.11 prec=0.64 rec=0.35 | test: coverage=0.16 prec=0.38 rec=0.30
+  IF BSA ≤ 2.21
+     AND Height > 161
+     AND LV_EDV > 77
+     AND LV_ESV_idx > 23.1
+     AND MYO_LV_ED_ratio ≤ 0.774
+     AND MYO_mass_ED > 97.2
+     AND RV_EDV ≤ 194
+     AND RV_EDV_idx ≤ 110
+     AND RV_EF ≤ 0.634
+     AND RV_ESV ≤ 165
+     AND RV_ESV_idx > 24.1
+     AND Thick_max_ED ≤ 21
+     AND Thick_mean_ED ≤ 8.61
+     AND Thick_mean_ES > 8.23
+  THEN +11 vote(s) for MINF
+
+clause #195  polarity=+ (votes FOR MINF)  weight=10  literals=26  conditions=17
+  train: coverage=0.06 prec=0.67 rec=0.20 | test: coverage=0.16 prec=0.38 rec=0.30
+  IF LV_EDV_idx > 85.1
+     AND LV_EF ≤ 0.644
+     AND LV_ESV > 92.2
+     AND LV_ESV_idx > 17.8
+     AND MYO_LV_ED_ratio ≤ 0.835
+     AND MYO_mass_ED > 121
+     AND MYO_vol_ES ≤ 184
+     AND RV_EDV > 104
+     AND 0.29 < RV_EF ≤ 0.671
+     AND RV_ESV > 59.5
+     AND RV_ESV_idx > 24.1
+     AND RV_LV_EDV_ratio ≤ 1.11
+     AND RV_LV_ESV_ratio ≤ 0.767
+     AND Thick_mean_ED ≤ 8.61
+     AND Thick_mean_ES ≤ 11
+     AND Thick_std_ED > 0.565
+     AND Weight > 59
+  THEN +10 vote(s) for MINF
+
+clause #90  polarity=+ (votes FOR MINF)  weight=9  literals=11  conditions=8
+  train: coverage=0.25 prec=0.28 rec=0.35 | test: coverage=0.28 prec=0.14 rec=0.20
+  IF BSA > 1.72
+     AND 48.1 < LV_EDV_idx ≤ 161
+     AND LV_EF > 0.15
+     AND LV_ESV_idx ≤ 91.5
+     AND MYO_mass_idx ≤ 73.7
+     AND RV_EDV_idx > 63.2
+     AND RV_EF > 0.29
+     AND RV_LV_EDV_ratio ≤ 1.8
+  THEN +9 vote(s) for MINF
+
+clause #62  polarity=+ (votes FOR MINF)  weight=9  literals=31  conditions=18
+  train: coverage=0.02 prec=1.00 rec=0.10 | test: coverage=0.02 prec=0.00 rec=0.00
+  IF BSA ≤ 1.96
+     AND Height ≤ 172
+     AND LV_EDV > 152
+     AND LV_EF > 0.244
+     AND 28.6 < LV_ESV ≤ 185
+     AND LV_ESV_idx ≤ 128
+     AND MYO_LV_ED_ratio ≤ 0.999
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND 64.1 < MYO_mass_ED ≤ 155
+     AND MYO_mass_idx ≤ 73.7
+     AND MYO_vol_ES ≤ 165
+     AND 49.7 < RV_EDV_idx ≤ 78.9
+     AND RV_EF ≤ 0.634
+     AND RV_ESV_idx ≤ 70.1
+     AND RV_LV_ESV_ratio ≤ 1.84
+     AND Thick_mean_ED ≤ 8.61
+     AND Thick_mean_ES ≤ 10
+     AND Thick_std_ES ≤ 2.79
+  THEN +9 vote(s) for MINF
+
+clause #69  polarity=+ (votes FOR MINF)  weight=8  literals=20  conditions=15
+  train: coverage=0.04 prec=1.00 rec=0.20 | test: coverage=0.08 prec=0.50 rec=0.20
+  IF Height > 161
+     AND LV_EDV > 121
+     AND LV_EF ≤ 0.696
+     AND LV_ESV > 61.8
+     AND MYO_LV_ES_ratio ≤ 2.2
+     AND MYO_mass_ED > 64.1
+     AND MYO_mass_idx > 51.1
+     AND MYO_vol_ES ≤ 154
+     AND RV_EDV ≤ 161
+     AND RV_EF > 0.204
+     AND RV_ESV ≤ 99.6
+     AND RV_ESV_idx ≤ 58.2
+     AND Thick_max_ED ≤ 14
+     AND Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES ≤ 10
+  THEN +8 vote(s) for MINF
+
+clause #57  polarity=+ (votes FOR MINF)  weight=8  literals=8  conditions=8
+  train: coverage=0.11 prec=0.36 rec=0.20 | test: coverage=0.08 prec=0.25 rec=0.10
+  IF BSA > 1.81
+     AND LV_EF ≤ 0.5
+     AND MYO_LV_ED_ratio ≤ 0.835
+     AND MYO_vol_ES > 73.2
+     AND RV_EDV ≤ 180
+     AND RV_EDV_idx > 63.2
+     AND RV_LV_EDV_ratio ≤ 1.01
+     AND Thick_max_ED ≤ 14.7
+  THEN +8 vote(s) for MINF
+
+clause #151  polarity=+ (votes FOR MINF)  weight=7  literals=5  conditions=5
+  train: coverage=0.11 prec=0.18 rec=0.10 | test: coverage=0.12 prec=0.00 rec=0.00
+  IF BSA ≤ 2.09
+     AND Height ≤ 175
+     AND LV_ESV > 35.1
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ES ≤ 8.84
+  THEN +7 vote(s) for MINF
+
+clause #112  polarity=+ (votes FOR MINF)  weight=6  literals=11  conditions=9
+  train: coverage=0.04 prec=1.00 rec=0.20 | test: coverage=0.04 prec=0.50 rec=0.10
+  IF LV_EDV > 135
+     AND LV_EF ≤ 0.696
+     AND LV_ESV > 69.8
+     AND MYO_LV_ED_ratio ≤ 0.999
+     AND 64.1 < MYO_mass_ED ≤ 139
+     AND MYO_mass_idx ≤ 73.7
+     AND RV_EDV ≤ 142
+     AND RV_LV_EDV_ratio ≤ 0.885
+     AND Thick_max_ED ≤ 14.7
+  THEN +6 vote(s) for MINF
+
+clause #36  polarity=+ (votes FOR MINF)  weight=4  literals=6  conditions=6
+  train: coverage=0.04 prec=0.75 rec=0.15 | test: coverage=0.02 prec=0.00 rec=0.00
+  IF LV_ESV_idx ≤ 91.5
+     AND MYO_mass_ED ≤ 139
+     AND MYO_vol_ES > 102
+     AND RV_LV_EDV_ratio ≤ 1.01
+     AND Thick_std_ED > 0.79
+     AND Thick_std_ES ≤ 1.58
+  THEN +4 vote(s) for MINF
+
+clause #92  polarity=+ (votes FOR MINF)  weight=4  literals=1  conditions=1
+  train: coverage=0.82 prec=0.23 rec=0.95 | test: coverage=0.80 prec=0.25 rec=1.00
+  IF Thick_max_ES ≤ 24.8
+  THEN +4 vote(s) for MINF
+
+clause #172  polarity=+ (votes FOR MINF)  weight=4  literals=3  conditions=3
+  train: coverage=0.61 prec=0.23 rec=0.70 | test: coverage=0.62 prec=0.26 rec=0.80
+  IF MYO_vol_ES > 73.2
+     AND RV_ESV_idx > 24.1
+     AND RV_LV_EDV_ratio ≤ 1.37
+  THEN +4 vote(s) for MINF
+
+clause #83  polarity=+ (votes FOR MINF)  weight=2  literals=2  conditions=2
+  train: coverage=0.32 prec=0.28 rec=0.45 | test: coverage=0.40 prec=0.20 rec=0.40
+  IF MYO_LV_ED_ratio ≤ 0.744
+     AND Thick_mean_ES ≤ 10
+  THEN +2 vote(s) for MINF
+
+clause #24  polarity=+ (votes FOR MINF)  weight=1  literals=2  conditions=2
+  train: coverage=0.28 prec=0.25 rec=0.35 | test: coverage=0.26 prec=0.08 rec=0.10
+  IF MYO_LV_ED_ratio ≤ 0.835
+     AND Thick_mean_ES ≤ 9.42
+  THEN +1 vote(s) for MINF
+
+clause #113  polarity=+ (votes FOR MINF)  weight=1  literals=1  conditions=1
+  train: coverage=0.55 prec=0.24 rec=0.65 | test: coverage=0.54 prec=0.11 rec=0.30
+  IF MYO_vol_ES ≤ 141
+  THEN +1 vote(s) for MINF
+
+===== MINF - negative clauses firing: 12, total weight -66 =====
+
+clause #210  polarity=- (votes AGAINST MINF)  weight=9  literals=17  conditions=12
+  train: coverage=0.05 prec=0.80 rec=0.05 | test: coverage=0.10 prec=0.60 rec=0.07
+  IF LV_EDV > 146
+     AND LV_EDV_idx > 85.1
+     AND LV_EF ≤ 0.611
+     AND LV_ESV_idx > 65.9
+     AND MYO_LV_ED_ratio ≤ 1.36
+     AND MYO_mass_ED > 64.1
+     AND MYO_vol_ES > 102
+     AND RV_EF > 0.204
+     AND RV_ESV_idx > 27
+     AND RV_LV_EDV_ratio ≤ 0.67
+     AND RV_LV_ESV_ratio ≤ 0.522
+     AND Weight ≤ 91
+  THEN -9 vote(s) for MINF
+
+clause #304  polarity=- (votes AGAINST MINF)  weight=8  literals=4  conditions=3
+  train: coverage=0.30 prec=0.70 rec=0.26 | test: coverage=0.22 prec=0.45 rec=0.12
+  IF 168 < Height ≤ 184
+     AND LV_EF ≤ 0.611
+     AND MYO_vol_ES > 122
+  THEN -8 vote(s) for MINF
+
+clause #382  polarity=- (votes AGAINST MINF)  weight=7  literals=2  conditions=2
+  train: coverage=0.56 prec=0.84 rec=0.59 | test: coverage=0.56 prec=0.82 rec=0.57
+  IF RV_EF > 0.204
+     AND Thick_std_ES ≤ 2.09
+  THEN -7 vote(s) for MINF
+
+clause #397  polarity=- (votes AGAINST MINF)  weight=7  literals=5  conditions=5
+  train: coverage=0.11 prec=0.82 rec=0.11 | test: coverage=0.14 prec=0.86 rec=0.15
+  IF BSA > 1.86
+     AND LV_ESV_idx > 65.9
+     AND MYO_mass_ED ≤ 201
+     AND RV_LV_EDV_ratio ≤ 1.11
+     AND Thick_mean_ED ≤ 8.61
+  THEN -7 vote(s) for MINF
+
+clause #392  polarity=- (votes AGAINST MINF)  weight=6  literals=4  conditions=4
+  train: coverage=0.41 prec=0.80 rec=0.41 | test: coverage=0.50 prec=0.72 rec=0.45
+  IF LV_EDV > 135
+     AND MYO_mass_idx > 44.9
+     AND RV_ESV > 32.9
+     AND Thick_std_ED ≤ 1.43
+  THEN -6 vote(s) for MINF
+
+clause #388  polarity=- (votes AGAINST MINF)  weight=6  literals=2  conditions=2
+  train: coverage=0.69 prec=0.74 rec=0.64 | test: coverage=0.68 prec=0.82 rec=0.70
+  IF LV_ESV ≤ 185
+     AND MYO_mass_idx ≤ 78.8
+  THEN -6 vote(s) for MINF
+
+clause #233  polarity=- (votes AGAINST MINF)  weight=6  literals=2  conditions=2
+  train: coverage=0.28 prec=0.86 rec=0.30 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF Thick_max_ED ≤ 12.2
+     AND Thick_std_ED ≤ 1.71
+  THEN -6 vote(s) for MINF
+
+clause #337  polarity=- (votes AGAINST MINF)  weight=5  literals=4  conditions=4
+  train: coverage=0.21 prec=0.95 rec=0.25 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF Height ≤ 170
+     AND RV_ESV_idx > 18.2
+     AND Thick_max_ES ≤ 17.2
+     AND Thick_mean_ES ≤ 11.6
+  THEN -5 vote(s) for MINF
+
+clause #345  polarity=- (votes AGAINST MINF)  weight=4  literals=5  conditions=5
+  train: coverage=0.19 prec=0.95 rec=0.23 | test: coverage=0.26 prec=0.92 rec=0.30
+  IF RV_EDV_idx > 56.4
+     AND RV_ESV > 59.5
+     AND Thick_max_ED ≤ 12.7
+     AND Thick_std_ED > 0.565
+     AND Thick_std_ES ≤ 4.02
+  THEN -4 vote(s) for MINF
+
+clause #250  polarity=- (votes AGAINST MINF)  weight=3  literals=1  conditions=1
+  train: coverage=0.81 prec=0.84 rec=0.85 | test: coverage=0.86 prec=0.84 rec=0.90
+  IF RV_EDV_idx > 56.4
+  THEN -3 vote(s) for MINF
+
+clause #335  polarity=- (votes AGAINST MINF)  weight=3  literals=4  conditions=4
+  train: coverage=0.13 prec=0.92 rec=0.15 | test: coverage=0.22 prec=0.64 rec=0.17
+  IF BSA > 1.86
+     AND LV_ESV > 120
+     AND Thick_mean_ES ≤ 13.8
+     AND Thick_std_ES ≤ 3.23
+  THEN -3 vote(s) for MINF
+
+clause #295  polarity=- (votes AGAINST MINF)  weight=2  literals=3  conditions=3
+  train: coverage=0.11 prec=1.00 rec=0.14 | test: coverage=0.14 prec=1.00 rec=0.17
+  IF RV_EDV_idx > 66.8
+     AND Thick_max_ES ≤ 15.6
+     AND Thick_std_ES ≤ 1.13
+  THEN -2 vote(s) for MINF
+
+===== NOR - positive clauses firing: 8, total weight +30 =====
+
+clause #52  polarity=+ (votes FOR NOR)  weight=7  literals=3  conditions=3
+  train: coverage=0.35 prec=0.17 rec=0.30 | test: coverage=0.40 prec=0.25 rec=0.50
+  IF LV_EDV_idx > 74.6
+     AND RV_ESV ≤ 99.6
+     AND Thick_max_ES ≤ 28.8
+  THEN +7 vote(s) for NOR
+
+clause #97  polarity=+ (votes FOR NOR)  weight=7  literals=5  conditions=5
+  train: coverage=0.36 prec=0.14 rec=0.25 | test: coverage=0.46 prec=0.13 rec=0.30
+  IF LV_ESV > 44.3
+     AND RV_EDV > 112
+     AND RV_ESV > 40.9
+     AND RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_mean_ES ≤ 11.6
+  THEN +7 vote(s) for NOR
+
+clause #142  polarity=+ (votes FOR NOR)  weight=7  literals=8  conditions=7
+  train: coverage=0.16 prec=0.69 rec=0.55 | test: coverage=0.10 prec=0.80 rec=0.40
+  IF LV_EF > 0.244
+     AND MYO_vol_ES ≤ 141
+     AND RV_EF > 0.29
+     AND RV_ESV_idx ≤ 94.4
+     AND RV_LV_EDV_ratio > 0.48
+     AND RV_LV_ESV_ratio ≤ 1.84
+     AND Thick_std_ES ≤ 1.58
+  THEN +7 vote(s) for NOR
+
+clause #103  polarity=+ (votes FOR NOR)  weight=3  literals=2  conditions=2
+  train: coverage=0.12 prec=0.08 rec=0.05 | test: coverage=0.12 prec=0.00 rec=0.00
+  IF LV_ESV > 69.8
+     AND Thick_max_ES ≤ 15.6
+  THEN +3 vote(s) for NOR
+
+clause #12  polarity=+ (votes FOR NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.37 prec=0.24 rec=0.45 | test: coverage=0.36 prec=0.17 rec=0.30
+  IF Thick_std_ES ≤ 1.3
+  THEN +2 vote(s) for NOR
+
+clause #47  polarity=+ (votes FOR NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.28 prec=0.29 rec=0.40 | test: coverage=0.34 prec=0.35 rec=0.60
+  IF Thick_max_ED ≤ 12.2
+  THEN +2 vote(s) for NOR
+
+clause #85  polarity=+ (votes FOR NOR)  weight=1  literals=4  conditions=4
+  train: coverage=0.37 prec=0.38 rec=0.70 | test: coverage=0.42 prec=0.33 rec=0.70
+  IF LV_EF > 0.244
+     AND RV_LV_EDV_ratio ≤ 1.37
+     AND Thick_max_ED ≤ 21
+     AND Thick_mean_ES ≤ 12.5
+  THEN +1 vote(s) for NOR
+
+clause #183  polarity=+ (votes FOR NOR)  weight=1  literals=1  conditions=1
+  train: coverage=0.46 prec=0.00 rec=0.00 | test: coverage=0.38 prec=0.05 rec=0.10
+  IF RV_LV_EDV_ratio ≤ 0.885
+  THEN +1 vote(s) for NOR
+
+===== NOR - negative clauses firing: 45, total weight -190 =====
+
+clause #392  polarity=- (votes AGAINST NOR)  weight=10  literals=4  conditions=4
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF LV_EF ≤ 0.5
+     AND LV_ESV > 28.6
+     AND LV_ESV_idx > 30.9
+     AND RV_ESV_idx ≤ 70.1
+  THEN -10 vote(s) for NOR
+
+clause #339  polarity=- (votes AGAINST NOR)  weight=9  literals=5  conditions=5
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.34 prec=0.94 rec=0.40
+  IF BSA ≤ 2.21
+     AND MYO_vol_ES > 89.7
+     AND RV_EF > 0.393
+     AND RV_ESV_idx ≤ 46.4
+     AND RV_LV_EDV_ratio ≤ 1.01
+  THEN -9 vote(s) for NOR
+
+clause #291  polarity=- (votes AGAINST NOR)  weight=8  literals=1  conditions=1
+  train: coverage=0.90 prec=0.80 rec=0.90 | test: coverage=0.86 prec=0.84 rec=0.90
+  IF Thick_std_ED > 0.565
+  THEN -8 vote(s) for NOR
+
+clause #357  polarity=- (votes AGAINST NOR)  weight=8  literals=4  conditions=4
+  train: coverage=0.29 prec=1.00 rec=0.36 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF BSA ≤ 2.02
+     AND LV_EF ≤ 0.55
+     AND LV_ESV_idx > 37.6
+     AND RV_LV_ESV_ratio ≤ 0.767
+  THEN -8 vote(s) for NOR
+
+clause #211  polarity=- (votes AGAINST NOR)  weight=7  literals=3  conditions=3
+  train: coverage=0.21 prec=0.95 rec=0.25 | test: coverage=0.20 prec=0.80 rec=0.20
+  IF Height ≤ 175
+     AND Thick_max_ES ≤ 19.6
+     AND Thick_mean_ES ≤ 9.42
+  THEN -7 vote(s) for NOR
+
+clause #361  polarity=- (votes AGAINST NOR)  weight=7  literals=2  conditions=2
+  train: coverage=0.43 prec=1.00 rec=0.54 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF LV_ESV > 35.1
+     AND RV_LV_ESV_ratio ≤ 0.916
+  THEN -7 vote(s) for NOR
+
+clause #317  polarity=- (votes AGAINST NOR)  weight=7  literals=3  conditions=2
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF LV_EF ≤ 0.391
+     AND MYO_mass_ED > 82.2
+  THEN -7 vote(s) for NOR
+
+clause #308  polarity=- (votes AGAINST NOR)  weight=7  literals=2  conditions=2
+  train: coverage=0.44 prec=1.00 rec=0.55 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF LV_EF ≤ 0.5
+     AND LV_ESV > 61.8
+  THEN -7 vote(s) for NOR
+
+clause #360  polarity=- (votes AGAINST NOR)  weight=7  literals=10  conditions=9
+  train: coverage=0.18 prec=0.83 rec=0.19 | test: coverage=0.34 prec=0.53 rec=0.23
+  IF Height ≤ 170
+     AND LV_EF > 0.297
+     AND LV_ESV_idx ≤ 91.5
+     AND MYO_mass_ED ≤ 139
+     AND MYO_vol_ES ≤ 165
+     AND RV_EF ≤ 0.544
+     AND RV_ESV_idx > 24.1
+     AND Thick_mean_ED ≤ 9.3
+     AND Thick_std_ED ≤ 2.13
+  THEN -7 vote(s) for NOR
+
+clause #244  polarity=- (votes AGAINST NOR)  weight=6  literals=3  conditions=3
+  train: coverage=0.37 prec=0.76 rec=0.35 | test: coverage=0.26 prec=0.62 rec=0.20
+  IF MYO_LV_ES_ratio ≤ 2.63
+     AND RV_EDV ≤ 180
+     AND Thick_max_ES ≤ 19.6
+  THEN -6 vote(s) for NOR
+
+clause #345  polarity=- (votes AGAINST NOR)  weight=6  literals=1  conditions=1
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.38 prec=0.95 rec=0.45
+  IF RV_LV_EDV_ratio ≤ 0.885
+  THEN -6 vote(s) for NOR
+
+clause #299  polarity=- (votes AGAINST NOR)  weight=6  literals=1  conditions=1
+  train: coverage=0.82 prec=0.79 rec=0.81 | test: coverage=0.68 prec=0.85 rec=0.72
+  IF LV_EF ≤ 0.644
+  THEN -6 vote(s) for NOR
+
+clause #219  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF MYO_LV_ES_ratio ≤ 1.51
+     AND RV_LV_EDV_ratio ≤ 0.67
+  THEN -5 vote(s) for NOR
+
+clause #393  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF LV_EF ≤ 0.5
+     AND MYO_LV_ES_ratio ≤ 1.86
+  THEN -5 vote(s) for NOR
+
+clause #397  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=1
+  train: coverage=0.28 prec=0.96 rec=0.34 | test: coverage=0.26 prec=0.85 rec=0.28
+  IF Thick_mean_ES ≤ 9.42
+  THEN -5 vote(s) for NOR
+
+clause #330  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.46 prec=0.98 rec=0.56 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF LV_ESV > 61.8
+     AND LV_ESV_idx > 37.6
+  THEN -5 vote(s) for NOR
+
+clause #385  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.46 prec=0.98 rec=0.56 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF LV_ESV_idx > 37.6
+  THEN -5 vote(s) for NOR
+
+clause #301  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF LV_EF ≤ 0.5
+     AND MYO_LV_ES_ratio ≤ 0.901
+  THEN -5 vote(s) for NOR
+
+clause #307  polarity=- (votes AGAINST NOR)  weight=5  literals=2  conditions=2
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF LV_EF ≤ 0.391
+     AND RV_LV_EDV_ratio ≤ 1.37
+  THEN -5 vote(s) for NOR
+
+clause #257  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.46 prec=0.98 rec=0.56 | test: coverage=0.52 prec=0.96 rec=0.62
+  IF MYO_LV_ES_ratio ≤ 1.51
+  THEN -5 vote(s) for NOR
+
+clause #284  polarity=- (votes AGAINST NOR)  weight=5  literals=1  conditions=1
+  train: coverage=0.45 prec=0.98 rec=0.55 | test: coverage=0.46 prec=0.96 rec=0.55
+  IF LV_ESV > 69.8
+  THEN -5 vote(s) for NOR
+
+clause #249  polarity=- (votes AGAINST NOR)  weight=4  literals=1  conditions=1
+  train: coverage=0.46 prec=0.98 rec=0.56 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF LV_ESV_idx > 37.6
+  THEN -4 vote(s) for NOR
+
+clause #215  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=2
+  train: coverage=0.38 prec=1.00 rec=0.47 | test: coverage=0.36 prec=1.00 rec=0.45
+  IF LV_EDV > 146
+     AND LV_EF ≤ 0.5
+  THEN -4 vote(s) for NOR
+
+clause #389  polarity=- (votes AGAINST NOR)  weight=4  literals=2  conditions=2
+  train: coverage=0.45 prec=0.76 rec=0.42 | test: coverage=0.40 prec=0.75 rec=0.38
+  IF MYO_LV_ES_ratio > 0.714
+     AND Thick_max_ES ≤ 18.7
+  THEN -4 vote(s) for NOR
+
+clause #228  polarity=- (votes AGAINST NOR)  weight=4  literals=1  conditions=1
+  train: coverage=0.46 prec=0.89 rec=0.51 | test: coverage=0.54 prec=0.85 rec=0.57
+  IF RV_EF ≤ 0.467
+  THEN -4 vote(s) for NOR
+
+clause #224  polarity=- (votes AGAINST NOR)  weight=3  literals=2  conditions=1
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF LV_EF ≤ 0.5
+  THEN -3 vote(s) for NOR
+
+clause #218  polarity=- (votes AGAINST NOR)  weight=3  literals=5  conditions=5
+  train: coverage=0.32 prec=1.00 rec=0.40 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF LV_EDV > 135
+     AND LV_ESV > 92.2
+     AND LV_ESV_idx > 27
+     AND MYO_mass_idx > 51.1
+     AND RV_LV_EDV_ratio ≤ 0.885
+  THEN -3 vote(s) for NOR
+
+clause #239  polarity=- (votes AGAINST NOR)  weight=3  literals=2  conditions=2
+  train: coverage=0.28 prec=0.96 rec=0.34 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF MYO_LV_ES_ratio ≤ 1.86
+     AND MYO_mass_idx > 67.3
+  THEN -3 vote(s) for NOR
+
+clause #351  polarity=- (votes AGAINST NOR)  weight=3  literals=1  conditions=1
+  train: coverage=0.46 prec=0.83 rec=0.47 | test: coverage=0.40 prec=0.65 rec=0.33
+  IF RV_EDV ≤ 142
+  THEN -3 vote(s) for NOR
+
+clause #366  polarity=- (votes AGAINST NOR)  weight=3  literals=1  conditions=1
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF RV_LV_EDV_ratio ≤ 0.755
+  THEN -3 vote(s) for NOR
+
+clause #328  polarity=- (votes AGAINST NOR)  weight=3  literals=2  conditions=2
+  train: coverage=0.10 prec=1.00 rec=0.12 | test: coverage=0.08 prec=1.00 rec=0.10
+  IF RV_LV_ESV_ratio ≤ 0.632
+     AND Thick_mean_ES ≤ 9.42
+  THEN -3 vote(s) for NOR
+
+clause #277  polarity=- (votes AGAINST NOR)  weight=3  literals=1  conditions=1
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF LV_ESV > 120
+  THEN -3 vote(s) for NOR
+
+clause #238  polarity=- (votes AGAINST NOR)  weight=2  literals=4  conditions=4
+  train: coverage=0.16 prec=1.00 rec=0.20 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF BSA > 1.86
+     AND LV_EDV > 135
+     AND LV_ESV_idx > 37.6
+     AND MYO_LV_ED_ratio ≤ 0.659
+  THEN -2 vote(s) for NOR
+
+clause #305  polarity=- (votes AGAINST NOR)  weight=2  literals=2  conditions=2
+  train: coverage=0.31 prec=1.00 rec=0.39 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF RV_LV_EDV_ratio ≤ 0.835
+     AND Weight ≤ 91
+  THEN -2 vote(s) for NOR
+
+clause #250  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.54 prec=0.93 rec=0.62 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF RV_LV_ESV_ratio ≤ 1.1
+  THEN -2 vote(s) for NOR
+
+clause #213  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.34 prec=0.94 rec=0.40
+  IF LV_EDV > 195
+  THEN -2 vote(s) for NOR
+
+clause #253  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF RV_LV_EDV_ratio ≤ 0.67
+  THEN -2 vote(s) for NOR
+
+clause #372  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.54 prec=1.00 rec=0.68 | test: coverage=0.58 prec=0.86 rec=0.62
+  IF RV_LV_EDV_ratio ≤ 1.01
+  THEN -2 vote(s) for NOR
+
+clause #358  polarity=- (votes AGAINST NOR)  weight=2  literals=1  conditions=1
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF LV_ESV_idx > 65.9
+  THEN -2 vote(s) for NOR
+
+clause #207  polarity=- (votes AGAINST NOR)  weight=1  literals=2  conditions=2
+  train: coverage=0.35 prec=1.00 rec=0.44 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF LV_EDV > 152
+     AND LV_ESV_idx > 52
+  THEN -1 vote(s) for NOR
+
+clause #294  polarity=- (votes AGAINST NOR)  weight=1  literals=1  conditions=1
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF MYO_LV_ES_ratio ≤ 1.05
+  THEN -1 vote(s) for NOR
+
+clause #323  polarity=- (votes AGAINST NOR)  weight=1  literals=1  conditions=1
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF MYO_LV_ES_ratio ≤ 1.05
+  THEN -1 vote(s) for NOR
+
+clause #313  polarity=- (votes AGAINST NOR)  weight=1  literals=1  conditions=1
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF MYO_LV_ES_ratio ≤ 0.901
+  THEN -1 vote(s) for NOR
+
+clause #285  polarity=- (votes AGAINST NOR)  weight=1  literals=2  conditions=1
+  train: coverage=0.28 prec=1.00 rec=0.35 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF RV_LV_EDV_ratio ≤ 0.755
+  THEN -1 vote(s) for NOR
+
+clause #380  polarity=- (votes AGAINST NOR)  weight=1  literals=1  conditions=1
+  train: coverage=0.36 prec=0.97 rec=0.44 | test: coverage=0.46 prec=0.91 rec=0.53
+  IF LV_EDV > 161
+  THEN -1 vote(s) for NOR
+
+===== RV - positive clauses firing: 2, total weight +2 =====
+
+clause #172  polarity=+ (votes FOR RV)  weight=1  literals=2  conditions=2
+  train: coverage=0.02 prec=0.00 rec=0.00 | test: coverage=0.06 prec=0.00 rec=0.00
+  IF RV_LV_ESV_ratio ≤ 0.767
+     AND Thick_max_ES ≤ 13.7
+  THEN +1 vote(s) for RV
+
+clause #199  polarity=+ (votes FOR RV)  weight=1  literals=1  conditions=1
+  train: coverage=0.19 prec=0.00 rec=0.00 | test: coverage=0.24 prec=0.00 rec=0.00
+  IF RV_LV_EDV_ratio ≤ 0.67
+  THEN +1 vote(s) for RV
+
+===== RV - negative clauses firing: 43, total weight -183 =====
+
+clause #292  polarity=- (votes AGAINST RV)  weight=8  literals=5  conditions=5
+  train: coverage=0.39 prec=1.00 rec=0.49 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF LV_EDV > 77
+     AND MYO_mass_ED > 128
+     AND MYO_mass_idx > 55.7
+     AND MYO_vol_ES > 73.2
+     AND RV_ESV_idx > 18.2
+  THEN -8 vote(s) for RV
+
+clause #385  polarity=- (votes AGAINST RV)  weight=8  literals=1  conditions=1
+  train: coverage=0.63 prec=0.87 rec=0.69 | test: coverage=0.70 prec=0.77 rec=0.68
+  IF LV_ESV_idx > 27
+  THEN -8 vote(s) for RV
+
+clause #348  polarity=- (votes AGAINST RV)  weight=7  literals=12  conditions=9
+  train: coverage=0.09 prec=1.00 rec=0.11 | test: coverage=0.02 prec=1.00 rec=0.03
+  IF MYO_LV_ED_ratio ≤ 0.835
+     AND MYO_mass_ED ≤ 201
+     AND RV_EDV ≤ 180
+     AND RV_ESV_idx ≤ 38.8
+     AND Thick_max_ES ≤ 18.7
+     AND Thick_mean_ED ≤ 8.61
+     AND Thick_mean_ES ≤ 10.4
+     AND Thick_std_ES ≤ 3.23
+     AND Weight ≤ 82
+  THEN -7 vote(s) for RV
+
+clause #341  polarity=- (votes AGAINST RV)  weight=7  literals=2  conditions=1
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF MYO_mass_idx > 67.3
+  THEN -7 vote(s) for RV
+
+clause #363  polarity=- (votes AGAINST RV)  weight=7  literals=5  conditions=4
+  train: coverage=0.52 prec=0.96 rec=0.62 | test: coverage=0.50 prec=0.96 rec=0.60
+  IF MYO_LV_ES_ratio ≤ 5.31
+     AND 82.2 < MYO_mass_ED ≤ 173
+     AND MYO_vol_ES ≤ 215
+     AND RV_LV_EDV_ratio ≤ 1.37
+  THEN -7 vote(s) for RV
+
+clause #392  polarity=- (votes AGAINST RV)  weight=6  literals=1  conditions=1
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF RV_LV_EDV_ratio ≤ 0.835
+  THEN -6 vote(s) for RV
+
+clause #298  polarity=- (votes AGAINST RV)  weight=6  literals=5  conditions=5
+  train: coverage=0.18 prec=0.83 rec=0.19 | test: coverage=0.28 prec=0.71 rec=0.25
+  IF Height ≤ 180
+     AND LV_EDV > 98.4
+     AND LV_ESV > 44.3
+     AND MYO_LV_ED_ratio ≤ 0.614
+     AND RV_LV_ESV_ratio > 0.305
+  THEN -6 vote(s) for RV
+
+clause #395  polarity=- (votes AGAINST RV)  weight=6  literals=3  conditions=3
+  train: coverage=0.26 prec=0.96 rec=0.31 | test: coverage=0.30 prec=0.93 rec=0.35
+  IF LV_EDV_idx > 80.7
+     AND MYO_mass_ED > 112
+     AND RV_EF ≤ 0.544
+  THEN -6 vote(s) for RV
+
+clause #229  polarity=- (votes AGAINST RV)  weight=6  literals=7  conditions=6
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF Height > 159
+     AND LV_EDV_idx > 55.2
+     AND LV_ESV_idx > 27
+     AND MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_idx ≤ 94.9
+     AND RV_LV_ESV_ratio ≤ 1.1
+  THEN -6 vote(s) for RV
+
+clause #204  polarity=- (votes AGAINST RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.32 prec=1.00 rec=0.40 | test: coverage=0.30 prec=1.00 rec=0.38
+  IF Height ≤ 180
+     AND LV_ESV > 92.2
+  THEN -5 vote(s) for RV
+
+clause #200  polarity=- (votes AGAINST RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.64 prec=0.97 rec=0.78 | test: coverage=0.58 prec=1.00 rec=0.72
+  IF RV_EDV ≤ 241
+     AND RV_ESV_idx ≤ 46.4
+  THEN -5 vote(s) for RV
+
+clause #378  polarity=- (votes AGAINST RV)  weight=5  literals=4  conditions=4
+  train: coverage=0.33 prec=1.00 rec=0.41 | test: coverage=0.32 prec=1.00 rec=0.40
+  IF LV_EDV > 98.4
+     AND LV_ESV > 92.2
+     AND MYO_LV_ES_ratio ≤ 1.29
+     AND MYO_mass_idx > 44.9
+  THEN -5 vote(s) for RV
+
+clause #361  polarity=- (votes AGAINST RV)  weight=5  literals=5  conditions=4
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.24 prec=1.00 rec=0.30
+  IF BSA > 1.81
+     AND RV_EDV ≤ 142
+     AND RV_EF > 0.393
+     AND RV_ESV ≤ 75.5
+  THEN -5 vote(s) for RV
+
+clause #364  polarity=- (votes AGAINST RV)  weight=5  literals=3  conditions=3
+  train: coverage=0.21 prec=1.00 rec=0.26 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF MYO_LV_ED_ratio ≤ 0.659
+     AND RV_LV_ESV_ratio ≤ 0.767
+     AND Thick_mean_ES ≤ 18.4
+  THEN -5 vote(s) for RV
+
+clause #303  polarity=- (votes AGAINST RV)  weight=5  literals=4  conditions=3
+  train: coverage=0.16 prec=1.00 rec=0.20 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF LV_EDV > 77
+     AND RV_LV_EDV_ratio ≤ 1.37
+     AND Thick_std_ES ≤ 0.959
+  THEN -5 vote(s) for RV
+
+clause #320  polarity=- (votes AGAINST RV)  weight=5  literals=3  conditions=3
+  train: coverage=0.34 prec=0.97 rec=0.41 | test: coverage=0.34 prec=1.00 rec=0.42
+  IF LV_ESV > 69.8
+     AND MYO_LV_ES_ratio ≤ 1.29
+     AND Thick_mean_ES ≤ 11.6
+  THEN -5 vote(s) for RV
+
+clause #332  polarity=- (votes AGAINST RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.61 prec=0.98 rec=0.75 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF RV_LV_EDV_ratio ≤ 1.2
+     AND RV_LV_ESV_ratio ≤ 1.32
+  THEN -5 vote(s) for RV
+
+clause #220  polarity=- (votes AGAINST RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.45 prec=1.00 rec=0.56 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF RV_LV_EDV_ratio ≤ 0.885
+     AND RV_LV_ESV_ratio ≤ 1.84
+  THEN -5 vote(s) for RV
+
+clause #271  polarity=- (votes AGAINST RV)  weight=5  literals=1  conditions=1
+  train: coverage=0.37 prec=0.89 rec=0.41 | test: coverage=0.38 prec=0.89 rec=0.42
+  IF MYO_LV_ES_ratio ≤ 1.29
+  THEN -5 vote(s) for RV
+
+clause #350  polarity=- (votes AGAINST RV)  weight=5  literals=3  conditions=3
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF MYO_mass_ED > 64.1
+     AND RV_ESV ≤ 75.5
+     AND Thick_std_ED > 0.79
+  THEN -5 vote(s) for RV
+
+clause #394  polarity=- (votes AGAINST RV)  weight=5  literals=3  conditions=3
+  train: coverage=0.39 prec=0.95 rec=0.46 | test: coverage=0.42 prec=1.00 rec=0.53
+  IF LV_ESV_idx > 30.9
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND RV_LV_EDV_ratio ≤ 1.2
+  THEN -5 vote(s) for RV
+
+clause #312  polarity=- (votes AGAINST RV)  weight=5  literals=2  conditions=2
+  train: coverage=0.19 prec=1.00 rec=0.24 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF LV_ESV_idx > 65.9
+     AND MYO_LV_ES_ratio ≤ 0.901
+  THEN -5 vote(s) for RV
+
+clause #281  polarity=- (votes AGAINST RV)  weight=4  literals=3  conditions=3
+  train: coverage=0.20 prec=0.85 rec=0.21 | test: coverage=0.30 prec=0.80 rec=0.30
+  IF LV_EDV > 152
+     AND RV_EDV_idx > 66.8
+     AND Thick_std_ED ≤ 1.14
+  THEN -4 vote(s) for RV
+
+clause #223  polarity=- (votes AGAINST RV)  weight=4  literals=2  conditions=2
+  train: coverage=0.31 prec=1.00 rec=0.39 | test: coverage=0.36 prec=1.00 rec=0.45
+  IF MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_idx > 67.3
+  THEN -4 vote(s) for RV
+
+clause #274  polarity=- (votes AGAINST RV)  weight=4  literals=3  conditions=3
+  train: coverage=0.34 prec=0.97 rec=0.41 | test: coverage=0.36 prec=1.00 rec=0.45
+  IF BSA > 1.86
+     AND RV_EDV ≤ 180
+     AND Weight > 76
+  THEN -4 vote(s) for RV
+
+clause #371  polarity=- (votes AGAINST RV)  weight=4  literals=2  conditions=2
+  train: coverage=0.22 prec=1.00 rec=0.28 | test: coverage=0.20 prec=1.00 rec=0.25
+  IF LV_EDV_idx > 98.9
+     AND MYO_LV_ES_ratio ≤ 1.05
+  THEN -4 vote(s) for RV
+
+clause #251  polarity=- (votes AGAINST RV)  weight=4  literals=1  conditions=1
+  train: coverage=0.64 prec=0.98 rec=0.79 | test: coverage=0.46 prec=1.00 rec=0.57
+  IF RV_LV_ESV_ratio ≤ 1.32
+  THEN -4 vote(s) for RV
+
+clause #338  polarity=- (votes AGAINST RV)  weight=4  literals=1  conditions=1
+  train: coverage=0.73 prec=0.95 rec=0.86 | test: coverage=0.68 prec=0.97 rec=0.82
+  IF RV_ESV ≤ 99.6
+  THEN -4 vote(s) for RV
+
+clause #285  polarity=- (votes AGAINST RV)  weight=4  literals=5  conditions=4
+  train: coverage=0.36 prec=0.97 rec=0.44 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF Height > 168
+     AND LV_EDV_idx > 48.1
+     AND MYO_mass_ED > 121
+     AND MYO_vol_ES > 102
+  THEN -4 vote(s) for RV
+
+clause #393  polarity=- (votes AGAINST RV)  weight=4  literals=2  conditions=2
+  train: coverage=0.34 prec=1.00 rec=0.42 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF LV_EDV > 135
+     AND RV_ESV ≤ 75.5
+  THEN -4 vote(s) for RV
+
+clause #254  polarity=- (votes AGAINST RV)  weight=3  literals=1  conditions=1
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF RV_LV_ESV_ratio ≤ 0.916
+  THEN -3 vote(s) for RV
+
+clause #396  polarity=- (votes AGAINST RV)  weight=3  literals=2  conditions=2
+  train: coverage=0.27 prec=1.00 rec=0.34 | test: coverage=0.22 prec=1.00 rec=0.28
+  IF LV_ESV_idx > 27
+     AND RV_EDV ≤ 142
+  THEN -3 vote(s) for RV
+
+clause #282  polarity=- (votes AGAINST RV)  weight=3  literals=1  conditions=1
+  train: coverage=0.82 prec=0.96 rec=0.99 | test: coverage=0.66 prec=1.00 rec=0.82
+  IF RV_LV_ESV_ratio ≤ 1.84
+  THEN -3 vote(s) for RV
+
+clause #379  polarity=- (votes AGAINST RV)  weight=3  literals=3  conditions=3
+  train: coverage=0.10 prec=1.00 rec=0.12 | test: coverage=0.08 prec=1.00 rec=0.10
+  IF LV_ESV_idx > 65.9
+     AND RV_LV_EDV_ratio ≤ 1.01
+     AND Thick_max_ES ≤ 15.6
+  THEN -3 vote(s) for RV
+
+clause #207  polarity=- (votes AGAINST RV)  weight=2  literals=1  conditions=1
+  train: coverage=0.54 prec=0.98 rec=0.66 | test: coverage=0.58 prec=1.00 rec=0.72
+  IF MYO_mass_ED > 121
+  THEN -2 vote(s) for RV
+
+clause #357  polarity=- (votes AGAINST RV)  weight=2  literals=3  conditions=3
+  train: coverage=0.20 prec=1.00 rec=0.25 | test: coverage=0.36 prec=0.89 rec=0.40
+  IF BSA > 1.81
+     AND LV_EDV_idx > 85.1
+     AND LV_ESV > 53.2
+  THEN -2 vote(s) for RV
+
+clause #318  polarity=- (votes AGAINST RV)  weight=2  literals=1  conditions=1
+  train: coverage=0.46 prec=1.00 rec=0.57 | test: coverage=0.38 prec=1.00 rec=0.47
+  IF RV_LV_EDV_ratio ≤ 0.885
+  THEN -2 vote(s) for RV
+
+clause #328  polarity=- (votes AGAINST RV)  weight=2  literals=3  conditions=3
+  train: coverage=0.24 prec=1.00 rec=0.30 | test: coverage=0.28 prec=1.00 rec=0.35
+  IF MYO_mass_ED > 128
+     AND RV_EF ≤ 0.592
+     AND RV_LV_ESV_ratio ≤ 0.916
+  THEN -2 vote(s) for RV
+
+clause #202  polarity=- (votes AGAINST RV)  weight=1  literals=2  conditions=2
+  train: coverage=0.17 prec=1.00 rec=0.21 | test: coverage=0.18 prec=1.00 rec=0.23
+  IF BSA ≤ 1.96
+     AND LV_EDV > 195
+  THEN -1 vote(s) for RV
+
+clause #339  polarity=- (votes AGAINST RV)  weight=1  literals=2  conditions=2
+  train: coverage=0.18 prec=0.83 rec=0.19 | test: coverage=0.06 prec=1.00 rec=0.07
+  IF LV_EF ≤ 0.5
+     AND Thick_mean_ED ≤ 7.42
+  THEN -1 vote(s) for RV
+
+clause #335  polarity=- (votes AGAINST RV)  weight=1  literals=1  conditions=1
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF RV_LV_ESV_ratio ≤ 0.767
+  THEN -1 vote(s) for RV
+
+clause #323  polarity=- (votes AGAINST RV)  weight=1  literals=2  conditions=2
+  train: coverage=0.52 prec=0.98 rec=0.64 | test: coverage=0.44 prec=1.00 rec=0.55
+  IF LV_EDV_idx > 67.9
+     AND RV_LV_ESV_ratio ≤ 1.32
+  THEN -1 vote(s) for RV
+
+clause #345  polarity=- (votes AGAINST RV)  weight=1  literals=1  conditions=1
+  train: coverage=0.37 prec=1.00 rec=0.46 | test: coverage=0.40 prec=1.00 rec=0.50
+  IF RV_LV_ESV_ratio ≤ 0.767
+  THEN -1 vote(s) for RV
+

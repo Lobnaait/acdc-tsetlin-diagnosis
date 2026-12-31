@@ -1,0 +1,285 @@
+{
+  "model": "Random forest",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "optuna": "5.0.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "python": "3.13.18"
+  },
+  "config": {
+    "tuning": "optuna",
+    "n_trials": 30,
+    "n_startup_trials": 10,
+    "sampler": "TPESampler(seed)",
+    "pruner": "MedianPruner(n_warmup_steps=1)",
+    "objective": "smoothed 5-fold CV accuracy",
+    "folds": 5,
+    "n_sel_seeds": 2,
+    "smooth_halfwidth": 2,
+    "n_outer_runs": 3,
+    "n_cal_repeats": 3,
+    "n_runs": 10,
+    "n_boot": 2000,
+    "ece_bins": 10,
+    "seed": 42,
+    "std_convention": "ddof=1",
+    "model": "RandomForestClassifier",
+    "score": "log(predict_proba + 1e-6)"
+  },
+  "data": {
+    "train_csv": "features_training.csv",
+    "test_csv": "features_testing.csv",
+    "n_train": 100,
+    "n_test": 50,
+    "features": [
+      "W__RV_LV_ED",
+      "W__MYO_LV_ED",
+      "W__RV_LV_ES",
+      "W__MYO_LV_ES",
+      "W__EF_LV",
+      "W__EF_RV",
+      "W__weight",
+      "W__height",
+      "K__ES_MWT_mean_std",
+      "K__ES_MWT_std_std",
+      "K__ED_MWT_mean_std",
+      "K__ED_MWT_std_std",
+      "I__ED_LVM_max_thickness",
+      "I__ED_LVM_min_thickness",
+      "I__ED_LVM_std_thickness",
+      "I__ED_LVM_mean_thickness",
+      "I__ED_LVM_septum_std_thickness",
+      "I__ED_LVM_septum_mean_thickness",
+      "I__ED_RVC_mean_circularity",
+      "I__ED_RVC_max_circumference",
+      "I__ED_RVC_mean_circumference",
+      "I__ED_LVC_mean_circularity",
+      "I__ED_LVC_max_circumference",
+      "I__ED_LVC_mean_circumference",
+      "I__ED_RVC_size_apical",
+      "I__ED_RVC_volume_per_bsa",
+      "I__ED_LVM_volume_per_bsa",
+      "I__ED_LVC_volume_per_bsa",
+      "I__ES_LVM_max_thickness",
+      "I__ES_LVM_min_thickness",
+      "I__ES_LVM_std_thickness",
+      "I__ES_LVM_mean_thickness",
+      "I__ES_LVM_septum_std_thickness",
+      "I__ES_LVM_septum_mean_thickness",
+      "I__ES_RVC_mean_circularity",
+      "I__ES_RVC_max_circumference",
+      "I__ES_RVC_mean_circumference",
+      "I__ES_LVC_mean_circularity",
+      "I__ES_LVC_max_circumference",
+      "I__ES_LVC_mean_circumference",
+      "I__ES_RVC_size_apical",
+      "I__ES_RVC_volume_per_bsa",
+      "I__ES_LVC_volume_per_bsa"
+    ],
+    "dropped_features": [],
+    "missing_values_imputed": 0
+  },
+  "selection": {
+    "best_params": {
+      "n_estimators": 900,
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "max_features": "log2",
+      "epochs": 1
+    },
+    "best_epoch": 1,
+    "n_trials_pruned": 1,
+    "selection_cv_accuracy_biased": 0.9600000000000002,
+    "selection_cv_std": 0.04183300132670378
+  },
+  "nested_cv": {
+    "accuracy_mean": 0.95,
+    "accuracy_std": 0.03535533905932737,
+    "folds": [
+      {
+        "fold": 1,
+        "n_estimators": 1000,
+        "max_depth": 12,
+        "min_samples_leaf": 3,
+        "max_features": 0.5,
+        "epochs": 1,
+        "accuracy": 0.9499999999999998
+      },
+      {
+        "fold": 2,
+        "n_estimators": 200,
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "max_features": "log2",
+        "epochs": 1,
+        "accuracy": 0.9
+      },
+      {
+        "fold": 3,
+        "n_estimators": 800,
+        "max_depth": 5,
+        "min_samples_leaf": 8,
+        "max_features": "log2",
+        "epochs": 1,
+        "accuracy": 0.9499999999999998
+      },
+      {
+        "fold": 4,
+        "n_estimators": 100,
+        "max_depth": 8,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt",
+        "epochs": 1,
+        "accuracy": 0.9499999999999998
+      },
+      {
+        "fold": 5,
+        "n_estimators": 1000,
+        "max_depth": 12,
+        "min_samples_leaf": 3,
+        "max_features": "log2",
+        "epochs": 1,
+        "accuracy": 1.0
+      }
+    ]
+  },
+  "calibration": {
+    "temperature": 0.3195574043557745,
+    "oof_nll": 0.16389067937006602,
+    "oof_accuracy": 0.94
+  },
+  "test": {
+    "metrics_mean_std_over_seeds": {
+      "accuracy": {
+        "mean": 0.9200000000000002,
+        "std": 1.1702778228589004e-16
+      },
+      "macro_f1": {
+        "mean": 0.9191919191919192,
+        "std": 0.0
+      },
+      "ece": {
+        "mean": 0.05622900749355465,
+        "std": 0.015542080537832351
+      },
+      "brier": {
+        "mean": 0.11736200602573502,
+        "std": 0.0063715050101439
+      },
+      "nll": {
+        "mean": 0.2467395789806759,
+        "std": 0.009053172931113173
+      },
+      "ece_uncalibrated": {
+        "mean": 0.20563063505376283,
+        "std": 0.0015124567075238517
+      },
+      "brier_uncalibrated": {
+        "mean": 0.19687280702076249,
+        "std": 0.0022894301615727815
+      },
+      "nll_uncalibrated": {
+        "mean": 0.4154150492277352,
+        "std": 0.0038460922315476645
+      }
+    },
+    "accuracy_bootstrap_ci95": [
+      0.8400000000000001,
+      0.9800000000000001
+    ],
+    "macro_f1_bootstrap_ci95": [
+      0.835703781512605,
+      0.9814813555628199
+    ],
+    "per_class_recall": {
+      "DCM": {
+        "mean": 0.7,
+        "std": 0.0
+      },
+      "HCM": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "MINF": {
+        "mean": 0.9,
+        "std": 0.0
+      },
+      "NOR": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "RV": {
+        "mean": 1.0,
+        "std": 0.0
+      }
+    },
+    "mean_confusion_matrix": [
+      [
+        7.0,
+        0.0,
+        3.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        9.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0
+      ]
+    ],
+    "misclassified": [
+      [
+        101,
+        "DCM",
+        "100%"
+      ],
+      [
+        122,
+        "DCM",
+        "100%"
+      ],
+      [
+        135,
+        "MINF",
+        "100%"
+      ],
+      [
+        149,
+        "DCM",
+        "100%"
+      ]
+    ],
+    "representative_run": 1
+  },
+  "timings_s": {
+    "selection_s": 201.25081205368042,
+    "nested_s": 1109.3793268203735
+  }
+}

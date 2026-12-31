@@ -1,0 +1,1231 @@
+torchtsetlin - top 10 positive clauses (rules) per class, representative run 1
+prec = fraction of patients where the rule fires that belong to the class; rec = fraction of the class where the rule fires
+
+=== DCM ===
+clause #187  weight=12  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.56 < BSA ≤ 1.96
+     AND Height ≤ 180
+     AND 121 < LV_EDV ≤ 291
+     AND 98.9 < LV_EDV_idx ≤ 161
+     AND 0.15 < LV_EF ≤ 0.297
+     AND LV_ESV > 120
+     AND 65.9 < LV_ESV_idx ≤ 128
+     AND MYO_LV_ED_ratio ≤ 0.614
+     AND 0.714 < MYO_LV_ES_ratio ≤ 1.05
+     AND 112 < MYO_mass_ED ≤ 155
+     AND 67.3 < MYO_mass_idx ≤ 78.8
+     AND 73.2 < MYO_vol_ES ≤ 141
+     AND 104 < RV_EDV ≤ 161
+     AND 56.4 < RV_EDV_idx ≤ 96.5
+     AND 0.467 < RV_EF ≤ 0.634
+     AND 59.5 < RV_ESV ≤ 84.7
+     AND 18.2 < RV_ESV_idx ≤ 46.4
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED ≤ 11.1
+     AND Thick_max_ES ≤ 19.6
+     AND 7.03 < Thick_mean_ED ≤ 7.86
+     AND 9.42 < Thick_mean_ES ≤ 12.5
+     AND Thick_std_ED ≤ 0.889
+     AND 0.959 < Thick_std_ES ≤ 4.02
+     AND 54 < Weight ≤ 76
+  THEN DCM
+
+clause #23  weight=11  conditions=15  train prec=1.00 rec=0.15 | test prec=1.00 rec=0.10
+  IF BSA ≤ 1.86
+     AND LV_EDV_idx > 74.6
+     AND LV_ESV > 35.1
+     AND LV_ESV_idx > 30.9
+     AND MYO_vol_ES > 141
+     AND RV_EDV_idx ≤ 74.4
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND RV_LV_ESV_ratio ≤ 0.522
+     AND 12.2 < Thick_max_ED ≤ 21
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ED > 7.29
+     AND Thick_mean_ES ≤ 11
+     AND Thick_std_ED > 0.697
+     AND Thick_std_ES ≤ 3.23
+     AND Weight ≤ 76
+  THEN DCM
+
+clause #78  weight=11  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 1.72
+     AND Height ≤ 161
+     AND LV_EDV > 152
+     AND LV_EDV_idx > 98.9
+     AND LV_EF ≤ 0.297
+     AND LV_ESV > 69.8
+     AND LV_ESV_idx > 65.9
+     AND 0.562 < MYO_LV_ED_ratio ≤ 0.659
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND 112 < MYO_mass_ED ≤ 155
+     AND MYO_mass_idx > 63.1
+     AND 89.7 < MYO_vol_ES ≤ 154
+     AND 87.2 < RV_EDV ≤ 127
+     AND RV_EDV_idx ≤ 74.4
+     AND 0.393 < RV_EF ≤ 0.544
+     AND 40.9 < RV_ESV ≤ 66.3
+     AND 34.4 < RV_ESV_idx ≤ 38.8
+     AND RV_LV_EDV_ratio ≤ 0.835
+     AND RV_LV_ESV_ratio ≤ 0.522
+     AND Thick_max_ED ≤ 11.1
+     AND Thick_max_ES ≤ 17.7
+     AND 7.03 < Thick_mean_ED ≤ 7.29
+     AND 8.84 < Thick_mean_ES ≤ 10.4
+     AND 0.565 < Thick_std_ED ≤ 0.889
+     AND 1.3 < Thick_std_ES ≤ 2.09
+     AND Weight ≤ 59
+  THEN DCM
+
+clause #12  weight=10  conditions=18  train prec=1.00 rec=0.10 | test prec=1.00 rec=0.10
+  IF BSA > 1.81
+     AND Height ≤ 184
+     AND LV_EDV > 195
+     AND LV_EDV_idx > 62.2
+     AND LV_EF ≤ 0.55
+     AND LV_ESV > 92.2
+     AND MYO_LV_ED_ratio > 0.523
+     AND MYO_mass_idx > 38
+     AND MYO_vol_ES > 73.2
+     AND RV_EDV > 127
+     AND 56.4 < RV_EDV_idx ≤ 78.9
+     AND RV_EF ≤ 0.498
+     AND RV_ESV > 84.7
+     AND RV_ESV_idx > 34.4
+     AND RV_LV_EDV_ratio ≤ 1.11
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED ≤ 14.7
+     AND Thick_max_ES ≤ 19.6
+  THEN DCM
+
+clause #77  weight=10  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 1.62
+     AND Height ≤ 159
+     AND 152 < LV_EDV ≤ 226
+     AND 98.9 < LV_EDV_idx ≤ 127
+     AND LV_EF ≤ 0.391
+     AND LV_ESV > 120
+     AND 65.9 < LV_ESV_idx ≤ 91.5
+     AND 0.562 < MYO_LV_ED_ratio ≤ 0.614
+     AND 0.901 < MYO_LV_ES_ratio ≤ 1.05
+     AND 112 < MYO_mass_ED ≤ 121
+     AND 73.7 < MYO_mass_idx ≤ 78.8
+     AND 122 < MYO_vol_ES ≤ 141
+     AND 104 < RV_EDV ≤ 112
+     AND 63.2 < RV_EDV_idx ≤ 74.4
+     AND 0.467 < RV_EF ≤ 0.498
+     AND 59.5 < RV_ESV ≤ 66.3
+     AND 34.4 < RV_ESV_idx ≤ 38.8
+     AND 0.48 < RV_LV_EDV_ratio ≤ 0.67
+     AND 0.305 < RV_LV_ESV_ratio ≤ 0.522
+     AND Thick_max_ED ≤ 11.5
+     AND 16.3 < Thick_max_ES ≤ 17.2
+     AND Thick_mean_ED ≤ 7.68
+     AND 10 < Thick_mean_ES ≤ 11
+     AND 0.697 < Thick_std_ED ≤ 0.79
+     AND 1.82 < Thick_std_ES ≤ 2.79
+     AND 54 < Weight ≤ 59
+  THEN DCM
+
+clause #105  weight=10  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 2.02
+     AND Height ≤ 161
+     AND LV_EDV > 161
+     AND 85.1 < LV_EDV_idx ≤ 127
+     AND LV_EF ≤ 0.297
+     AND 120 < LV_ESV ≤ 233
+     AND LV_ESV_idx > 65.9
+     AND MYO_LV_ED_ratio ≤ 0.659
+     AND MYO_LV_ES_ratio ≤ 1.05
+     AND 82.2 < MYO_mass_ED ≤ 121
+     AND 73.7 < MYO_mass_idx ≤ 78.8
+     AND 132 < MYO_vol_ES ≤ 154
+     AND 104 < RV_EDV ≤ 112
+     AND 66.8 < RV_EDV_idx ≤ 74.4
+     AND 0.467 < RV_EF ≤ 0.544
+     AND 52.7 < RV_ESV ≤ 99.6
+     AND 31.9 < RV_ESV_idx ≤ 94.4
+     AND 0.48 < RV_LV_EDV_ratio ≤ 0.67
+     AND 0.305 < RV_LV_ESV_ratio ≤ 0.632
+     AND Thick_max_ED ≤ 13.5
+     AND 13.7 < Thick_max_ES ≤ 17.7
+     AND 7.03 < Thick_mean_ED ≤ 7.42
+     AND 8.84 < Thick_mean_ES ≤ 10.4
+     AND 0.697 < Thick_std_ED ≤ 0.79
+     AND 0.959 < Thick_std_ES ≤ 2.09
+     AND 54 < Weight ≤ 74
+  THEN DCM
+
+clause #129  weight=10  conditions=20  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA > 1.62
+     AND Height ≤ 184
+     AND LV_EDV_idx > 80.7
+     AND LV_EF ≤ 0.244
+     AND LV_ESV > 69.8
+     AND LV_ESV_idx > 91.5
+     AND MYO_LV_ED_ratio ≤ 0.744
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND MYO_mass_ED > 139
+     AND MYO_mass_idx > 63.1
+     AND RV_EDV > 127
+     AND RV_ESV > 40.9
+     AND RV_ESV_idx ≤ 31.9
+     AND RV_LV_EDV_ratio ≤ 0.885
+     AND RV_LV_ESV_ratio ≤ 0.632
+     AND Thick_max_ES ≤ 19.6
+     AND Thick_mean_ED > 7.68
+     AND Thick_mean_ES > 10
+     AND Thick_std_ES ≤ 2.79
+     AND Weight > 80
+  THEN DCM
+
+clause #146  weight=10  conditions=18  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA ≤ 1.88
+     AND Height ≤ 177
+     AND LV_EDV > 161
+     AND LV_EF ≤ 0.391
+     AND 28.6 < LV_ESV ≤ 233
+     AND LV_ESV_idx > 91.5
+     AND 0.523 < MYO_LV_ED_ratio ≤ 0.999
+     AND MYO_LV_ES_ratio ≤ 1.05
+     AND MYO_mass_ED > 128
+     AND MYO_vol_ES > 102
+     AND RV_ESV ≤ 99.6
+     AND RV_LV_EDV_ratio ≤ 1.37
+     AND RV_LV_ESV_ratio ≤ 0.916
+     AND 11.1 < Thick_max_ED ≤ 21
+     AND Thick_mean_ES ≤ 18.4
+     AND 1.02 < Thick_std_ED ≤ 1.26
+     AND Thick_std_ES ≤ 3.23
+     AND 54 < Weight ≤ 76
+  THEN DCM
+
+clause #158  weight=10  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.56 < BSA ≤ 1.81
+     AND Height ≤ 159
+     AND LV_EDV > 161
+     AND 98.9 < LV_EDV_idx ≤ 161
+     AND LV_EF ≤ 0.297
+     AND 92.2 < LV_ESV ≤ 185
+     AND LV_ESV_idx > 52
+     AND 0.562 < MYO_LV_ED_ratio ≤ 0.614
+     AND MYO_LV_ES_ratio ≤ 1.05
+     AND 82.2 < MYO_mass_ED ≤ 121
+     AND MYO_mass_idx > 67.3
+     AND 122 < MYO_vol_ES ≤ 141
+     AND RV_EDV ≤ 127
+     AND 63.2 < RV_EDV_idx ≤ 96.5
+     AND 0.442 < RV_EF ≤ 0.634
+     AND 59.5 < RV_ESV ≤ 75.5
+     AND 34.4 < RV_ESV_idx ≤ 38.8
+     AND 0.48 < RV_LV_EDV_ratio ≤ 0.835
+     AND 0.305 < RV_LV_ESV_ratio ≤ 0.522
+     AND Thick_max_ED ≤ 11.5
+     AND 15.6 < Thick_max_ES ≤ 17.2
+     AND 6.35 < Thick_mean_ED ≤ 7.29
+     AND Thick_mean_ES ≤ 11.6
+     AND 0.697 < Thick_std_ED ≤ 1.02
+     AND 1.82 < Thick_std_ES ≤ 2.09
+     AND 54 < Weight ≤ 91
+  THEN DCM
+
+clause #31  weight=9  conditions=14  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF Height > 159
+     AND LV_EDV ≤ 291
+     AND LV_EDV_idx > 48.1
+     AND MYO_LV_ES_ratio ≤ 5.31
+     AND MYO_mass_ED > 97.2
+     AND MYO_mass_idx > 38
+     AND RV_EDV > 87.2
+     AND RV_EF ≤ 0.442
+     AND RV_ESV_idx > 58.2
+     AND RV_LV_ESV_ratio ≤ 0.767
+     AND Thick_max_ED ≤ 14.7
+     AND Thick_mean_ED > 7.68
+     AND Thick_std_ES ≤ 2.09
+     AND Weight ≤ 82
+  THEN DCM
+
+=== HCM ===
+clause #149  weight=11  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.88 < BSA ≤ 2.21
+     AND 168 < Height ≤ 172
+     AND 77 < LV_EDV ≤ 121
+     AND LV_EDV_idx ≤ 55.2
+     AND 0.644 < LV_EF ≤ 0.696
+     AND 28.6 < LV_ESV ≤ 35.1
+     AND 17.8 < LV_ESV_idx ≤ 27
+     AND 0.835 < MYO_LV_ED_ratio ≤ 0.999
+     AND 2.93 < MYO_LV_ES_ratio ≤ 5.31
+     AND 97.2 < MYO_mass_ED ≤ 121
+     AND 51.1 < MYO_mass_idx ≤ 63.1
+     AND 154 < MYO_vol_ES ≤ 165
+     AND 112 < RV_EDV ≤ 161
+     AND 63.2 < RV_EDV_idx ≤ 74.4
+     AND 0.634 < RV_EF ≤ 0.671
+     AND 40.9 < RV_ESV ≤ 52.7
+     AND 18.2 < RV_ESV_idx ≤ 27
+     AND 1.11 < RV_LV_EDV_ratio ≤ 1.37
+     AND 1.32 < RV_LV_ESV_ratio ≤ 1.6
+     AND 14.7 < Thick_max_ED ≤ 17.6
+     AND Thick_max_ES > 24.8
+     AND 8.61 < Thick_mean_ED ≤ 9.3
+     AND 13.8 < Thick_mean_ES ≤ 18.4
+     AND 1.71 < Thick_std_ED ≤ 2.13
+     AND 2.09 < Thick_std_ES ≤ 3.23
+     AND 76 < Weight ≤ 80
+  THEN HCM
+
+clause #113  weight=10  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.56 < BSA ≤ 1.81
+     AND Height ≤ 180
+     AND LV_EDV > 135
+     AND LV_EDV_idx > 67.9
+     AND 0.297 < LV_EF ≤ 0.696
+     AND 35.1 < LV_ESV ≤ 185
+     AND 27 < LV_ESV_idx ≤ 91.5
+     AND MYO_LV_ED_ratio > 0.835
+     AND 2.2 < MYO_LV_ES_ratio ≤ 5.31
+     AND MYO_mass_ED > 97.2
+     AND MYO_mass_idx > 63.1
+     AND MYO_vol_ES > 122
+     AND 104 < RV_EDV ≤ 170
+     AND 49.7 < RV_EDV_idx ≤ 66.8
+     AND RV_EF > 0.393
+     AND 40.9 < RV_ESV ≤ 66.3
+     AND 27 < RV_ESV_idx ≤ 94.4
+     AND RV_LV_EDV_ratio ≤ 1.37
+     AND RV_LV_ESV_ratio > 0.767
+     AND Thick_max_ED > 13.3
+     AND Thick_max_ES > 21.9
+     AND Thick_mean_ED > 7.42
+     AND Thick_mean_ES > 11.6
+     AND Thick_std_ED > 1.43
+     AND Thick_std_ES > 0.959
+     AND Weight > 54
+  THEN HCM
+
+clause #62  weight=9  conditions=21  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA > 1.72
+     AND 159 < Height ≤ 175
+     AND 77 < LV_EDV ≤ 226
+     AND LV_EF > 0.5
+     AND LV_ESV ≤ 92.2
+     AND MYO_LV_ED_ratio > 0.774
+     AND MYO_LV_ES_ratio ≤ 5.31
+     AND 139 < MYO_mass_ED ≤ 201
+     AND 55.7 < MYO_mass_idx ≤ 94.9
+     AND MYO_vol_ES > 141
+     AND RV_EDV ≤ 161
+     AND 49.7 < RV_EDV_idx ≤ 110
+     AND RV_EF > 0.634
+     AND RV_ESV > 40.9
+     AND 18.2 < RV_ESV_idx ≤ 38.8
+     AND RV_LV_EDV_ratio ≤ 1.11
+     AND Thick_max_ED > 13.3
+     AND Thick_max_ES > 21.9
+     AND Thick_std_ED > 0.889
+     AND Thick_std_ES > 1.13
+     AND Weight > 70
+  THEN HCM
+
+clause #66  weight=9  conditions=24  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA > 1.56
+     AND Height ≤ 177
+     AND LV_EDV ≤ 226
+     AND LV_EDV_idx ≤ 74.6
+     AND LV_EF > 0.586
+     AND LV_ESV ≤ 35.1
+     AND LV_ESV_idx ≤ 37.6
+     AND MYO_LV_ED_ratio > 0.71
+     AND MYO_LV_ES_ratio > 2.2
+     AND 97.2 < MYO_mass_ED ≤ 201
+     AND 55.7 < MYO_mass_idx ≤ 108
+     AND 154 < MYO_vol_ES ≤ 184
+     AND RV_EDV_idx ≤ 74.4
+     AND RV_EF > 0.467
+     AND 18.2 < RV_ESV_idx ≤ 34.4
+     AND 0.885 < RV_LV_EDV_ratio ≤ 1.8
+     AND 0.767 < RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_max_ED > 14.7
+     AND Thick_max_ES > 21.9
+     AND Thick_mean_ED > 7.86
+     AND Thick_mean_ES > 11.6
+     AND 1.43 < Thick_std_ED ≤ 2.13
+     AND Thick_std_ES > 1.3
+     AND Weight > 54
+  THEN HCM
+
+clause #102  weight=9  conditions=24  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA > 1.56
+     AND Height ≤ 177
+     AND 77 < LV_EDV ≤ 161
+     AND 74.6 < LV_EDV_idx ≤ 127
+     AND LV_EF > 0.5
+     AND 35.1 < LV_ESV ≤ 120
+     AND LV_ESV_idx ≤ 65.9
+     AND MYO_LV_ED_ratio > 0.71
+     AND MYO_LV_ES_ratio > 1.51
+     AND MYO_mass_ED > 97.2
+     AND MYO_vol_ES > 141
+     AND RV_EDV ≤ 142
+     AND RV_EDV_idx ≤ 74.4
+     AND RV_EF ≤ 0.634
+     AND RV_ESV ≤ 59.5
+     AND RV_ESV_idx ≤ 70.1
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED > 14.7
+     AND Thick_max_ES > 24.8
+     AND Thick_mean_ED > 7.86
+     AND Thick_mean_ES > 8.23
+     AND Thick_std_ED > 1.43
+     AND Thick_std_ES > 1.58
+     AND Weight > 54
+  THEN HCM
+
+clause #198  weight=9  conditions=25  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 1.62
+     AND Height ≤ 165
+     AND 135 < LV_EDV ≤ 152
+     AND 74.6 < LV_EDV_idx ≤ 127
+     AND 0.391 < LV_EF ≤ 0.644
+     AND LV_ESV > 35.1
+     AND 37.6 < LV_ESV_idx ≤ 52
+     AND 0.835 < MYO_LV_ED_ratio ≤ 1.36
+     AND 1.51 < MYO_LV_ES_ratio ≤ 5.31
+     AND 121 < MYO_mass_ED ≤ 201
+     AND MYO_mass_idx > 67.3
+     AND MYO_vol_ES > 154
+     AND 87.2 < RV_EDV ≤ 112
+     AND RV_EDV_idx ≤ 74.4
+     AND 0.393 < RV_EF ≤ 0.592
+     AND 52.7 < RV_ESV ≤ 66.3
+     AND RV_ESV_idx ≤ 46.4
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND Thick_max_ED > 21
+     AND Thick_max_ES > 21.9
+     AND Thick_mean_ED > 8.61
+     AND 12.5 < Thick_mean_ES ≤ 13.8
+     AND 1.43 < Thick_std_ED ≤ 2.13
+     AND 1.58 < Thick_std_ES ≤ 2.79
+     AND Weight ≤ 70
+  THEN HCM
+
+clause #20  weight=8  conditions=24  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA > 1.56
+     AND Height ≤ 172
+     AND 77 < LV_EDV ≤ 291
+     AND LV_EDV_idx > 62.2
+     AND 0.5 < LV_EF ≤ 0.586
+     AND LV_ESV > 28.6
+     AND LV_ESV_idx ≤ 52
+     AND MYO_LV_ED_ratio > 0.999
+     AND MYO_LV_ES_ratio > 1.51
+     AND MYO_mass_ED > 121
+     AND MYO_mass_idx > 73.7
+     AND 154 < MYO_vol_ES ≤ 184
+     AND RV_EDV_idx ≤ 74.4
+     AND 0.29 < RV_EF ≤ 0.671
+     AND RV_ESV ≤ 66.3
+     AND RV_LV_EDV_ratio ≤ 1.11
+     AND RV_LV_ESV_ratio > 0.522
+     AND Thick_max_ED > 14
+     AND Thick_max_ES > 17.2
+     AND Thick_mean_ED > 8.17
+     AND Thick_mean_ES > 10.4
+     AND Thick_std_ED > 1.43
+     AND Thick_std_ES > 1.82
+     AND Weight ≤ 97
+  THEN HCM
+
+clause #30  weight=8  conditions=24  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA > 1.56
+     AND 121 < LV_EDV ≤ 226
+     AND 62.2 < LV_EDV_idx ≤ 98.9
+     AND 0.244 < LV_EF ≤ 0.55
+     AND LV_ESV > 61.8
+     AND LV_ESV_idx ≤ 52
+     AND MYO_LV_ED_ratio > 0.835
+     AND MYO_mass_ED > 139
+     AND MYO_mass_idx > 73.7
+     AND MYO_vol_ES > 141
+     AND 87.2 < RV_EDV ≤ 161
+     AND 56.4 < RV_EDV_idx ≤ 74.4
+     AND RV_EF ≤ 0.671
+     AND 32.9 < RV_ESV ≤ 130
+     AND RV_ESV_idx > 24.1
+     AND 0.48 < RV_LV_EDV_ratio ≤ 1.01
+     AND 0.767 < RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED > 17.6
+     AND Thick_max_ES > 21.9
+     AND Thick_mean_ED > 8.61
+     AND Thick_mean_ES > 12.5
+     AND Thick_std_ED > 1.43
+     AND Thick_std_ES > 1.58
+     AND Weight > 54
+  THEN HCM
+
+clause #72  weight=8  conditions=20  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA ≤ 1.62
+     AND Height ≤ 168
+     AND 121 < LV_EDV ≤ 195
+     AND 55.2 < LV_EDV_idx ≤ 127
+     AND LV_EF > 0.297
+     AND MYO_LV_ED_ratio > 0.999
+     AND MYO_LV_ES_ratio > 2.2
+     AND MYO_mass_ED > 112
+     AND MYO_mass_idx > 63.1
+     AND 154 < MYO_vol_ES ≤ 215
+     AND 104 < RV_EDV ≤ 161
+     AND RV_EDV_idx ≤ 83.9
+     AND 40.9 < RV_ESV ≤ 66.3
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND RV_LV_ESV_ratio > 0.767
+     AND Thick_max_ED > 14.7
+     AND Thick_max_ES > 19.6
+     AND Thick_mean_ES > 10
+     AND 0.959 < Thick_std_ES ≤ 4.02
+     AND Weight ≤ 59
+  THEN HCM
+
+clause #87  weight=8  conditions=23  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF Height ≤ 175
+     AND LV_EDV_idx ≤ 85.1
+     AND LV_EF > 0.5
+     AND LV_ESV ≤ 233
+     AND LV_ESV_idx ≤ 30.9
+     AND MYO_LV_ED_ratio > 0.659
+     AND MYO_LV_ES_ratio > 1.86
+     AND MYO_mass_ED > 97.2
+     AND MYO_mass_idx > 55.7
+     AND 141 < MYO_vol_ES ≤ 215
+     AND RV_EDV ≤ 127
+     AND 49.7 < RV_EDV_idx ≤ 130
+     AND RV_EF > 0.544
+     AND RV_ESV ≤ 84.7
+     AND RV_ESV_idx ≤ 34.4
+     AND 0.67 < RV_LV_EDV_ratio ≤ 1.37
+     AND 0.632 < RV_LV_ESV_ratio ≤ 1.32
+     AND Thick_max_ED > 17.6
+     AND Thick_max_ES > 24.8
+     AND Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES > 8.84
+     AND Thick_std_ES > 1.13
+     AND Weight > 59
+  THEN HCM
+
+=== MINF ===
+clause #38  weight=13  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.81 < BSA ≤ 1.88
+     AND 170 < Height ≤ 184
+     AND 161 < LV_EDV ≤ 226
+     AND 80.7 < LV_EDV_idx ≤ 127
+     AND 0.244 < LV_EF ≤ 0.391
+     AND 92.2 < LV_ESV ≤ 233
+     AND 65.9 < LV_ESV_idx ≤ 91.5
+     AND MYO_LV_ED_ratio ≤ 0.523
+     AND 0.714 < MYO_LV_ES_ratio ≤ 1.29
+     AND 82.2 < MYO_mass_ED ≤ 128
+     AND 51.1 < MYO_mass_idx ≤ 78.8
+     AND 122 < MYO_vol_ES ≤ 141
+     AND 112 < RV_EDV ≤ 161
+     AND 74.4 < RV_EDV_idx ≤ 130
+     AND 0.393 < RV_EF ≤ 0.671
+     AND 75.5 < RV_ESV ≤ 84.7
+     AND 31.9 < RV_ESV_idx ≤ 58.2
+     AND 0.67 < RV_LV_EDV_ratio ≤ 0.835
+     AND RV_LV_ESV_ratio ≤ 0.767
+     AND 11.5 < Thick_max_ED ≤ 21
+     AND 15.6 < Thick_max_ES ≤ 17.7
+     AND 7.03 < Thick_mean_ED ≤ 7.68
+     AND 8.23 < Thick_mean_ES ≤ 11
+     AND 0.697 < Thick_std_ED ≤ 1.71
+     AND 0.803 < Thick_std_ES ≤ 3.23
+     AND Weight ≤ 70
+  THEN MINF
+
+clause #89  weight=13  conditions=23  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA ≤ 1.88
+     AND 161 < Height ≤ 172
+     AND LV_EDV_idx > 62.2
+     AND LV_EF ≤ 0.55
+     AND 92.2 < LV_ESV ≤ 233
+     AND LV_ESV_idx > 23.1
+     AND 0.523 < MYO_LV_ED_ratio ≤ 0.562
+     AND MYO_LV_ES_ratio ≤ 2.63
+     AND MYO_mass_ED ≤ 173
+     AND MYO_mass_idx > 55.7
+     AND 89.7 < MYO_vol_ES ≤ 165
+     AND 87.2 < RV_EDV ≤ 112
+     AND RV_EDV_idx ≤ 110
+     AND RV_EF > 0.498
+     AND RV_ESV ≤ 84.7
+     AND RV_ESV_idx ≤ 34.4
+     AND RV_LV_EDV_ratio ≤ 0.67
+     AND RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_max_ED ≤ 14.7
+     AND 6.35 < Thick_mean_ED ≤ 8.61
+     AND 0.565 < Thick_std_ED ≤ 1.02
+     AND 0.959 < Thick_std_ES ≤ 1.82
+     AND Weight ≤ 74
+  THEN MINF
+
+clause #93  weight=13  conditions=22  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF BSA ≤ 2.09
+     AND 77 < LV_EDV ≤ 152
+     AND LV_EDV_idx ≤ 98.9
+     AND 0.297 < LV_EF ≤ 0.391
+     AND 44.3 < LV_ESV ≤ 233
+     AND LV_ESV_idx > 17.8
+     AND 0.523 < MYO_LV_ED_ratio ≤ 0.999
+     AND 0.901 < MYO_LV_ES_ratio ≤ 2.93
+     AND 38 < MYO_mass_idx ≤ 73.7
+     AND MYO_vol_ES ≤ 154
+     AND RV_EDV ≤ 180
+     AND RV_EDV_idx ≤ 63.2
+     AND 0.393 < RV_EF ≤ 0.634
+     AND RV_ESV ≤ 84.7
+     AND RV_LV_EDV_ratio ≤ 1.37
+     AND 0.305 < RV_LV_ESV_ratio ≤ 0.767
+     AND 12.7 < Thick_max_ED ≤ 21
+     AND Thick_max_ES ≤ 19.6
+     AND 7.03 < Thick_mean_ED ≤ 10.7
+     AND Thick_mean_ES ≤ 12.5
+     AND 1.02 < Thick_std_ED ≤ 2.13
+     AND Thick_std_ES > 1.3
+  THEN MINF
+
+clause #168  weight=13  conditions=21  train prec=1.00 rec=0.15 | test prec=0.50 rec=0.10
+  IF BSA ≤ 2.21
+     AND Height > 161
+     AND LV_EDV > 77
+     AND LV_EDV_idx ≤ 127
+     AND LV_EF > 0.244
+     AND LV_ESV > 61.8
+     AND 37.6 < LV_ESV_idx ≤ 91.5
+     AND MYO_LV_ES_ratio ≤ 1.51
+     AND MYO_mass_ED ≤ 139
+     AND MYO_mass_idx ≤ 108
+     AND RV_EDV ≤ 194
+     AND 49.7 < RV_EDV_idx ≤ 96.5
+     AND 0.29 < RV_EF ≤ 0.634
+     AND RV_ESV ≤ 84.7
+     AND RV_ESV_idx ≤ 70.1
+     AND RV_LV_EDV_ratio ≤ 1.2
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_max_ED ≤ 14.7
+     AND 6.35 < Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES ≤ 11
+     AND Thick_std_ED > 0.697
+  THEN MINF
+
+clause #7  weight=12  conditions=20  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF 1.56 < BSA ≤ 1.96
+     AND Height ≤ 177
+     AND LV_EDV > 146
+     AND 80.7 < LV_EDV_idx ≤ 127
+     AND LV_EF ≤ 0.391
+     AND 92.2 < LV_ESV ≤ 185
+     AND LV_ESV_idx > 37.6
+     AND MYO_LV_ED_ratio ≤ 0.999
+     AND 0.714 < MYO_LV_ES_ratio ≤ 1.51
+     AND MYO_mass_ED ≤ 139
+     AND 73.2 < MYO_vol_ES ≤ 215
+     AND 56.4 < RV_EDV_idx ≤ 110
+     AND RV_ESV > 52.7
+     AND RV_LV_EDV_ratio ≤ 1.01
+     AND RV_LV_ESV_ratio ≤ 0.632
+     AND Thick_max_ES ≤ 18.7
+     AND 7.03 < Thick_mean_ED ≤ 7.68
+     AND Thick_mean_ES ≤ 9.42
+     AND Thick_std_ED ≤ 1.43
+     AND Weight > 59
+  THEN MINF
+
+clause #35  weight=12  conditions=24  train prec=0.75 rec=0.15 | test prec=nan rec=0.00
+  IF BSA ≤ 2.09
+     AND Height ≤ 168
+     AND LV_EDV ≤ 195
+     AND 80.7 < LV_EDV_idx ≤ 127
+     AND LV_EF ≤ 0.391
+     AND LV_ESV > 92.2
+     AND LV_ESV_idx > 37.6
+     AND MYO_LV_ED_ratio > 0.523
+     AND MYO_LV_ES_ratio ≤ 1.29
+     AND MYO_mass_ED ≤ 128
+     AND MYO_mass_idx > 51.1
+     AND 102 < MYO_vol_ES ≤ 184
+     AND RV_EDV ≤ 170
+     AND RV_EDV_idx ≤ 110
+     AND RV_EF > 0.393
+     AND RV_ESV ≤ 99.6
+     AND RV_LV_EDV_ratio ≤ 1.8
+     AND RV_LV_ESV_ratio ≤ 0.916
+     AND Thick_max_ED ≤ 17.6
+     AND Thick_max_ES > 15.6
+     AND Thick_mean_ED ≤ 7.68
+     AND Thick_mean_ES ≤ 11.6
+     AND 1.3 < Thick_std_ES ≤ 4.02
+     AND Weight ≤ 91
+  THEN MINF
+
+clause #43  weight=12  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 1.86
+     AND Height ≤ 177
+     AND 161 < LV_EDV ≤ 291
+     AND LV_EDV_idx > 85.1
+     AND 0.15 < LV_EF ≤ 0.586
+     AND 92.2 < LV_ESV ≤ 233
+     AND LV_ESV_idx > 65.9
+     AND MYO_LV_ED_ratio ≤ 0.562
+     AND 0.714 < MYO_LV_ES_ratio ≤ 1.29
+     AND 121 < MYO_mass_ED ≤ 155
+     AND MYO_mass_idx > 63.1
+     AND 102 < MYO_vol_ES ≤ 184
+     AND 87.2 < RV_EDV ≤ 104
+     AND 49.7 < RV_EDV_idx ≤ 63.2
+     AND RV_EF > 0.442
+     AND RV_ESV ≤ 99.6
+     AND RV_ESV_idx ≤ 58.2
+     AND RV_LV_EDV_ratio ≤ 0.755
+     AND RV_LV_ESV_ratio ≤ 0.767
+     AND Thick_max_ED ≤ 14.7
+     AND Thick_max_ES ≤ 21.9
+     AND 6.35 < Thick_mean_ED ≤ 7.42
+     AND 8.23 < Thick_mean_ES ≤ 10
+     AND Thick_std_ED ≤ 1.14
+     AND Thick_std_ES ≤ 1.13
+     AND Weight ≤ 80
+  THEN MINF
+
+clause #67  weight=12  conditions=15  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF 159 < Height ≤ 180
+     AND LV_EDV > 152
+     AND LV_EDV_idx ≤ 161
+     AND LV_EF ≤ 0.696
+     AND LV_ESV_idx > 37.6
+     AND MYO_LV_ED_ratio > 0.562
+     AND MYO_mass_ED > 82.2
+     AND MYO_mass_idx ≤ 73.7
+     AND RV_EF > 0.498
+     AND RV_ESV ≤ 66.3
+     AND RV_ESV_idx ≤ 38.8
+     AND Thick_max_ES > 16.3
+     AND Thick_mean_ED > 6.35
+     AND Thick_mean_ES > 8.84
+     AND Thick_std_ED > 1.02
+  THEN MINF
+
+clause #87  weight=12  conditions=19  train prec=1.00 rec=0.10 | test prec=1.00 rec=0.30
+  IF BSA > 1.56
+     AND Height > 159
+     AND LV_EF ≤ 0.5
+     AND 53.2 < LV_ESV ≤ 233
+     AND 37.6 < LV_ESV_idx ≤ 91.5
+     AND MYO_LV_ES_ratio ≤ 2.2
+     AND MYO_mass_ED ≤ 173
+     AND 102 < MYO_vol_ES ≤ 184
+     AND RV_EDV ≤ 161
+     AND RV_EDV_idx > 56.4
+     AND 0.204 < RV_EF ≤ 0.634
+     AND RV_ESV > 52.7
+     AND RV_ESV_idx ≤ 58.2
+     AND RV_LV_EDV_ratio > 0.67
+     AND RV_LV_ESV_ratio ≤ 1.1
+     AND Thick_mean_ED ≤ 8.61
+     AND Thick_mean_ES > 8.23
+     AND Thick_std_ED > 0.565
+     AND Weight ≤ 80
+  THEN MINF
+
+clause #91  weight=12  conditions=22  train prec=1.00 rec=0.10 | test prec=nan rec=0.00
+  IF 1.62 < BSA ≤ 2.02
+     AND Height ≤ 184
+     AND 152 < LV_EDV ≤ 226
+     AND 67.9 < LV_EDV_idx ≤ 127
+     AND LV_EF ≤ 0.5
+     AND 28.6 < LV_ESV ≤ 233
+     AND LV_ESV_idx > 17.8
+     AND MYO_LV_ED_ratio ≤ 0.659
+     AND MYO_LV_ES_ratio ≤ 2.2
+     AND MYO_mass_ED ≤ 155
+     AND 55.7 < MYO_mass_idx ≤ 78.8
+     AND MYO_vol_ES > 73.2
+     AND RV_EDV ≤ 241
+     AND RV_EDV_idx ≤ 110
+     AND RV_EF ≤ 0.544
+     AND 0.305 < RV_LV_ESV_ratio ≤ 1.32
+     AND Thick_max_ED > 11.1
+     AND 13.7 < Thick_max_ES ≤ 28.8
+     AND Thick_mean_ED ≤ 8.61
+     AND 8.23 < Thick_mean_ES ≤ 10.4
+     AND Thick_std_ES ≤ 3.23
+     AND Weight ≤ 97
+  THEN MINF
+
+=== NOR ===
+clause #38  weight=15  conditions=25  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 2.02
+     AND LV_EDV ≤ 146
+     AND 48.1 < LV_EDV_idx ≤ 62.2
+     AND 0.5 < LV_EF ≤ 0.644
+     AND 28.6 < LV_ESV ≤ 53.2
+     AND 19.8 < LV_ESV_idx ≤ 27
+     AND 0.835 < MYO_LV_ED_ratio ≤ 0.999
+     AND 1.86 < MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_ED ≤ 121
+     AND 38 < MYO_mass_idx ≤ 63.1
+     AND MYO_vol_ES ≤ 141
+     AND RV_EDV ≤ 127
+     AND RV_EDV_idx ≤ 78.9
+     AND 0.498 < RV_EF ≤ 0.671
+     AND RV_ESV ≤ 84.7
+     AND 18.2 < RV_ESV_idx ≤ 31.9
+     AND 0.885 < RV_LV_EDV_ratio ≤ 1.2
+     AND 0.767 < RV_LV_ESV_ratio ≤ 1.32
+     AND Thick_max_ED > 11.5
+     AND Thick_max_ES ≤ 21.9
+     AND 7.42 < Thick_mean_ED ≤ 8.17
+     AND 11.6 < Thick_mean_ES ≤ 13.8
+     AND 0.79 < Thick_std_ED ≤ 1.43
+     AND Thick_std_ES > 1.3
+     AND 64 < Weight ≤ 80
+  THEN NOR
+
+clause #24  weight=13  conditions=21  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF BSA > 1.56
+     AND Height > 168
+     AND 77 < LV_EDV ≤ 195
+     AND 55.2 < LV_EDV_idx ≤ 80.7
+     AND LV_EF > 0.391
+     AND 28.6 < LV_ESV ≤ 233
+     AND LV_ESV_idx ≤ 91.5
+     AND MYO_LV_ED_ratio > 0.523
+     AND 1.29 < MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_ED > 64.1
+     AND 44.9 < MYO_mass_idx ≤ 78.8
+     AND MYO_vol_ES ≤ 154
+     AND RV_EDV > 104
+     AND RV_EDV_idx > 56.4
+     AND 59.5 < RV_ESV ≤ 75.5
+     AND 27 < RV_ESV_idx ≤ 58.2
+     AND 1.11 < RV_LV_EDV_ratio ≤ 1.8
+     AND RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_max_ED ≤ 14
+     AND 6.35 < Thick_mean_ED ≤ 10.7
+     AND 8.84 < Thick_mean_ES ≤ 18.4
+  THEN NOR
+
+clause #135  weight=13  conditions=19  train prec=1.00 rec=0.25 | test prec=nan rec=0.00
+  IF BSA > 1.81
+     AND LV_EDV_idx ≤ 98.9
+     AND 44.3 < LV_ESV ≤ 92.2
+     AND 19.8 < LV_ESV_idx ≤ 65.9
+     AND 1.29 < MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_ED > 64.1
+     AND 112 < RV_EDV ≤ 194
+     AND RV_EDV_idx ≤ 110
+     AND 0.393 < RV_EF ≤ 0.592
+     AND 52.7 < RV_ESV ≤ 99.6
+     AND RV_ESV_idx ≤ 46.4
+     AND RV_LV_EDV_ratio > 0.885
+     AND RV_LV_ESV_ratio > 1.1
+     AND Thick_max_ED ≤ 21
+     AND Thick_max_ES ≤ 21.9
+     AND 7.42 < Thick_mean_ED ≤ 9.3
+     AND 10.4 < Thick_mean_ES ≤ 18.4
+     AND Thick_std_ES ≤ 3.23
+     AND 70 < Weight ≤ 97
+  THEN NOR
+
+clause #53  weight=12  conditions=16  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF BSA ≤ 1.96
+     AND Height ≤ 172
+     AND LV_EDV ≤ 98.4
+     AND LV_EDV_idx ≤ 98.9
+     AND LV_ESV_idx ≤ 23.1
+     AND MYO_LV_ED_ratio ≤ 0.835
+     AND MYO_mass_ED ≤ 121
+     AND MYO_mass_idx ≤ 51.1
+     AND RV_EDV ≤ 170
+     AND RV_EDV_idx ≤ 83.9
+     AND RV_ESV_idx ≤ 70.1
+     AND RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_max_ED ≤ 17.6
+     AND 13.7 < Thick_max_ES ≤ 19.6
+     AND Thick_mean_ED ≤ 7.42
+     AND Thick_std_ES ≤ 1.58
+  THEN NOR
+
+clause #67  weight=12  conditions=19  train prec=1.00 rec=0.15 | test prec=nan rec=0.00
+  IF BSA > 1.62
+     AND Height > 177
+     AND LV_EDV ≤ 152
+     AND LV_EDV_idx ≤ 98.9
+     AND LV_EF > 0.5
+     AND LV_ESV ≤ 92.2
+     AND 17.8 < LV_ESV_idx ≤ 23.1
+     AND MYO_LV_ED_ratio > 0.523
+     AND MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_idx ≤ 51.1
+     AND MYO_vol_ES ≤ 141
+     AND 127 < RV_EDV ≤ 241
+     AND RV_EDV_idx ≤ 130
+     AND RV_EF > 0.393
+     AND 0.916 < RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_max_ED ≤ 13.3
+     AND 0.565 < Thick_std_ED ≤ 1.14
+     AND Thick_std_ES ≤ 1.82
+     AND 70 < Weight ≤ 97
+  THEN NOR
+
+clause #68  weight=12  conditions=18  train prec=1.00 rec=0.20 | test prec=nan rec=0.00
+  IF Height > 161
+     AND LV_EDV ≤ 161
+     AND LV_EDV_idx ≤ 74.6
+     AND LV_EF > 0.391
+     AND LV_ESV ≤ 69.8
+     AND MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_ED ≤ 139
+     AND MYO_vol_ES ≤ 165
+     AND RV_EDV ≤ 241
+     AND RV_EDV_idx > 49.7
+     AND RV_EF > 0.467
+     AND RV_ESV ≤ 66.3
+     AND RV_ESV_idx > 24.1
+     AND RV_LV_EDV_ratio > 0.67
+     AND RV_LV_ESV_ratio > 0.916
+     AND Thick_max_ED ≤ 17.6
+     AND Thick_std_ED ≤ 1.43
+     AND Thick_std_ES ≤ 3.23
+  THEN NOR
+
+clause #164  weight=12  conditions=13  train prec=1.00 rec=0.30 | test prec=nan rec=0.00
+  IF Height ≤ 184
+     AND LV_EF > 0.55
+     AND LV_ESV_idx ≤ 30.9
+     AND MYO_LV_ED_ratio > 0.659
+     AND RV_EF > 0.467
+     AND 18.2 < RV_ESV_idx ≤ 94.4
+     AND 0.885 < RV_LV_EDV_ratio ≤ 1.37
+     AND 0.767 < RV_LV_ESV_ratio ≤ 1.84
+     AND 13.7 < Thick_max_ES ≤ 21.9
+     AND Thick_mean_ED ≤ 8.17
+     AND Thick_mean_ES > 8.84
+     AND Thick_std_ED > 0.79
+     AND Thick_std_ES > 0.959
+  THEN NOR
+
+clause #193  weight=12  conditions=18  train prec=1.00 rec=0.25 | test prec=1.00 rec=0.10
+  IF BSA > 1.62
+     AND Height > 170
+     AND LV_EDV_idx > 67.9
+     AND LV_EF > 0.5
+     AND LV_ESV_idx > 17.8
+     AND MYO_LV_ED_ratio > 0.614
+     AND 1.51 < MYO_LV_ES_ratio ≤ 5.31
+     AND MYO_mass_ED > 82.2
+     AND 38 < MYO_mass_idx ≤ 73.7
+     AND 73.2 < MYO_vol_ES ≤ 184
+     AND RV_EDV > 127
+     AND RV_EF > 0.29
+     AND 40.9 < RV_ESV ≤ 130
+     AND RV_ESV_idx > 27
+     AND RV_LV_ESV_ratio > 0.305
+     AND Thick_max_ED ≤ 14
+     AND Thick_mean_ES > 11
+     AND Thick_std_ES ≤ 4.02
+  THEN NOR
+
+clause #6  weight=11  conditions=19  train prec=1.00 rec=0.20 | test prec=1.00 rec=0.10
+  IF BSA > 1.81
+     AND LV_EDV_idx ≤ 161
+     AND LV_EF > 0.297
+     AND LV_ESV ≤ 92.2
+     AND 17.8 < LV_ESV_idx ≤ 30.9
+     AND MYO_LV_ED_ratio > 0.659
+     AND MYO_LV_ES_ratio > 1.29
+     AND MYO_mass_idx > 51.1
+     AND 127 < RV_EDV ≤ 194
+     AND RV_EF ≤ 0.671
+     AND RV_ESV > 59.5
+     AND 34.4 < RV_ESV_idx ≤ 58.2
+     AND RV_LV_EDV_ratio > 0.48
+     AND RV_LV_ESV_ratio ≤ 2.78
+     AND 6.35 < Thick_mean_ED ≤ 9.3
+     AND Thick_mean_ES > 11.6
+     AND Thick_std_ED ≤ 1.43
+     AND Thick_std_ES ≤ 2.79
+     AND Weight > 74
+  THEN NOR
+
+clause #11  weight=11  conditions=21  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF Height ≤ 177
+     AND LV_EDV ≤ 161
+     AND 0.586 < LV_EF ≤ 0.696
+     AND 17.8 < LV_ESV_idx ≤ 37.6
+     AND MYO_LV_ED_ratio ≤ 0.71
+     AND 1.05 < MYO_LV_ES_ratio ≤ 2.2
+     AND MYO_mass_ED ≤ 121
+     AND MYO_mass_idx ≤ 63.1
+     AND MYO_vol_ES ≤ 89.7
+     AND RV_EDV ≤ 241
+     AND 63.2 < RV_EDV_idx ≤ 96.5
+     AND 0.498 < RV_EF ≤ 0.634
+     AND RV_ESV ≤ 99.6
+     AND 24.1 < RV_ESV_idx ≤ 46.4
+     AND RV_LV_EDV_ratio > 0.48
+     AND RV_LV_ESV_ratio > 1.1
+     AND Thick_max_ED ≤ 13.3
+     AND Thick_max_ES ≤ 17.2
+     AND Thick_mean_ED ≤ 7.42
+     AND 0.697 < Thick_std_ED ≤ 1.71
+     AND Thick_std_ES ≤ 2.79
+  THEN NOR
+
+=== RV ===
+clause #47  weight=11  conditions=24  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA > 1.56
+     AND Height ≤ 184
+     AND LV_EDV ≤ 291
+     AND LV_EDV_idx ≤ 80.7
+     AND 0.15 < LV_EF ≤ 0.611
+     AND 44.3 < LV_ESV ≤ 92.2
+     AND LV_ESV_idx ≤ 52
+     AND 0.614 < MYO_LV_ED_ratio ≤ 0.774
+     AND 1.05 < MYO_LV_ES_ratio ≤ 2.93
+     AND 64.1 < MYO_mass_ED ≤ 112
+     AND MYO_mass_idx ≤ 63.1
+     AND MYO_vol_ES ≤ 102
+     AND 161 < RV_EDV ≤ 241
+     AND RV_EDV_idx > 83.9
+     AND RV_EF ≤ 0.544
+     AND RV_ESV_idx > 18.2
+     AND RV_LV_EDV_ratio > 0.48
+     AND 0.916 < RV_LV_ESV_ratio ≤ 1.84
+     AND 11.1 < Thick_max_ED ≤ 13.5
+     AND 16.3 < Thick_max_ES ≤ 19.6
+     AND 8.23 < Thick_mean_ES ≤ 11.6
+     AND 0.565 < Thick_std_ED ≤ 1.02
+     AND 0.803 < Thick_std_ES ≤ 2.79
+     AND 64 < Weight ≤ 70
+  THEN RV
+
+clause #183  weight=11  conditions=26  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.72 < BSA ≤ 1.88
+     AND 165 < Height ≤ 184
+     AND LV_EDV ≤ 195
+     AND LV_EDV_idx ≤ 161
+     AND 0.391 < LV_EF ≤ 0.611
+     AND 69.8 < LV_ESV ≤ 120
+     AND LV_ESV_idx ≤ 52
+     AND MYO_LV_ED_ratio > 0.614
+     AND 1.29 < MYO_LV_ES_ratio ≤ 2.2
+     AND 82.2 < MYO_mass_ED ≤ 121
+     AND MYO_mass_idx ≤ 55.7
+     AND MYO_vol_ES ≤ 102
+     AND RV_EDV > 112
+     AND RV_EDV_idx > 83.9
+     AND 0.393 < RV_EF ≤ 0.634
+     AND 75.5 < RV_ESV ≤ 130
+     AND 38.8 < RV_ESV_idx ≤ 94.4
+     AND 1.11 < RV_LV_EDV_ratio ≤ 1.2
+     AND 0.916 < RV_LV_ESV_ratio ≤ 2.78
+     AND Thick_max_ED ≤ 13.3
+     AND Thick_max_ES ≤ 18.7
+     AND Thick_mean_ED ≤ 7.68
+     AND 8.84 < Thick_mean_ES ≤ 10
+     AND 0.565 < Thick_std_ED ≤ 0.697
+     AND Thick_std_ES ≤ 2.09
+     AND Weight ≤ 74
+  THEN RV
+
+clause #59  weight=10  conditions=25  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF 1.81 < BSA ≤ 2.21
+     AND 175 < Height ≤ 184
+     AND 98.4 < LV_EDV ≤ 152
+     AND 48.1 < LV_EDV_idx ≤ 80.7
+     AND 0.244 < LV_EF ≤ 0.5
+     AND 35.1 < LV_ESV ≤ 120
+     AND LV_ESV_idx > 30.9
+     AND MYO_LV_ED_ratio ≤ 0.744
+     AND 0.901 < MYO_LV_ES_ratio ≤ 1.86
+     AND 97.2 < MYO_mass_ED ≤ 112
+     AND 44.9 < MYO_mass_idx ≤ 55.7
+     AND 89.7 < MYO_vol_ES ≤ 102
+     AND RV_EDV > 161
+     AND RV_EDV_idx > 83.9
+     AND 0.442 < RV_EF ≤ 0.498
+     AND 84.7 < RV_ESV ≤ 130
+     AND 38.8 < RV_ESV_idx ≤ 70.1
+     AND 1.01 < RV_LV_EDV_ratio ≤ 1.8
+     AND RV_LV_ESV_ratio > 1.1
+     AND Thick_max_ED ≤ 12.2
+     AND 7.29 < Thick_mean_ED ≤ 8.17
+     AND 8.84 < Thick_mean_ES ≤ 10.4
+     AND 0.565 < Thick_std_ED ≤ 1.26
+     AND 0.959 < Thick_std_ES ≤ 1.82
+     AND 64 < Weight ≤ 91
+  THEN RV
+
+clause #123  weight=10  conditions=22  train prec=1.00 rec=0.20 | test prec=nan rec=0.00
+  IF BSA ≤ 1.88
+     AND Height ≤ 170
+     AND LV_EDV ≤ 152
+     AND LV_EF ≤ 0.644
+     AND LV_ESV ≤ 92.2
+     AND LV_ESV_idx ≤ 91.5
+     AND 0.562 < MYO_LV_ED_ratio ≤ 1.36
+     AND MYO_mass_ED ≤ 121
+     AND MYO_mass_idx ≤ 73.7
+     AND MYO_vol_ES ≤ 215
+     AND RV_EDV > 161
+     AND RV_EDV_idx > 83.9
+     AND RV_EF ≤ 0.592
+     AND RV_ESV > 75.5
+     AND RV_ESV_idx > 46.4
+     AND RV_LV_EDV_ratio > 1.11
+     AND RV_LV_ESV_ratio > 0.522
+     AND 13.7 < Thick_max_ES ≤ 28.8
+     AND 6.35 < Thick_mean_ED ≤ 10.7
+     AND 10.4 < Thick_mean_ES ≤ 12.5
+     AND Thick_std_ES ≤ 2.79
+     AND Weight ≤ 76
+  THEN RV
+
+clause #150  weight=10  conditions=16  train prec=1.00 rec=0.15 | test prec=1.00 rec=0.30
+  IF BSA ≤ 2.02
+     AND LV_EDV ≤ 161
+     AND LV_EDV_idx ≤ 98.9
+     AND 0.244 < LV_EF ≤ 0.586
+     AND 28.6 < LV_ESV ≤ 92.2
+     AND LV_ESV_idx ≤ 52
+     AND MYO_LV_ED_ratio ≤ 0.71
+     AND MYO_LV_ES_ratio ≤ 5.31
+     AND RV_EDV > 170
+     AND RV_EDV_idx > 66.8
+     AND RV_ESV_idx > 27
+     AND RV_LV_ESV_ratio > 1.6
+     AND Thick_max_ED ≤ 12.7
+     AND Thick_mean_ED ≤ 7.86
+     AND Thick_std_ES ≤ 3.23
+     AND Weight ≤ 70
+  THEN RV
+
+clause #157  weight=10  conditions=20  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 2.09
+     AND Height > 177
+     AND LV_EDV ≤ 152
+     AND 48.1 < LV_EDV_idx ≤ 85.1
+     AND 0.15 < LV_EF ≤ 0.696
+     AND 35.1 < LV_ESV ≤ 69.8
+     AND 0.659 < MYO_LV_ED_ratio ≤ 0.774
+     AND MYO_LV_ES_ratio > 1.51
+     AND MYO_mass_ED ≤ 128
+     AND MYO_vol_ES ≤ 132
+     AND RV_EDV > 194
+     AND RV_EDV_idx > 66.8
+     AND RV_EF ≤ 0.467
+     AND RV_ESV ≤ 165
+     AND RV_LV_EDV_ratio > 1.37
+     AND RV_LV_ESV_ratio > 1.32
+     AND 13.7 < Thick_max_ES ≤ 21.9
+     AND Thick_mean_ED ≤ 7.86
+     AND 0.79 < Thick_std_ED ≤ 1.14
+     AND Weight > 70
+  THEN RV
+
+clause #178  weight=10  conditions=24  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 2.02
+     AND 135 < LV_EDV ≤ 161
+     AND LV_EDV_idx ≤ 161
+     AND LV_EF ≤ 0.644
+     AND 69.8 < LV_ESV ≤ 233
+     AND 17.8 < LV_ESV_idx ≤ 52
+     AND 0.614 < MYO_LV_ED_ratio ≤ 1.36
+     AND MYO_LV_ES_ratio > 0.901
+     AND MYO_mass_ED ≤ 128
+     AND 44.9 < MYO_mass_idx ≤ 67.3
+     AND MYO_vol_ES ≤ 132
+     AND RV_EDV > 127
+     AND RV_EDV_idx > 74.4
+     AND RV_EF ≤ 0.544
+     AND RV_ESV > 84.7
+     AND RV_ESV_idx > 46.4
+     AND RV_LV_EDV_ratio > 1.01
+     AND 11.5 < Thick_max_ED ≤ 14.7
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ED ≤ 7.68
+     AND 8.84 < Thick_mean_ES ≤ 10.4
+     AND 0.565 < Thick_std_ED ≤ 1.43
+     AND 0.803 < Thick_std_ES ≤ 2.79
+     AND Weight ≤ 91
+  THEN RV
+
+clause #1  weight=9  conditions=13  train prec=1.00 rec=0.70 | test prec=0.88 rec=0.70
+  IF LV_EDV_idx ≤ 98.9
+     AND MYO_LV_ED_ratio ≤ 1.36
+     AND MYO_mass_ED ≤ 155
+     AND MYO_mass_idx ≤ 78.8
+     AND MYO_vol_ES ≤ 154
+     AND RV_EDV > 87.2
+     AND RV_EDV_idx > 66.8
+     AND RV_ESV > 99.6
+     AND RV_LV_ESV_ratio > 1.1
+     AND Thick_max_ES ≤ 24.8
+     AND Thick_mean_ED ≤ 10.7
+     AND Thick_std_ED ≤ 2.13
+     AND Thick_std_ES > 0.959
+  THEN RV
+
+clause #71  weight=9  conditions=24  train prec=1.00 rec=0.15 | test prec=1.00 rec=0.10
+  IF BSA ≤ 2.09
+     AND Height > 161
+     AND 98.4 < LV_EDV ≤ 226
+     AND LV_EDV_idx > 48.1
+     AND 0.391 < LV_EF ≤ 0.644
+     AND 28.6 < LV_ESV ≤ 185
+     AND LV_ESV_idx ≤ 65.9
+     AND MYO_LV_ED_ratio ≤ 0.774
+     AND MYO_LV_ES_ratio > 1.05
+     AND MYO_mass_ED ≤ 128
+     AND MYO_mass_idx ≤ 63.1
+     AND MYO_vol_ES ≤ 184
+     AND RV_EDV_idx > 96.5
+     AND RV_EF ≤ 0.634
+     AND RV_ESV_idx > 38.8
+     AND RV_LV_EDV_ratio > 1.37
+     AND RV_LV_ESV_ratio > 1.6
+     AND Thick_max_ED ≤ 14.7
+     AND Thick_max_ES ≤ 21.9
+     AND Thick_mean_ED ≤ 8.17
+     AND Thick_mean_ES ≤ 11
+     AND Thick_std_ED ≤ 1.14
+     AND Thick_std_ES ≤ 2.09
+     AND 64 < Weight ≤ 97
+  THEN RV
+
+clause #73  weight=9  conditions=20  train prec=1.00 rec=0.05 | test prec=nan rec=0.00
+  IF BSA ≤ 1.72
+     AND Height ≤ 172
+     AND LV_EDV ≤ 121
+     AND LV_EDV_idx ≤ 127
+     AND LV_ESV_idx ≤ 52
+     AND 0.562 < MYO_LV_ED_ratio ≤ 0.999
+     AND MYO_LV_ES_ratio ≤ 2.93
+     AND MYO_mass_ED ≤ 139
+     AND MYO_mass_idx ≤ 73.7
+     AND MYO_vol_ES ≤ 215
+     AND 142 < RV_EDV ≤ 170
+     AND RV_EDV_idx > 78.9
+     AND RV_EF ≤ 0.442
+     AND RV_ESV > 75.5
+     AND RV_ESV_idx > 58.2
+     AND RV_LV_EDV_ratio > 1.01
+     AND RV_LV_ESV_ratio > 1.1
+     AND 12.2 < Thick_max_ED ≤ 17.6
+     AND Thick_max_ES ≤ 17.7
+     AND Thick_mean_ES ≤ 18.4
+  THEN RV
+
